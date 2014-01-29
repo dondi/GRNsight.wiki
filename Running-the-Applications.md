@@ -1,3 +1,24 @@
+### Dependency Installation
+Before running the applications for the first time, you must first install the dependencies. These instructions assume you already have Nodejs installed.
+
+Navigate to the server directory
+
+    cd ~/GRNsight/server
+
+Install the package
+
+    npm install
+
+Repeat for the Web Client
+
+    cd ~/GRNsight/server
+    
+    npm install
+
+For testing, you may need to install mocha at a global level
+
+    npm install -g mocha 
+
 ### Running the Server
 Navigate to the server directory, i.e.
 
