@@ -27,3 +27,15 @@
           1.2.4.5.3. The page should GET an xlsx document from the server.
           1.2.4.5.4. The page should prompt user to download the xlsx document.
 
+### 1.3 Visualizer Subsystem
+      1.3.1. The subsystem shall run on the web client application.
+      1.3.2. The subsystem shall use D3 to create a force-directed graph.
+        1.3.2.1. The subsystem shall read data from a JSON object provided by the web client
+        1.3.2.2. The subsystem shall create nodes to represent genes
+          1.3.2.2.1. The subsystem shall label each node with the gene's scientific name.
+        1.3.2.3. The subsystem shall create lines between nodes to represent a gene regulating another gene.
+        1.3.2.4. The subsystem shall color the lines to represent positive and negative influence.
+          1.3.2.5. Red lines shall signify a negative influence.
+          1.3.2.6. Blue lines shall signify a positive influence.
+    
+
