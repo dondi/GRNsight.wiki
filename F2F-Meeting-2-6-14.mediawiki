@@ -13,3 +13,9 @@ Notes from Face-to-Face Meeting on 2/6/14
 === Do we need validator? ===
 * Do we need a validator to check format of Excel workbook?
 * We at least need documentation of what needs to go into file.  Dondi created issue for this.
+
+=== Graph Layout ===
+* To begin, do black and white version of graph.  We will have to make decisions about how to color/thickness later.
+* Will need to tweak D3, we will not be satisfied with defaults.
+* Note that the Illustrator files that Kam distributed do not correspond to the Excel files she distributed.
+* Ben should look over D3 site to see which examples might apply better to our project.
