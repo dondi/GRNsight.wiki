@@ -5,5 +5,6 @@ Welcome to the GRNsight wiki!
 ### Design
 * [System Requirements Specification] (https://github.com/dondi/GRNsight/wiki/Requirements)
 
-== Meeting Notes ==
-[[F2F Meeting 2-6-14]]
+### Meeting Notes
+
+* [F2F Meeting 2-6-14]
