@@ -1,5 +1,15 @@
 Notes from Face-to-Face Meeting on 2/6/14
 
+== Web site ==
+* Nicole could not get scrollspy to work; Dondi will look into it, we may not need it.
+* Nicole created side links to all pages needed for site.  Will start populating with content.
+* She fixed the font.
+* She will mock up some alternative layouts (and green color) for us to look at.
+
 == Storage of information ==
 * First pass, use episodic method where user uploads file and sees results. If user returns at another time, needs to re-upload file.
 * Later, might want to create login function so info can be stored on a per user basis and when a user returns can login and see list of files that have been uploaded.
+
+== Do we need validator? ==
+* Do we need a validator to check format of Excel workbook?
+* We at least need documentation of what needs to go into file.  Dondi created issue for this.
