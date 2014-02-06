@@ -19,3 +19,9 @@ Notes from Face-to-Face Meeting on 2/6/14
 * Will need to tweak D3, we will not be satisfied with defaults.
 * Note that the Illustrator files that Kam distributed do not correspond to the Excel files she distributed.
 * Ben should look over D3 site to see which examples might apply better to our project.
+
+=== GRNmap ===
+* estimation and forward simulation code can be separated
+* forward simulation could potentially run in Octave
+* start a GitHub repository for GRNmap after some clean-up, target after Spring Break
+* need to work on creating the executable
