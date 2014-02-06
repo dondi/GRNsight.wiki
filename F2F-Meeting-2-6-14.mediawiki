@@ -1,0 +1,5 @@
+Notes from Face-to-Face Meeting on 2/6/14
+
+== Storage of information ==
+* First pass, use episodic method where user uploads file and sees results. If user returns at another time, needs to re-upload file.
+* Later, might want to create login function so info can be stored on a per user basis and when a user returns can login and see list of files that have been uploaded.
