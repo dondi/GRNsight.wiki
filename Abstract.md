@@ -1,4 +1,4 @@
-**GRNSight: A Web Application for Visualizing Gene Regulatory Networks**
+**GRNSight: a Web Application for Visualizing Gene Regulatory Networks**
 
 Britain Southwick, Nicole Anguiano  
 Dr. John David N. Dionisio, Dr. Kam D. Dahlquist
