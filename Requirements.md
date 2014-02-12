@@ -4,7 +4,6 @@
       1.1.3. The server subsystem shall validate the JSON object.
       1.1.4. The server subsystem shall send an error to the web client if validation fails.
       1.1.5. The server subsystem shall POST the JSON object to the web client if validation succeeds.
-        1.1.5.1. The server subsystem shall optimize the JSON to be used by D3 before the POST.
              The server subsystem should receive JSON objects from the web client.
              The server subsystem should convert the JSON object into an xslx document.
              The server subsystem should POST the xlsx document to the web client.
