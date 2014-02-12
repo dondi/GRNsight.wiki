@@ -1,3 +1,5 @@
 ### Server
 * [Express](http://expressjs.com/api.html)
 * [Server-Side D3](http://mango-is.com/blog/engineering/pre-render-d3-js-charts-at-server-side.html)
+* [File Upload Handling](https://github.com/andrewrk/node-multiparty/blob/master/examples/upload.js)
+* [More File Handling](http://www.carbonatethis.com/tag/multiparty-js/)
