@@ -10,7 +10,8 @@
              The server subsystem will use Nodejs as a framework
 
 ### 1.2 Web Client Subsystem
-      1.2.1. The web clientsubsystem shall consist of three web pages 
+      1.2.1. The web client subsystem shall consist of three web pages
+             The web client will use Bootstrap.
       1.2.2. The first page shall be an instructional page
       1.2.3. The second page shall be the upload page
         1.2.3.1. The upload page shall accept an xlsx file.
@@ -35,8 +36,8 @@
           1.3.2.2.1. The visualizer subsystem shall label each node with the gene's scientific name.
         1.3.2.3. The visualizer subsystem shall create lines between nodes to represent a gene regulating another gene.
         1.3.2.4. The visualizer subsystem shall color the lines to represent positive and negative influence.
-          1.3.2.5. Red lines shall signify a negative influence.
-          1.3.2.6. Blue lines shall signify a positive influence.
+          1.3.2.4.1. Red lines shall signify a negative influence.
+          1.3.2.4.2. Blue lines shall signify a positive influence.
         1.3.2.5. The visualizer subsystem shall use line thickness to denote magnitude of influence.
           1.3.2.5.1. Greater thickness shall denote stronger influence.
           1.3.2.5.2. Lesser thickness shall denote weaker influence.
