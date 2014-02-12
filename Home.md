@@ -3,7 +3,7 @@ Welcome to the GRNsight wiki!
 * [Running the Applications](https://github.com/dondi/GRNsight/wiki/Running-the-Applications)
 
 ### Design
-* [System Requirements Specification] (https://github.com/dondi/GRNsight/wiki/System-Requirements-Specifications)
+* [Software Requirements Specification] (https://github.com/dondi/GRNsight/wiki/System-Requirements-Specifications)
 * [Abstract] (https://github.com/dondi/GRNsight/wiki/Abstract)
 ### Meeting Notes
 
