@@ -6,3 +6,6 @@ Meeting Notes from 2/13/14
 * No new layouts yet
 * Nicole will prepare tutorial of Jekyll to see whether it is worth doing: software needs to be installed on user machine in order to use it
 * Nicole won't be at meeting next week
+
+=== Abstract ===
+* Approved by all, Britain and Nicole will submit after meeting.
