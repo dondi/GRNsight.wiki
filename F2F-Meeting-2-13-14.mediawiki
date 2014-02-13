@@ -9,3 +9,8 @@ Meeting Notes from 2/13/14
 
 === Abstract ===
 * Approved by all, Britain and Nicole will submit after meeting.
+
+=== Uploading a file functionality ===
+* Britain created a stub that with choose file and upload file buttons, needs to be integrated with Nicole's web site
+* Issue that library we are using can only accept .xlsx files.  
+** Ben says that there are version issues with .xlsx files in PCs vs. Macs in Matlab--he needs to check whether this would be a problem using the Macs in the Math computer lab.
