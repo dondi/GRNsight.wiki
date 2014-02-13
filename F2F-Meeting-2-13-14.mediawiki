@@ -16,3 +16,6 @@ Meeting Notes from 2/13/14
 ** Ben says that there are version issues with .xlsx files in PCs vs. Macs in Matlab--he needs to check whether this would be a problem using the Macs in the Math computer lab.
 * Live demo was not able to take GRNmap input file, although it took the output file OK.
 * Next step is getting data into form needed by D3
+
+=== Review of Tickets ===
+* Tickets are closed or moved to next milestone.
