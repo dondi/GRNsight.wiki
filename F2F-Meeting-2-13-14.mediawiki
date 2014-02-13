@@ -1,0 +1,8 @@
+Meeting Notes from 2/13/14
+
+=== Web Site Update ===
+
+* Dummy pages are live
+* No new layouts yet
+* Nicole will prepare tutorial of Jekyll to see whether it is worth doing: software needs to be installed on user machine in order to use it
+* Nicole won't be at meeting next week
