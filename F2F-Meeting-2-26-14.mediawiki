@@ -7,3 +7,8 @@ Notes from today's meeting.
 
 === File upload ===
 * Need error handling for .xls file (if try to upload instead of .xlsx).
+
+=== Graph layout ===
+* Need to change the nodes to rectangles and put gene labels in them.
+* Need interactive tool to tune parameters with sliders and switches.
+** Could be an advanced tab for users that want to mess around with it.
