@@ -12,3 +12,16 @@ Notes from today's meeting.
 * Need to change the nodes to rectangles and put gene labels in them.
 * Need interactive tool to tune parameters with sliders and switches.
 ** Could be an advanced tab for users that want to mess around with it.
+
+=== Priorities ===
+==== Priority 1 (definite for symposium) ====
+* Nicole: create interactive web page with sliders to tune parameters, call it "Sandbox"
+* Britain: implement rectangular boxes for nodes with white background, labels of genes in boxes, and arroheads for edges
+==== Priority 2 ====
+* Color edges and thickness of edges based on data
+* Create blunt-ended arrowhead for edges with repression
+==== Priority 3 ====
+* Snapping nodes to grid
+* Curved edges
+==== Priority 4 ====
+* Coloring nodes based on edges
