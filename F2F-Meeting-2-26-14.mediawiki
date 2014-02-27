@@ -1,1 +1,9 @@
 Notes from today's meeting.
+
+=== Web site ===
+* Created new milestone for web site issues due on May 1.  Any edits to web site will be set up as issues assigned to that milestone.
+* Chose color for main banner, links, and hover.
+* Will change "Download" page to "Developer" and take directly to GitHub site.
+
+=== File upload ===
+* Need error handling for .xls file (if try to upload instead of .xlsx).
