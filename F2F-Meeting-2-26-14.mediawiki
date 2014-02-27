@@ -17,6 +17,7 @@ Notes from today's meeting.
 ==== Priority 1 (definite for symposium) ====
 * Nicole: create interactive web page with sliders to tune parameters, call it "Sandbox"
 * Britain: implement rectangular boxes for nodes with white background, labels of genes in boxes, and arroheads for edges
+* Loops for autoregulatory genes
 ==== Priority 2 ====
 * Color edges and thickness of edges based on data
 * Create blunt-ended arrowhead for edges with repression
