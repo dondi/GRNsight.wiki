@@ -5,3 +5,4 @@
 * [More File Handling](http://www.carbonatethis.com/tag/multiparty-js/)
 * [File Submission with Ajax](http://stackoverflow.com/questions/166221/how-can-i-upload-files-asynchronously-with-jquery)
 * [Adding Labels to Nodes](http://bl.ocks.org/mbostock/950642)
+* [Adding Arrows to Edges](http://bl.ocks.org/mbostock/1153292)
