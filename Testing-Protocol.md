@@ -1,6 +1,6 @@
 Here is a preliminary testing protocol. This is what I do right now when I'm testing major changes.
 
-1. Upload a file of an incorrect file type. It should return an error.  File types that have been tried include .doc, .docx, .ppt, .pptx, .pdf, .jpg, .ai, .eps, .tif, .txt, .csv, .zip, .png, .py, .msi, .xml, .gif, .htm, .css, .jar.
+1. Upload a file of an incorrect file type. It should return an error.  File types to try include .accdb, .ai, .bmp, .css, .csv, .doc, .docx, .eps, .gif, .gz, .htm, .jar, .jpg, .mdb, .msi, .ods, .pdf, .png, .ppt, .pptx, .py, .rtf, .tar, .tif, .txt, .xml, .zip.
 2. Upload an xls file. It should return an error.
 3. Upload an xlsx input file. It should display correctly, with black lines.
 4. Move the Link Distance slider to the maximum. It should display "500" and the lines between the nodes should become very long. 
