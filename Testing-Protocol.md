@@ -21,3 +21,10 @@ Here is a preliminary testing protocol. This is what I do right now when I'm tes
 19. Repeat steps 4-16 with the output file. 
 20. Hover over one of the lines. It should display the value in a tooltip. 
 21. Submit 10 different random files (input and output) without reloading the page. Each should display properly without error. 
+22. Reload the page. Load a weighted GRN. It should appear with colored lines and both arrowheads and repressor bars.
+23. Go to Edit > Preferences and select "Default to black edges with regular arrowheads". Ensure that a check appears next to this option.
+24. Reload the weighted GRN via the File > Reload button. The GRN should load with black lines and regular arrowheads.
+25. Load an unweighted GRN. It should appear as normal. 
+26. Go to Edit > Preferences and select "Format edges based on optimized weight parameters". Ensure that a check appears next to this option.
+27. Reload the unweighted GRN. Its appearance should be as it was before.
+28. Load a weighted GRN. It should appear with colored lines and both arrowheads and repressor bars.
