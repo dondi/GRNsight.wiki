@@ -1,4 +1,4 @@
-Here is a preliminary testing protocol. This is what I do right now when I'm testing major changes.
+Here is a preliminary testing protocol. The state diagram for the locking/unlocking/resetting of the sliders is at the bottom.
 
 1. Upload a file of an incorrect file type. It should return an error.  File types to try include .accdb, .ai, .bmp, .css, .csv, .doc, .docx, .eps, .gif, .gz, .htm, .jar, .jpg, .mdb, .msi, .ods, .pdf, .png, .ppt, .pptx, .py, .rtf, .tar, .tif, .txt, .xml, .zip.
 2. Upload an xls file. It should return an error.
@@ -28,3 +28,7 @@ Here is a preliminary testing protocol. This is what I do right now when I'm tes
 26. Go to Edit > Preferences and select "Format edges based on optimized weight parameters". Ensure that a check appears next to this option.
 27. Reload the unweighted GRN. Its appearance should be as it was before.
 28. Load a weighted GRN. It should appear with colored lines and both arrowheads and repressor bars.
+
+GRNsight State Diagram for the Locking, Unlocking, and Resetting of Nodes
+
+![](https://github.com/dondi/GRNsight/blob/beta/test-files/GRNsight%20State%20Diagram.png)
