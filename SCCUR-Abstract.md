@@ -1,7 +1,5 @@
 [SCCUR abstract submission guidelines](http://apps.fullerton.edu/sccur_csuf/guidelines/submission.htm)
 
-This text was taken directly from the [abstract page](https://github.com/dondi/GRNsight/wiki/Abstract), with some edits
-
 **Improvements to GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks**
 
 Nicole Anguiano, Anindita Varshneya <br>
