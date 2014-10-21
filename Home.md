@@ -5,8 +5,8 @@ Welcome to the GRNsight wiki!
 
 ### Design
 * [Software Requirements Specification](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Specifications)
-* [Abstract] (https://github.com/dondi/GRNsight/wiki/Abstract)
-* [SCCUR Abstract](https://github.com/dondi/GRNsight/wiki/SCCUR-Abstract)
+* [LMU Undergraduate Research Symposium 2014 Abstract] (https://github.com/dondi/GRNsight/wiki/Abstract)
+* [SCCUR 2014 Abstract](https://github.com/dondi/GRNsight/wiki/SCCUR-Abstract)
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
 ### Meeting Notes
