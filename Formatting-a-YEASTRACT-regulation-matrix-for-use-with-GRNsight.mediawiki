@@ -1,1 +1,7 @@
 This page has instructions for formatting a gene regulation matrix downloaded from [http://www.yeastract.com YEASTRACT] for use with GRNsight. 
+
+# Navigate to [http://www.yeastract.com/formgenerateregulationmatrix.php Generate Regulation Matrix] on the YEASTRACT site.
+# Select the appropriate radio buttons/check boxes for the filters.
+# Paste a list of transcription factors into the appropriate field.
+# Paste a list of targets into the Target ORF/Genes field, or check the box to consider all ORF/Genes.
+# Click the Generate button.
