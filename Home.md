@@ -16,7 +16,7 @@ Welcome to the GRNsight wiki!
 * [F2F Meeting 2-13-14] (https://github.com/dondi/GRNsight/wiki/F2F Meeting 2-13-14)
 * [F2F Meeting 2-26-14] (https://github.com/dondi/GRNsight/wiki/F2F Meeting 2-26-14)
 
-### Nucleic Acid Research Submission Information
+### Nucleic Acids Research Submission Information
 * [Task List] (https://github.com/dondi/GRNsight/wiki/GRNsight-Task-List-for-NAR-Publication)
 
 ### Appendices
