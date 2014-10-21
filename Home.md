@@ -2,6 +2,7 @@ Welcome to the GRNsight wiki!
 ### Instructions
 * [Running the Applications](https://github.com/dondi/GRNsight/wiki/Running-the-Applications)
 * [Testing Protocol] (https://github.com/dondi/GRNsight/wiki/Testing-Protocol)
+* [Formatting a YEASTRACT regulation matrix for use with GRNsight] (https://github.com/dondi/GRNsight/wiki/Formatting-a-YEASTRACT-regulation-matrix-for-use-with-GRNsight)
 
 ### Design
 * [Software Requirements Specification](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Specifications)
