@@ -17,4 +17,4 @@ This page has instructions for formatting a gene regulation matrix downloaded fr
 # Select the adjacency matrix from the first worksheet and copy it to the clipboard.  Go to the "network" worksheet and click on cell A1.  Select the menu item Edit > Paste Special.  In the window that appears, check the box "Transpose" and click OK.
 # The labels for the genes in the columns and rows needs to match.  Thus, delete the "p" from each of the gene names in the columns.
 # Paste the following text into cell A1 "rows genes affected/cols genes controlling".
-# Save your work.  This file is now ready for loading into GRNsight.
+# Save your work.  This file is now ready for loading into GRNsight.  You can choose to delete the original worksheet or keep it in your workbook.
