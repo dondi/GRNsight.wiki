@@ -1,0 +1,1 @@
+This page has instructions for formatting a gene regulation matrix downloaded from [http://www.yeastract.com YEASTRACT] for use with GRNsight. 
