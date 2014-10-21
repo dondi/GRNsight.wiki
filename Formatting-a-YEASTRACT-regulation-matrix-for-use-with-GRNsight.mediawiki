@@ -5,3 +5,11 @@ This page has instructions for formatting a gene regulation matrix downloaded fr
 # Paste a list of transcription factors into the appropriate field.
 # Paste a list of targets into the Target ORF/Genes field, or check the box to consider all ORF/Genes.
 # Click the Generate button.
+# In the results window that appears, click the link to download the Regulation matrix results file as a Semicolon Separated Values (CSV) file (not the Two-column table, Tab Separated Values (TSV) file).
+# Once you have downloaded the file, launch Microsoft Excel.
+# Select the menu item, File > Open and select the file that you downloaded.
+# Select Column A.
+# Select the menu item, Data > Text to Columns...
+# In the first window of the wizard that appears, select the radio button for "Delimited" and click Next.
+# In the second window of the wizard that appears, check the box for "Other" under "Delimiters" and type a semicolon in the field to the right and click Finish.
+# Select the menu item, File > Save As... and save the file as an Excel Workbook (.xlsx).
