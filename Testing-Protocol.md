@@ -31,7 +31,7 @@ Here is a preliminary testing protocol. The state diagram for the locking/unlock
 
 GRNsight State Diagram for the Locking, Unlocking, and Resetting of Nodes
 
-![](https://github.com/dondi/GRNsight/blob/beta/test-files/GRNsight%20State%20Diagram%20V2.png)
+![](https://github.com/dondi/GRNsight/blob/beta/documents/GRNsight%20State%20Diagram.png)
 
 
 Test Files and Expected Outcomes:
