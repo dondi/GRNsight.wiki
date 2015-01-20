@@ -11,6 +11,7 @@ Welcome to the GRNsight wiki!
 ### Abstracts
 * [LMU Undergraduate Research Symposium 2014 Abstract] (https://github.com/dondi/GRNsight/wiki/Abstract)
 * [SCCUR 2014 Abstract](https://github.com/dondi/GRNsight/wiki/SCCUR-Abstract)
+* [SoCal Systems Biology Conference 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/SoCal-SysBio-2015-Abstract)
 
 ### Meeting Notes
 * [F2F Meeting 2-6-14] (https://github.com/dondi/GRNsight/wiki/F2F Meeting 2-6-14)
