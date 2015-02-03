@@ -1,0 +1,1 @@
+Guidelines [here](http://academics.lmu.edu/symposium/guidelinesforabstracts/)
