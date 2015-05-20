@@ -1,3 +1,8 @@
+> Work in progress: This page will evolve into *manual* testing protocol only.
+> Start the page with instructions for running automated tests with Mocha.
+> The rest of the page should be whittled down to tests that must be conducted
+> by a human (e.g., something that requires browser interaction).
+
 Here is a preliminary testing protocol. The state diagram for the locking/unlocking/resetting of the sliders is at the bottom.
 
 1. Upload a file of an incorrect file type. It should return an error.  File types to try include .accdb, .ai, .bmp, .css, .csv, .doc, .docx, .eps, .gif, .gz, .htm, .jar, .jpg, .mdb, .msi, .ods, .pdf, .png, .ppt, .pptx, .py, .rtf, .tar, .tif, .txt, .xml, .zip.
