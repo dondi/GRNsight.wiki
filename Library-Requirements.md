@@ -15,3 +15,5 @@ Google Apis
 [Express](https://github.com/strongloop/express) v3.3.8
 
 [Jade](https://github.com/jadejs/jade) v1.10.0 - latest as of 5/26/15
+
+[Moment](https://github.com/moment/moment/) v2.10.3 - latest as of 5/28/15
