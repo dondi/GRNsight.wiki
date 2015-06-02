@@ -2,7 +2,7 @@
 
 [Mocha](https://github.com/mochajs/mocha) v2.2.5 - latest as of 5/26/15
 
-Google Apis
+[Google Apis](https://github.com/google/google-api-nodejs-client) v2.0.4 - latest as of 6/2/15
 
 [Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.2 - latest as of 5/26/15
 
