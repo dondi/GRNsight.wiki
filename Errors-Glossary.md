@@ -42,8 +42,8 @@
             errorCode: "INVALID_NETWORK_SIZE", 
             possibleCause: "Network has " + genesList.length() + " genes.", 
             suggestedFix: "Networks may not have more than 75 genes or 150 edges. Please reduce the size of your network and submit again."
-    };
-  },
+        };
+    },
 
     unknownError: {
         errorCode: "UNKNOWN_ERROR", 
