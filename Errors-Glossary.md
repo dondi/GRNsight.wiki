@@ -1,3 +1,7 @@
+###Table of Contents
+[Errors in Test Files](https://github.com/dondi/GRNsight/wiki/Errors-Glossary#errors-in-test-files)  
+[Error List in Code](https://github.com/dondi/GRNsight/wiki/Errors-Glossary#error-list-in-code)
+
 ##Errors in Test Files
 All paths mentioned follow GRNsight>test-files>.
 
