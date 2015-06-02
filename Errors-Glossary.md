@@ -1,12 +1,27 @@
 ##Errors in Test Files
 
-Path | File Name | Error Code | Error Message
------|-----------|------------|--------------
-Gene Name Modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
-Gene Name Modifications|duplicate-gene-side-input.xlsx AND duplicate-gene-side-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
-Gene Name Modifications|duplicate-gene-top-input.xlsx AND duplicate-gene-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again.
-Gene Name Modifications|long-gene-name-related-input.xlsx AND long-gene-name-related-output.xlsx AND long-gene-name-unrelated-input.xlsx AND long-gene-name-unrelated-output.xlsx|INVALID_GENE_LENGTH|Your graph failed to load. Gene ABF1QWERTYUIO is more than 12 characters in length. Genes may only be between 1 and 12 characters in length. Please shorten the name and submit again.
-Gene Name Modifications|mismatched-case-related-input.xlsx AND mismatched-case-related-output.xlsx AND mismatched-case-unrelated-input AND mismatched-case-unrelated-output| | *No errors.*
+Path | File Name | Error Code | Error Message|Notes
+-----|-----------|------------|--------------|-----
+Gene Name Modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.| 
+Gene Name Modifications|duplicate-gene-side-input.xlsx AND duplicate-gene-side-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.|
+Gene Name Modifications|duplicate-gene-top-input.xlsx AND duplicate-gene-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again.|
+Gene Name Modifications|long-gene-name-related-input.xlsx AND long-gene-name-related-output.xlsx AND long-gene-name-unrelated-input.xlsx AND long-gene-name-unrelated-output.xlsx|INVALID_GENE_LENGTH|Your graph failed to load. Gene ABF1QWERTYUIO is more than 12 characters in length. Genes may only be between 1 and 12 characters in length. Please shorten the name and submit again.|
+Gene Name Modifications|mismatched-case-related-input.xlsx AND mismatched-case-related-output.xlsx AND mismatched-case-unrelated-input.xlsx AND mismatched-case-unrelated-output.xlsx| |*No errors.*|
+Gene Name Modifications|missing-gene-name-side-input.xlsx AND missing-gene-name-side-output.xlsx AND missing-gene-name-top-and-side-input.xlsx AND missing-gene-name-top-and-side-output.xlsx AND missing-gene-name-top-input.xlsx AND missing-gene-name-top-output.xlsx| |*No errors.*|
+Gene Name Modifications|*all special character sheets*| |*No errors.*|
+Graph Tests|asymmetrical-disordered-input.xlsx AND asymmetrical-more-source-genes.xlsx AND asymmetrical-more-target-genes.xlsx| |*No errors.*|
+Graph Tests|dCIN5GendronModel1.xlsx| |*No errors.*|User created sheet that initially returned a corrupt gene error.
+Graph Tests>Different Sized Networks|10-genes-0-edges.xlsx| |*No errors.*|Test sheet that initially returned a missing data error.
+Graph Tests>Different Sized Networks|80-genes-0-edges.xlsx AND 45-genes-max-edges.xlsx|INVALID_NETWORK_SIZE|*Not yet implemented.*
+Matrix Modifications|asymmetric-gene-order-input.xlsx AND asymmetric-gene-order-output.xlsx| |*No errors.*|
+Matrix Modifications|extra-data-random-cell-both-output.xlsx AND extra-data-random-cell-network-only-input.xlsx AND extra-data-random-cell-network-only-output.xlsx AND extra-data-random-cell-network-optimized-only-output.xlsx| |*No errors.*|
+Matrix Modifications|missing-value-both-sheets-output.xlsx AND missing-value-network-only-input.xlsx AND missing-value-network-only-output.xlsx AND missing-value-network-optimized-only-output.xlsx| |*No errors.*|
+Matrix Modifications|text-data-type-inside_related-both-output.xlsx AND text-data-type-inside_related-net-only-input.xlsx AND text-data-type-inside_related-net-only-output.xlsx AND text-data-type-inside-related-net-op-only-output.xlsx| |*No errors.*|
+Matrix Modifications|text-data-type-inside-unrelated-both-output.xlsx AND text-data-type-inside-unrelated-net-only-input.xlsx AND text-data-type-inside-unrelated-net-only-output.xlsx AND text-data-type-inside-unrelated-net-op-only-output.xlsx| |*No errors.*|
+Matrix Modifications|text-data-type-outside-both-output.xlsx AND text-data-type-outside-net-only-input.xlsx AND text-data-type-outside-net-only-output.xlsx AND text-data-type-outside-net-op-only-output.xlsx| |*No errors.*|
+Matrix Modifications|value-replaced-w-spaces-both-output.xlsx AND value-replaced-w-spaces-net-op-only-output.xlsx AND value-replaced–w-spaces-net-only-input.xlsx AND value-replaced–w-spaces-net-only-output.xlsx| |*No errors.*|
+Matrix Modifications|empty-column-input.xlsx AND empty-column-output.xlsx AND empty-row-input.xlsx AND empty-row-output.xlsx| |*No errors.*|
+
 
 
 ## Error List in Code
