@@ -1,6 +1,8 @@
 ##Errors in Test Files
 All paths mentioned follow GRNsight>test-files>.
+
 Some files mentioned relatedness. Unrelated means that two genes are affected, and they do not have a positive or negative relationship. Related means that two genes are affected, and they do have a positive or negative relationship.
+
 *Side scroll in order to see the entire table.
 
 Path | File Name | Error Code | Error Message|Notes
