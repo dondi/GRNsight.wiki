@@ -32,8 +32,8 @@ sheet-modifications|missing-sheet-output.xlsx| |*No errors.*|
 sheet-modifications|sheet-names-switched-output.xlsx| |*No errors.*|
 sheet-modifications|wrong-sheet-name-input.xlsx| |*No errors.*|
 sheet-modifications|wrong-sheet-name-output.xlsx|MISSING_NETWORK|Your graph failed to load. This file does not have a 'network' sheet or a 'network_optimized_weights' sheet. Please select another file, or rename the sheet containing the adjacency matrix accordingly. Please refer to the Documentation page for more information.|
-data-samples| | | |These are all files generated with lab data for use with GRNmap and are used as examples for GRNsight.
-demo-files| | | |All 4 of these files act as demos on GRNsight.
+data-samples|*all files in this folder*| | |These are all files generated with lab data for use with GRNmap and are used as examples for GRNsight.
+demo-files|*all files in this folder*| | |All 4 of these files act as demos on GRNsight.
 
 ## Error List in Code
 
