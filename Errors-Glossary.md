@@ -17,7 +17,7 @@ gene-name-modifications|*all special character sheets*| |*No errors.*|
 graph-tests|asymmetrical-disordered-input.xlsx AND asymmetrical-more-source-genes.xlsx AND asymmetrical-more-target-genes.xlsx| |*No errors.*|
 graph-tests|dCIN5GendronModel1.xlsx| |*No errors.*|User created sheet that initially returned a corrupt gene error.
 graph-tests>different-sized-networks|10-genes-0-edges.xlsx| |*No errors.*|Test sheet that initially returned a missing data error.
-graph-tests>different-sized-networks|80-genes-0-edges.xlsx AND 45-genes-max-edges.xlsx|INVALID_NETWORK_SIZE|*Not yet implemented.*
+graph-tests>different-sized-networks|80-genes-0-edges.xlsx AND 45-genes-max-edges.xlsx|INVALID_NETWORK_SIZE||Not yet implemented.
 adjacency-matrix-modifications|asymmetric-gene-order-input.xlsx AND asymmetric-gene-order-output.xlsx| |*No errors.*|
 adjacency-matrix-modifications|extra-data-random-cell-both-output.xlsx AND extra-data-random-cell-network-only-input.xlsx AND extra-data-random-cell-network-only-output.xlsx AND extra-data-random-cell-network-optimized-only-output.xlsx| |*No errors.*|
 adjacency-matrix-modifications|missing-value-both-sheets-output.xlsx AND missing-value-network-only-input.xlsx AND missing-value-network-only-output.xlsx AND missing-value-network-optimized-only-output.xlsx| |*No errors.*|
