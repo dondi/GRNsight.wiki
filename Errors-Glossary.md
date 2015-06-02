@@ -21,7 +21,12 @@ Matrix Modifications|text-data-type-inside-unrelated-both-output.xlsx AND text-d
 Matrix Modifications|text-data-type-outside-both-output.xlsx AND text-data-type-outside-net-only-input.xlsx AND text-data-type-outside-net-only-output.xlsx AND text-data-type-outside-net-op-only-output.xlsx| |*No errors.*|
 Matrix Modifications|value-replaced-w-spaces-both-output.xlsx AND value-replaced-w-spaces-net-op-only-output.xlsx AND value-replaced–w-spaces-net-only-input.xlsx AND value-replaced–w-spaces-net-only-output.xlsx| |*No errors.*|
 Matrix Modifications|empty-column-input.xlsx AND empty-column-output.xlsx AND empty-row-input.xlsx AND empty-row-output.xlsx| |*No errors.*|
-
+Sheet Modifications|extra-sheet-input.xlsx AND extra-sheet-output.xlsx| |*No errors.*|
+Sheet Modifications|missing-sheet-input.xlsx|MISSING_NETWORK|Your graph failed to load. This file does not have a 'network' sheet or a 'network_optimized_weights' sheet. Please select another file, or rename the sheet containing the adjacency matrix accordingly. Please refer to the Documentation page for more information.|
+Sheet Modifications|missing-sheet-output.xlsx| |*No errors.*|
+Sheet Modifications|sheet-names-switched-output.xlsx| |*No errors.*|
+Sheet Modifications|wrong-sheet-name-input.xlsx| |*No errors.*|
+Sheet Modifications|wrong-sheet-name-output.xlsx|MISSING_NETWORK|Your graph failed to load. This file does not have a 'network' sheet or a 'network_optimized_weights' sheet. Please select another file, or rename the sheet containing the adjacency matrix accordingly. Please refer to the Documentation page for more information.|
 
 
 ## Error List in Code
