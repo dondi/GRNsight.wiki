@@ -1,3 +1,10 @@
+##Errors in Test Files
+
+Path | File Name | Error Code | Error Message
+-----|-----------|------------|--------------
+Gene Name Modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
+Gene Name Modifications|duplicate-gene-side-input.xlsx AND duplicate-gene-side-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
+Gene Name Modifications|duplicate-gene-top-input.xlsx AND duplicate-gene-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again.
 
 
 ## Error List in Code
