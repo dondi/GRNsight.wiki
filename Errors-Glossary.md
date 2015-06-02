@@ -5,6 +5,8 @@ Path | File Name | Error Code | Error Message
 Gene Name Modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
 Gene Name Modifications|duplicate-gene-side-input.xlsx AND duplicate-gene-side-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.
 Gene Name Modifications|duplicate-gene-top-input.xlsx AND duplicate-gene-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again.
+Gene Name Modifications|long-gene-name-related-input.xlsx AND long-gene-name-related-output.xlsx AND long-gene-name-unrelated-input.xlsx AND long-gene-name-unrelated-output.xlsx|INVALID_GENE_LENGTH|Your graph failed to load. Gene ABF1QWERTYUIO is more than 12 characters in length. Genes may only be between 1 and 12 characters in length. Please shorten the name and submit again.
+Gene Name Modifications|mismatched-case-related-input.xlsx AND mismatched-case-related-output.xlsx AND mismatched-case-unrelated-input AND mismatched-case-unrelated-output| | *No errors.*
 
 
 ## Error List in Code
