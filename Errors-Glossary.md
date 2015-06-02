@@ -1,5 +1,7 @@
 ##Errors in Test Files
 
+*Side scroll in order to see the entire table.
+
 Path | File Name | Error Code | Error Message|Notes
 -----|-----------|------------|--------------|-----
 Gene Name Modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.| 
@@ -30,7 +32,9 @@ Sheet Modifications|wrong-sheet-name-output.xlsx|MISSING_NETWORK|Your graph fail
 
 
 ## Error List in Code
-    
+
+*Side scroll in order to see the entire code.
+
     missingNetworkError: {
         errorCode: "MISSING_NETWORK", 
         possibleCause: "This file does not have a 'network' sheet or a 'network_optimized_weights' sheet.", 
