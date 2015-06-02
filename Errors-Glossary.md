@@ -1,3 +1,7 @@
+
+
+## Error List in Code
+    
     missingNetworkError: {
         errorCode: "MISSING_NETWORK", 
         possibleCause: "This file does not have a 'network' sheet or a 'network_optimized_weights' sheet.", 
