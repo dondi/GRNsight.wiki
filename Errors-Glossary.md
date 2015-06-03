@@ -3,7 +3,7 @@
 [Error List in Code](https://github.com/dondi/GRNsight/wiki/Errors-Glossary#error-list-in-code)
 
 ##Errors in Test Files
-All directories mentioned can be found in GRNsight>test-files>.
+All directories mentioned can be found in GRNsight>test-files.
 
 Some files mentioned relatedness. Unrelated means that two genes are affected, and they do not have a positive or negative relationship. Related means that two genes are affected, and they do have a positive or negative relationship.
 
