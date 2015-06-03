@@ -17,3 +17,9 @@
 [Jade](https://github.com/jadejs/jade) v1.10.0 - latest as of 5/26/15
 
 [Moment](https://github.com/moment/moment/) v2.10.3 - latest as of 5/28/15
+
+Suggestions: 
+* Put in code that actually installs the library.
+* instead of saying latest as of a certain date, look up the release dates of the versions you have up here.
+* Note different types of libraries, ones that break above a certain version versus not.
+* we need to decide on a timeline for when we check for updates.
