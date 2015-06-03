@@ -20,7 +20,7 @@
 [Stylus](https://github.com/stylus/stylus) v0.51.1 - released on 4/28/2015
 * To install, use `$ npm install stylus`
 
-[Express](https://github.com/strongloop/express) v3.3.8 - released before 3/4/2015
+[Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2014
 * To install, use `$ npm install express`
 * For GRNsight to run, you must use an older version of this library than is currently released.
 
