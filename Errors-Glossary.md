@@ -9,7 +9,7 @@ Some files mentioned relatedness. Unrelated means that two genes are affected, a
 
 *Side scroll in order to see the entire table.
 
-Path | File Name(s) | Error Code | Error Message|Notes
+Directory | File Name(s) | Error Code | Error Message|Notes
 -----|-----------|------------|--------------|-----
 gene-name-modifications|duplicate-gene-side-and-top-input.xlsx AND duplicate-gene-side-and-top-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for source gene ACE2. Please remove the duplicate gene and submit again. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.| 
 gene-name-modifications|duplicate-gene-side-input.xlsx AND duplicate-gene-side-output.xlsx|DUPLICATE_GENE|Your graph failed to load. There exists a duplicate for target gene ACE2. Please remove the duplicate gene and submit again.|
