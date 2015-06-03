@@ -1,25 +1,31 @@
-[Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.4.0
+[Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.4.0 - released on 2/6/2014
+* To install, use `$ npm install node-xlsx@0.4.0`
+* For GRNsight to run, you must use an older version of this library than is currently released.
 
-[Mocha](https://github.com/mochajs/mocha) v2.2.5 - latest as of 5/26/15
+[Mocha](https://github.com/mochajs/mocha) v2.2.5 - released on 5/14/2015
+* To install, use `$ npm install mocha`
 
-[Google Apis](https://github.com/google/google-api-nodejs-client) v2.0.4 - latest as of 6/2/15
+[Google Apis](https://github.com/google/google-api-nodejs-client) v2.0.4 - released on 5/17/2015
+* To install, use `$ npm install googleapis --save`
 
-[Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.2 - latest as of 5/26/15
+[Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.2 - released on 5/9/2015
+* To install, use `$ npm install multiparty`
 
-[Cors](https://github.com/troygoode/node-cors/) v2.6.0 - latest as of 5/26/15
+[Cors](https://github.com/troygoode/node-cors/) v2.6.1 - released on 5/27/2015
+* To install, use `$ npm install cors`
 
-[Chai](https://github.com/chaijs/chai) v2.3.0 - latest as of 5/26/15
+[Chai](https://github.com/chaijs/chai) v2.3.0 - released on 4/26/2015
+* To install, use `$ npm install chai`
 
-[Stylus](https://github.com/stylus/stylus) v0.51.1 - latest as of 5/26/15
+[Stylus](https://github.com/stylus/stylus) v0.51.1 - released on 4/28/2015
+* To install, use `$ npm install stylus`
 
-[Express](https://github.com/strongloop/express) v3.3.8
+[Express](https://github.com/strongloop/express) v3.3.8 - released before 3/4/2015
+* To install, use `$ npm install express`
+* For GRNsight to run, you must use an older version of this library than is currently released.
 
-[Jade](https://github.com/jadejs/jade) v1.10.0 - latest as of 5/26/15
+[Jade](https://github.com/jadejs/jade) v1.10.0 - released on 5/24/2015
+* To install, use `$ npm install jade`
 
-[Moment](https://github.com/moment/moment/) v2.10.3 - latest as of 5/28/15
-
-Suggestions: 
-* Put in code that actually installs the library.
-* instead of saying latest as of a certain date, look up the release dates of the versions you have up here.
-* Note different types of libraries, ones that break above a certain version versus not.
-* we need to decide on a timeline for when we check for updates.
+[Moment](https://github.com/moment/moment/) v2.10.3 - released on 5/12/2015
+* To install, use `$ npm install moment`
