@@ -41,4 +41,4 @@ demo-files|*all files in this folder*| | |All 4 of these files act as demos on G
 
 ## Error List in Code
 
-The error list in the code can be viewed [here].(https://github.com/dondi/GRNsight/blob/beta/server/controllers/spreadsheet-controller.js#L216)
+The error list in the code can be viewed [here](https://github.com/dondi/GRNsight/blob/beta/server/controllers/spreadsheet-controller.js#L216).
