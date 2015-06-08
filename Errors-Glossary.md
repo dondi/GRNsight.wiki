@@ -5,7 +5,7 @@
 ##Errors in Test Files
 All directories mentioned can be found in GRNsight>test-files.
 
-Some files mentioned relatedness. Unrelated means that two genes are affected, and they do not have a positive or negative relationship. Related means that two genes are affected, and they do have a positive or negative relationship.
+Some files mentioned relatedness. Unrelated means that two genes are affected, and they do not have a positive or negative relationship with any other genes in the matrix. Related means that two genes are affected, and they do have a positive or negative relationship either with each other or other genes in the matrix.
 
 *Side scroll in order to see the entire table.
 
