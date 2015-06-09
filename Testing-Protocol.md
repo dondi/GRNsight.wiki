@@ -59,3 +59,64 @@ adjacency-matrix-modifications|missing-value-network-only-output.xlsx|Missing va
 adjacency-matrix-modifications|missing-value-network-optimized-only-output.xlsx|Missing value in C4 in network optimized weights sheet only.
 adjacency-matrix-modifications|text-data-type-inside_related-both-output.xlsx|Changed data type in B7 from General to Text in both sheets.
 adjacency-matrix-modifications|text-data-type-inside_related-net-only-input.xlsx|Changed data type in B7 from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-inside_related-net-only-output.xlsx|Changed data type in B7 from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-inside_related-net-op-only-output.xlsx|Changed data type in B7 from General to Text in network optimized weights sheet only.
+adjacency-matrix-modifications|text-data-type-inside-unrelated-both-output.xlsx|Changed data type in B2 (contains 0) from General to Text in both sheets.
+adjacency-matrix-modifications|text-data-type-inside-unrelated-net-only-input.xlsx|Changed data type in B2 (contains 0) from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-inside-unrelated-net-only-output.xlsx|Changed data type in B2 (contains 0) from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-inside-unrelated-net-op-only-output.xlsx|Changed data type in B2 (contains 0) from General to Text in network optimized weights sheet only.
+adjacency-matrix-modifications|text-data-type-outside-both-output.xlsx|Changed data type in D25 (outside of matrix, contains no data) from General to Text in both sheets.
+adjacency-matrix-modifications|text-data-type-outside-net-only-input.xlsx|Changed data type in D25 (outside of matrix, contains no data) from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-outside-net-only-output.xlsx|Changed data type in D25 (outside of matrix, contains no data) from General to Text in network sheet only.
+adjacency-matrix-modifications|text-data-type-outside-net-op-only-output.xlsx|Changed data type in D25 (outside of matrix, contains no data) from General to Text in network optimized weights sheet only.
+adjacency-matrix-modifications|value-replaced-w-spaces-both-output.xlsx|Replaced the value in C4 with space characters in both sheets.
+adjacency-matrix-modifications|value-replaced-w-spaces-net-op-only-output.xlsx|Replaced the value in C4 with spaces 
+in network optimized weights sheet only.
+adjacency-matrix-modifications|value-replaced-w-spaces-net-only-input.xlsx|Replaced the value in C4 with spaces in the network sheet only.
+adjacency-matrix-modifications|value-replaced-w-spaces-net-only-output.xlsx|Replaced the value in C4 with spaces in the network sheet only.
+gene-name-modifications|duplicate-gene-side-and-top-input.xlsx|Created a duplicate row and a duplicate column of ACE2 in the network sheet. The duplicate gene is adjacent to the original in both the column and the row.
+gene-name-modifications|duplicate-gene-side-and-top-nonadjacent-input.xlsx|Created a duplicate row and a duplicate column of ACE2 in the network sheet. The duplicate gene is several genes away from the original in both the row and column.
+gene-name-modifications|duplicate-gene-side-and-top-output.xlsx|Created a duplicate row and duplicate column of ACE2 in both sheets. The duplicate gene is adjacent to the original.
+gene-name-modifications|duplicate-gene-side-and-top-nonadjacent-output.xlsx|Created a duplicate row and a duplicate colun of ACE2 in both sheets. The duplicate row is several genes away from the original.
+gene-name-modifications|duplicate-gene-side-input.xlsx|Created a duplicate row of ACE2 in the network sheet. The duplicate gene is adjacent to the original.
+gene-name-modifications|duplicate-gene-side-nonadjacent-input.xlsx|Created a duplicate row of ACE2 in the network sheet. The duplicate gene is several genes away from the original.
+gene-name-modifications|duplicate-gene-side-output.xlsx|Created a duplicate row of ACE2 in both sheets. The duplicate gene is adjacent to the original.
+gene-name-modifications|duplicate-gene-side-nonadjacent-output.xlsx|Created a duplicate row of ACE2 in both sheets. The duplicate row is several genes away from the original.
+gene-name-modifications|duplicate-gene-top-input.xlsx|Created a duplicate column of ACE2 in the network sheet. The duplicate gene is adjacent to the original.
+gene-name-modifications|duplicate gene-top-nonadjacent-input.xlsx| Created a duplicate column of ACE2 in both sheets. The duplicate column is several genes away from the original.
+gene-name-modifications|duplicate-gene-top-output.xlsx|Created a duplicate column of ACE2 in both sheets. The duplicate column is adjacent to the original.
+gene-name-modifications|duplicate-gene-top-nonadjacent-output.xlsx|Created a duplicate column of ACE2 in both sheets. The duplicate row is several genes away from the original.
+gene-name-modifications|long-gene-name-input.xlsx|Changed ACE2 to ACE2QWERTYUIO in both the row and column of the network sheet.
+gene-name-modifications|long-gene-name-output.xlsx|Changed ACE2 to ACE2QWERTYUIO in both the row and column of both sheets.
+gene-name-modifications|mismatched-case-related-input.xlsx|In the column of the network sheet only, the gene is named 'ace2' but in the row, the gene is named 'ACE2'.
+gene-name-modifications|mismatched-case-related-output.xlsx|In the column of both sheets, the gene is named 'ace2', but in the row, the gene is named 'ACE2'. 
+gene-name-modifications|mismatched-case-unrelated-input.xlsx|In the column of the network sheet only, the gene is named 'abf1', but in the row, the gene is named 'ABF1'.
+gene-name-modifications|mismatched-case-unrelated-output.xlsx|In the column of both sheets, the gene is named 'abf1', but in the row, the gene is named 'ABF1'. 
+gene-name-modifications|missing-gene-name-side-input.xlsx|Removed ACE2 from row on network sheet only.
+gene-name-modifications|missing-gene-name-side-output.xlsx|Removed ACE2 from row on both sheets.
+gene-name-modifications|missing-gene-name-top-and-side-input.xlsx|Removed ACE2 from row and column on network sheet only.
+gene-name-modifications|missing-gene-name-top-and-side-output.xlsx|Removed ACE2 from row and column on both sheets.
+gene-name-modifications|missing-gene-name-top-input.xlsx|Removed ACE2 from column of network sheet only.
+gene-name-modifications|missing-gene-name-top-output.xlsx|Removed ACE2 from column of both sheets.
+gene-name-modifications/special-character-tests|*****-related-input.xlsx|Added indicated special character to the end of ACE2 on both the row and column of the network sheet.
+gene-name-modifications/special-character-tests|*****-related-output.xlsx|Added indicated special character tothe end of ACE2 on both the row and column of both sheets.
+gene-name-modifications/special-character-tests|*****-unrelated-input.xlsx|Added indicated special character to the end of ABF1 on both the row and column of the network sheet only.
+gene-name-modifications/special-character-tests|*****-unrelated-output.xlsx|Added indicated special character to the end of ABF1 on both the row and column of both sheets.
+graph-tests|asymmetrical-disordered-input.xlsx|Different genes are in different orders in the rows and columns in the network sheet only.
+graph-tests|asymmetrical-more-source-genes.xlsx|Different genes are in different orders in the rows and columns, and there is an extra source (column) gene.
+graph-tests|asymmetrical-more-target-genes.xlsx|Different genes are in different orders in the rows and columns, and there is an extra target (row) gene.
+graph-tests|check-self-referential-width.xlsx|Created self-referential arrows between all of the genes with varying weights.
+graph-tests|dCIN5GendronModel1.xlsx|User created file with extraneous NaN and undefined data.
+graph-tests|test-range-edge-sizes.xlsx|Created edges between different genes of varying weights.
+graph-tests/different-sized-networks|*****-genes-*****-edges.xlsx|Created sheets with varying numbers of genes and edges to check upload time of large sheets and test for network size warning and error messages.
+sheet-modifications|extra-sheet-input.xlsx|Added an extra sheet named "Extra Sheet" with a couple fragments of text across several cells.
+sheet-modifications|extra-sheet-output.xlsx|Added and extra sheet named "Extra Sheet" with a couple fragments of text.
+sheet-modifications|missing-sheet-input.xlsx|Deleted an unnecessary sheet for creating the graph from the workbook.
+sheet-modifications|missing-sheet-output.xlsx|Deleted the network_optimized_weights sheet from the workbook.
+sheet-modifications|sheet-names-switched-output.xlsx|Switched network and network_optimized_weights sheet names.
+sheet-modifications|wrong-sheet-name-input.xlsx|Recreated the matrix originally in the network sheet in another sheet named "Wrong Sheet Name". 
+sheet-modifications|wrong-sheet-name-output.xlsx|Recreated the matrix originally in network optimized weights sheet in another sheet named "Wrong Sheet Name".
+sheet-modifications/cell-A1-modifications|*****-a1-input.xlsx|Inserted the indicated special character/gene into the A1 cell in the network sheet.
+sheet-modifications/cell-A1-modifications|*****-a1-output.xlsx|Inserted the indicated special character/gene to the A1 cell in both sheets.
+wrong-file-type|wrong-file-type1.pdf|A random pdf file.
+wrong-file-type|wrong-file-type2.pnd|A random png file.
