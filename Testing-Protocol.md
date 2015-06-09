@@ -40,20 +40,22 @@ GRNsight State Diagram for the Locking, Unlocking, and Resetting of Nodes
 
 
 Test Files and Expected Outcomes:
-* File Modifications - all files in this folder are the wrong file type and should return an error.
-* Gene Name Modifications>Duplicate gene... - all files in this series have a duplicate gene name and should return an error.
-* Gene Name Modifications>Extra characters in gene name - all files in this series have gene names with too many characters and should return an error.
-* Gene Name Modifications>Long gene name - contains a gene with too many characters in its name and should return an error.
-* Gene Name Modifications>Lower case - all files in this series contain a lower case gene name, but should upload correctly.
-* Gene Name Modifications>Missing gene name - all files in this series contain a missing gene name on either the top or side, but should upload correctly
-* Gene Name Modifications>Special Character Tests - all files in this folder contain a gene name with a special character, but should upload correctly.
-* Graph Tests - all files in this folder should upload correctly.
-* Matrix Modifications>Asymmetric gene order - all files in this series contain a shuffled gene order on top vs. side, but should upload correctly.
-* Matrix Modifications>Extra data in random cell - all files in this series contain a data point outside of the matrix, and should return an error.
-*  Matrix Modifications>Missing value - all files in this series contain a missing value within the matrix, and should return an error.
-* Matrix Modifications>Text_Data_Type - all files in this series contain a data type that has been changed to text, but should upload correctly.
-* Matrix Modifications>Value replaced with spaces - all files in this series contain a value that has been replaced with spaces, and should return an error.
-* Sheet Modifications>Extra Sheet - all files in this series contain an extra sheet, but should upload correctly.
-* Sheet Modifications>Missing Sheet - all files in this series contain a missing sheet (not net or net op), but should upload correctly.
-* Sheet Modifications>Sheet names switched - the net and net op sheet names have been switched, but the file should upload correctly.
-* Sheet Modifications>Wrong Sheet Name - all files in this series contain either net or net op sheets with the wrong name, but should upload correctly so long as the net and net op sheets are still in the file.
+
+Folder Name|File Name|Modifications Made
+----|----|----
+adjacency-matrix-modifications|asymmetric-gene-order-input.xlsx|Copy and pasted (transposed) the target genes to source genes in the network sheet only. Switched the position of several source genes in the network sheet only.
+adjacency-matrix-modifications|asymmetric-gene-order-output.xlsx|Copy and pasted (transposed) the target genes to source genes in both sheets. Switched the position of several source genes in both sheets.
+adjacency-matrix-modifications|empty-column-input.xlsx|Deleted all data in column G in the network sheet.
+adjacency-matrix-modifications|empty-column-output.xlsx|Deleted all data in column G in both sheets.
+adjacency-matrix-modifications|empty-row-input.xlsx|Deleted all data in row in the network sheet.
+adjacency-matrix-modifications|empty-row-output.xlsx|Deleted all data in row in both sheets.
+adjacency-matrix-modifications|extra-data-random-cell-both-output.xlsx|0 in R31 (outside of the matrix) in both sheets.
+adjacency-matrix-modifications|extra-data-random-cell-network-only-input.xlsx|0 in R31 (outside of the matrix) in network sheet only.
+adjacency-matrix-modifications|extra-data-random-cell-network-only-output.xlsx|0 in R31 and L29 (outside of the matrix) in network sheet only.
+adjacency-matrix-modifications|extra-data-random-cell-network-optimized-only-output.xlsx|0 in Q31 (outside of the matrix) in network optimized weights sheet only.
+adjacency-matrix-modifications|missing-value-both-sheets-output.xlsx|Missing value in C4 in both sheets.
+adjacency-matrix-modifications|missing-value-network-only-input.xlsx|Missing value in C4 in network sheet only.
+adjacency-matrix-modifications|missing-value-network-only-output.xlsx|Missing value in C4 in network sheet only.
+adjacency-matrix-modifications|missing-value-network-optimized-only-output.xlsx|Missing value in C4 in network optimized weights sheet only.
+adjacency-matrix-modifications|text-data-type-inside_related-both-output.xlsx|Changed data type in B7 from General to Text in both sheets.
+adjacency-matrix-modifications|text-data-type-inside_related-net-only-input.xlsx|Changed data type in B7 from General to Text in network sheet only.
