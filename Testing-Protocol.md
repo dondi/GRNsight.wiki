@@ -4,12 +4,22 @@
 
 ## Automated Testing Protocol
 
-All automated testing is done through command line.
+These instructions assume you already have [Nodejs](https://nodejs.org/) installed.
 
-1. Clone the GRNsight library from GitHub with `$ git clone https://github.com/dondi/GRNsight.git`.
-2. Enter into the GRNsight library with `$ cd path/GRNsight`.
-3. Ensure that all [required libraries](https://github.com/dondi/GRNsight/wiki/Library-Requirements) are installed at this level.
-4. Run `GRNsight User$ make test`.
+1. Clone the GRNsight library from GitHub
+
+    $ git clone https://github.com/dondi/GRNsight.git 
+
+2. Navigate to the server directory
+
+    $ cd ~/GRNsight 
+
+3. Ensure that all [required libraries](https://github.com/dondi/GRNsight/wiki/Library-Requirements) are installed.  
+
+4. Run the unit tests with [Mocha](http://mochajs.org/)
+
+    $ make test 
+
 *All written unit tests can be seen in [GRNsight/test/test.js](https://github.com/dondi/GRNsight/blob/master/test/test.js).
 
 
