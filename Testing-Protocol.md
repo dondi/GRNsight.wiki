@@ -5,7 +5,7 @@
 ## Automated Testing Protocol
 
 Before running any unit tests, you must first install the dependencies. 
-These instructions assume you already have [Nodejs](https://nodejs.org/) installed.
+These instructions assume you already have [Node.js](https://nodejs.org/) installed.
 
 1. Navigate to the GRNsight directory
 ```
