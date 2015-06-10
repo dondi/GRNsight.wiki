@@ -57,7 +57,7 @@ GRNsight State Diagram for the Locking, Unlocking, and Resetting of Nodes
 
 Test Files and Expected Outcomes:
 
-Folder Name|File Name|Modifications Made
+Folder Name|File Name|Content Characteristics 
 ----|----|----
 adjacency-matrix-modifications|asymmetric-gene-order-input.xlsx|Copy and pasted (transposed) the target genes to source genes in the network sheet only. Switched the position of several source genes in the network sheet only.
 adjacency-matrix-modifications|asymmetric-gene-order-output.xlsx|Copy and pasted (transposed) the target genes to source genes in both sheets. Switched the position of several source genes in both sheets.
