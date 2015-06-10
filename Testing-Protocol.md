@@ -1,5 +1,6 @@
-####Table of Contents
-
+###Table of Contents
+[Automated Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol#automated-testing-protocol)  
+[Manual Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol#manual-testing-protocol)
 
 ## Automated Testing Protocol
 
