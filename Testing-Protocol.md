@@ -4,22 +4,19 @@
 
 ## Automated Testing Protocol
 
+Before running any unit tests, you must first install the dependencies. 
 These instructions assume you already have [Nodejs](https://nodejs.org/) installed.
 
-1. Clone the GRNsight library from GitHub
+1. Navigate to the GRNsight directory
+```
+$ cd ~/GRNsight 
+```
+2. Ensure that all [required libraries](https://github.com/dondi/GRNsight/wiki/Library-Requirements) are installed.  
 
-    $ git clone https://github.com/dondi/GRNsight.git 
-
-2. Navigate to the server directory
-
-    $ cd ~/GRNsight 
-
-3. Ensure that all [required libraries](https://github.com/dondi/GRNsight/wiki/Library-Requirements) are installed.  
-
-4. Run the unit tests with [Mocha](http://mochajs.org/)
-
-    $ make test 
-
+3. Run the unit tests with [Mocha](http://mochajs.org/)
+```
+$ make test 
+```
 *All written unit tests can be seen in [GRNsight/test/test.js](https://github.com/dondi/GRNsight/blob/master/test/test.js).
 
 
