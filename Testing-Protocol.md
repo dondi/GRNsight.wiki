@@ -49,6 +49,8 @@ _All testing should be done on the beta page of the website._
 26. Go to Edit > Preferences and select "Format edges based on optimized weight parameters". Ensure that a check appears next to this option.
 27. Reload the unweighted GRN. Its appearance should be as it was before.
 28. Load a weighted GRN. It should appear with colored lines and both arrowheads and repressor bars.
+29. Upload test-files/graph-tests/all-positive-weights.xlsx. It should appear with magenta, pointy arrow edges in all 14 edge widths.
+30. Upload test-files/graph-tests/all-negative-weights.xlsx. It should appear with cyan, repressor bar edges in all 14 edge widths.
 
 GRNsight State Diagram for the Locking, Unlocking, and Resetting of Nodes
 
