@@ -17,7 +17,7 @@ $ cd ~/GRNsight
 ```
 $ make test 
 ```
-*All written unit tests can be seen in [GRNsight/test/test.js](https://github.com/dondi/GRNsight/blob/master/test/test.js).
+*All written unit tests can be seen in [GRNsight/test](https://github.com/dondi/GRNsight/tree/beta/test). These tests are organized so that all unit test functions have been consolidated in [test.js](https://github.com/dondi/GRNsight/blob/beta/test/test.js), and all test calls are made in separate files according to the category in which the test file resides in the [test-files folder](https://github.com/dondi/GRNsight/tree/beta/test-files).
 
 
 ## Manual Testing Protocol
