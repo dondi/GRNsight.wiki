@@ -1,4 +1,4 @@
-Nicole A. Anguiano, Anindita Varshneya, Kam D. Dahlquist, John David N. Dionisio, and Ben G. Fitzpatrick
+Anindita Varshneya, Nicole A. Anguiano, Kam D. Dahlquist, John David N. Dionisio, and Ben G. Fitzpatrick
 
 Department of Electrical Engineering & Computer Science, Department of Biology, Department of Mathematics, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045 USA
 
