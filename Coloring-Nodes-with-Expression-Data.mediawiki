@@ -1,0 +1,6 @@
+This page will serve as a discussion space for the design of the new feature of coloring nodes with expression data.
+
+Based on a face-to-face meeting between @dondi and @kdahlquist on 8/27/15, the following needs to be considered:
+# Based on the format of the GRNmap input and output Excel workbooks, expression data will need to be read from one of several different worksheets (specified by the GRNsigt user):
+#* STRAIN_log2_expression
+#* STRAIN_log2_optimized_expression
