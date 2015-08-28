@@ -7,7 +7,7 @@ Based on a face-to-face meeting between @dondi and @kdahlquist on 8/27/15, the f
 # The data will have from 1 to n replicates for the log2 fold changes (the replicates will potentially need to be averaged by GRNsight)
 # We will want to have one stripe per timepoint.
 #* If the spreadsheet is coming from GRNmap, it would have a minimum of 3 timepoints (since you would need that for the modeling), but we should plan for 1 to n timepoints.
-# We need to determine the color-coding criterion:
+# We need to determine the color-coding criteria:
 #* Threshold and one color vs. quantized vs. continuous spectrum
 #* The colors chosen should be consistent with our edge colors and with a black label being seen on top of it.
 #* Explore the option to include a "significance" criterion (minimum log fold change, p values)
