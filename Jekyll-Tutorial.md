@@ -1,7 +1,7 @@
-The purpose of this tutorial is threefold:
-1. To make sure you have everything you need to run Jekyll
-2. To introduce you to the syntax and weirdness of Jekyll by running you through creating a simple site in Jekyll
-3. To explain how Jekyll works with github, and what this means for GRNsight. 
+The purpose of this tutorial is threefold:  
+1. To make sure you have everything you need to run Jekyll.  
+2. To introduce you to the syntax and weirdness of Jekyll by running you through creating a simple site in Jekyll.  
+3. To explain how Jekyll works with github, and what this means for GRNsight.  
 
 Let's begin! 
 
@@ -15,26 +15,34 @@ Now to the tutorial.
 
 ### Getting Homebrew:
 
-Homebrew is lovely and you should definitely have it. Now if you go to the homebrew site to install it, you'll notice they give you a ruby command. If you already have ruby (macs come with it standard as long as you have xcode I'm pretty sure), then you can just run the command 
+Homebrew is lovely and you should definitely have it. Now if you go to the homebrew site to install it, you'll notice they give you a ruby command. If you already have ruby (macs come with it standard as long as you have xcode I'm pretty sure), then you can just run the command:  
+    
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
 in the terminal. If you're on a windows machine, you'll need to go through some extra steps, but we'll just assume that you're not for now.
 
 ### Updating Ruby:
 
-Alright, so you've got homebrew! Now just run the command 
+Alright, so you've got homebrew! Now just run the command: 
+  
     brew install ruby
+
 and you'll automatically download the latest version of ruby! Yay!
 
 ### Getting RubyGems:
 
-Alright, so you've got ruby, now you need rubyGems! Download the file rubygems-2.4.8.zip from [here](https://rubygems.org/pages/download) and extract it. Unzip it, then go your snazzy terminal and cd into the directory that you unzipped it to. Run the command
+Alright, so you've got ruby, now you need rubyGems! Download the file rubygems-2.4.8.zip from [here](https://rubygems.org/pages/download) and extract it. Unzip it, then go your snazzy terminal and cd into the directory that you unzipped it to. Run the command: 
+ 
     ruby setup.rb
+
 and you're good!
 
 ### The Main Event: Jekyll!
 
-So you've got all the prerequisites and now you're finally ready for to get Jekyll. Well, it's super easy! Just run this command
+So you've got all the prerequisites and now you're finally ready for to get Jekyll. Well, it's super easy! Just run this command:  
+
     gem install jekyll
+
 and you have jekyll! Whew!
 
 ## Part Two: Getting Acquainted with Jekyll
@@ -48,7 +56,7 @@ First things first, decide a directory you want to keep your tutorial site in. I
 4. An index.html file
 
 Here's what your directory should look like after you get all those made. They can be empty for now:
-![](https://gm1.ggpht.com/G_ngExCsKGsWlF22_nkGQC_4DGQzIqoPDlAHiHSIWFsJEtl371Y_yyBX-9xdGWrAVKwUSQGcJuWX1OgDgsIpy-5Ey8afBeDhsBhcGYWZKPsYJtJfYL6dhjzOUP4bl3OqvJG-dD9paclH6vVR3nYJo-AGZGUDsl9TE5dek8CxGjKTy9GavlqiPK7ap1cpGTU7VwTSxwmF5PnmatjzmsVObLpY2HogHiX0r4S42dATniuq0tyEUbmvvchOyFvFngAlE0sE5I7jgOAAGlUAx5NU1yCdyfiAoXNnY8WzJcTgg-PgTnGRf82E-VLfFsk3Xed_iOKdSE1KYzHwuPuKCVcnQJWxj_SZg0oHwNo4E9RzNmMP9ACKpm-rgJ1gMVtD83O8FcXa7wCVJK9dsnHgAZoYapM5zHA2fXfoq6HnNfCuUFcW53wpzLR5oc5zuh8QDLABwNngVdLXTbD70HqHG2lIpERWBd7xtlv4flUTSMGw0M-4KVKNVZ1f1EYsEtemUpWmS3_gp3VU7wU4GPq8gvkMwzOcj9l9Ii1y8rDSeDc-OJU_T6exU4k88PJduJmcz9xAp_-nYNM-mZl1p6c3GhbgEpHt1kZzoYdKAe5t0G5bPusWYrWnmowAPVJJpvz9CPM6EQyVd1I30lfHtNV74M4j1UT-pFX6ng=w800-h420-l75-ft)
+![](http://puu.sh/kct4d/e44c89badd.png)
 
 The box in yellow is the important stuff. The stuff on the left is just the main directory and the absolute mess that I call my Documents folder.
 
