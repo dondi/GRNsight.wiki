@@ -60,18 +60,18 @@ So let's start at the top: _config.yml.
 
 The _config.yml is basically - well, a config file for jekyll. It's what tells jekyll what to do and what properties to have. For our basic website, let's set up our _config.yml like this (this configuration was initially taken from [here](http://code.tutsplus.com/tutorials/using-jekyll--cms-20956), and I edited it a bit since it was out of date):
 
-* Dependencies
-markdown:      rdiscount
-highlighter:      pygments
+**Dependencies**  
+markdown:      rdiscount  
+highlighter:      pygments  
 
-* Permalinks
-permalink:        pretty
+**Permalinks**  
+permalink:        pretty  
 
-* Server
-destination:      _gh_pages
-host:                127.0.0.1
-port:                 3000
-baseurl:            
-encoding:         UTF-8
+**Server**  
+destination:      _gh_pages  
+host:                127.0.0.1  
+port:                 3000  
+baseurl:              
+encoding:         UTF-8  
 
 So now that's a lot of random stuff right there, but it's all important, even if not necessarily right now. 
