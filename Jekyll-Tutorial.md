@@ -148,3 +148,5 @@ That's all you need for now! Here's what my default.html file looked like after 
 Now you may notice something weird about the spacing. When Jekyll creates the static files, the includes and content are injected exactly as you've created them. Now, that may not make a whole lot of sense now, but you'll see what I mean later. Basically, I space it that way so that the spacing of the html of the static site isn't weird. 
 
 Now to make our include file for head.html! Go to the _includes folder and make a file called "head.html".
+
+![](http://puu.sh/kcDrv/e9df05ccb9.png)
