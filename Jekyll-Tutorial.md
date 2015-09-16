@@ -112,7 +112,7 @@ This just specifies the encoding type. UTF-8 for the win!
 Now that I've rambled on about the config file for 20 minutes and you've got a config file set up however you want, I'm going to go out of order and move to the _layouts folder. The _layouts and _includes folders are where the magic happens, and it all starts in _layouts.
 
 
-_Layouts and Includes:_
+### Layouts and Includes
 
 When you make a website, you have your usual collection of things you add, right? You add your `<!doctype html>` and your `<html>` and your `<head>` and your `<body>`. Then you put in all your content. Well prepare to have your mind blown, because Jekyll will change the way you have coded HTML all your life... sort of. 
 
@@ -150,3 +150,187 @@ Now you may notice something weird about the spacing. When Jekyll creates the st
 Now to make our include file for head.html! Go to the _includes folder and make a file called "head.html".
 
 ![](http://puu.sh/kcDrv/e9df05ccb9.png)
+
+Edit that file, and instead of adding in the usual elements, just put in `<head>` and `</head>` The absolute only thing this file will contain is our header! Now you can just smoosh in between those two things exactly what you'd normally have in the head - a title, meta, and maybe some links to some stylesheets. For now, just put in the title and meta tags. Now for the title, I'm going to make my title look like this:
+
+    <title>{{ page.title }}</title>
+
+`{{ page.title }}` is jekyll-ese for the title you give to the webpage using this layout! You'll see how that's used in just a bit when we start making our index.html.
+Here's what my header looked like when I was done:
+
+![](http://puu.sh/kcYYT/d82a379dac.png)
+
+Remember what I said about spacing? I'm leaving the spacing of this file like so you can see exactly what I meant by that later. 
+
+Alright, now that we've got out default layout and our one include, now it's time to actually make our index.html file! Open up your index.html file. At the very tippy top of the file, add this:
+
+    ---
+    layout: default
+    title: My Site
+    ---
+
+This is called the "Front Matter". What does all of that mean? Well, the three dashes above and below are required for jekyll, so don't forget about those. "layout" specifies which layout you want to use for this file. For us, we only have one layout right now - default.html - so we'll chose the layout default. "title" is whatever you want `{{ page.title }}` to equal! Remember how our header title was page.title? Well, whatever you put in the "title" field will be made into your page title! You can add really anything you want up here so long as it isn't a reserved name in jekyll. They all serve as variables that can be accessed at page.variablename. 
+
+Now that you've added that to the file, let's actually put in some content! Anything you write in this page will make up the `{{ content }}` portion of the template. I'm going to just make a simple paragraph and write "Hello world" in it. Here's what my index.html looks like now: 
+
+![](http://puu.sh/kcZ57/242a54b581.png)
+
+Now we're ready to rumble! Let's make our site!
+
+### Running Jekyll:
+
+Cd into your directory (for me, it's "jekylltut"), and run this command:
+
+    jekyll serve
+
+It's going to spit out a screen that looks somewhat like this:
+
+![](http://puu.sh/kcZ9o/e70b58e094.png)
+
+(note: you see the double slashes after 127.0.0.1:3000? That's because I was an idiot and had the baseurl at / instead of a blank for the first like.. 45 minutes of doing this tutorial. Don't do what I did. Yours shouldn't look like that. Jekyll will automatically append a / to the end of whatever you put in the baseurl if you have anything there, which resulted in a stupid double slash. That's also why above I said the baseurl would be "/GRNsight" not "/GRNsight/", because jekyll will add that ending slash for you. Anyways, enough rambling. Back to the tutorial.)
+
+Remember what I was saying about a testing site? Well, this is your testing site! For me, it's hosted at 127.0.0.1:3000, also known as localhost:3000. So if I go over there, I can see the static version of my site! So if I go to localhost:3000, I'm met with this lovely screen:
+
+![](http://puu.sh/kcZdq/7ee182bb19.png)
+
+Now the sweet thing about jekyll is.. you don't need to bring down the server in order to make changes! As you change files, jekyll will automatically regenerate this test site for you. I should probably note that you WILL need to reload for changes to _config.yml, because that is only read a single time. So if you change the config file, you may need to reload. For all other files though, you're good to go as soon as you save the file!
+
+So say I wanted to change it from "Hello world" to "Hello worlds"? I could just go ahead and change it and then the change would appear on refresh. Pretty cool!
+
+If you go into your directory, you'll see that there's a new folder that your static site has been generated in. For me, it's the folder "_gh_pages". Opening up this folder gives you the files for the static site. All I have in my _gh_pages folder is a lonely index.html. We'll change that in a bit.
+
+BUT FIRST... Let's talk a bit about spacing. 
+
+#### Spacing:
+
+When I refer to spacing, I'm not talking about the webpage that you see, I'm talking about the spacing in the code itself. So, let's take a look at the generated index.html in the "_gh_pages" folder. If you spaced your code exactly the way I did, your index.html should look something like this:
+
+![](http://puu.sh/kcZg2/e95cf6ccca.png)
+
+The spacing of the head and the paragraph are all off! That's because the content is injected into the html EXACTLY as you wrote it. So because I put in no spaces before the header or the content, all the spacing is wrong! Some people may not care about that, but I personally like my code to be spaced all nice and organized, so I'm going to adjust my header to have 1 tab (actually 4 spaces) over, and my content to have 2 tabs (8 spaces) over. So they look like this:
+
+_head.html_  
+![](http://puu.sh/kcZiq/8911b8738b.png)
+
+_index.html_  
+![](http://puu.sh/kcZjD/72b9c7d43b.png)
+
+If you look at the terminal where your jekyll server is running, you should see something like this:
+
+![](http://puu.sh/kcZlb/4e83ed57ea.png)
+
+This means the site has regenerated! So there's no need to relaunch the server to see changes in your code! Re-opening the static index.html, we can see it now looks like this:
+
+![](http://puu.sh/kcZm8/46bf6087b6.png)
+
+Much better! Be sure to keep spacing in mind when creating your includes. There may be some sort of option to change this, but I haven't found it for now, and it's not that big of a deal to space it out.
+
+Enough spacing talk for now! Let's talk a bit about how you can use templates, and then make our site pretty.
+
+### Adding more webpages:
+
+So the beauty of jekyll is that you only need to create one template, then insert content into it as needed. Let's make another file and call it "about.html". Put this in the same folder that your index.html is in (that is, don't make a new folder for it). Give it the same jekyll-ized front matter, using the default template and whatever title you want. Add any content you wish. Here's what my file looked like when I was done:
+
+![](http://puu.sh/kcZoU/5df8d77679.png)
+
+If you look into your _gh_pages folder now that you've added this folder, you'll probably notice that there is no about.html file. Rather, there is now an about folder containing an index.html! This means that if you want to link to this new file, you'll have to link to "about/" instead of "about.html". It makes the links look nicer, and is just something to keep in mind. I'm going to link to the about page in my index.html. The new index looks like this:
+
+![](http://puu.sh/kcZpZ/54ab5b7a97.png)
+
+You can test out your site to see what this looks like. Now that we've added another page, let's start making these pages pretty.
+
+### Adding extra files:
+
+Jekyll will ignore any folder that doesn't begin with a _ when it's generating the site. Because of this, we can store extra files like css, js, and images in any folder we choose so long as it doesn't start with an underscore! I'm going to go ahead and create a folder called "assets" in the "jekylltut" folder. Inside the assets folder, I'm going to make an additional folder: "css".
+
+![](http://puu.sh/kcZrD/eee4b0a6f2.png)
+
+I'm going to create a css file called "main.css", and put it in that folder. In the css file, I'm just going to create a style that changes the background color to a light blue.
+
+    body {
+	background-color: #CEF7FF;
+    }
+
+Now, we need to include this css file in our header! Inside the head.html file, I'm going to make a reference to the assets/css/main.css file. This is where baseurl comes in. 
+
+Remember that about.html is not located in the root directory - it's located in a separate folder called "about". If you tried to link the css file by using "assets/css/main.css", it would look for "about/assets/css/main.css" in the about page, since the header is the same for all of them! As a result, the css file would not apply to the about page, but would only apply to files that are in the root directory - which in this case, is only index.html. To get around this, we can utilize baseurl! Instead of making our link to our css file look like this: 
+
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+
+we should make it like this:
+
+    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/assets/css/main.css">
+
+That will make sure that every page with this header searches for the css files in the same spot (from the root directory) instead of from their own directory. Pretty cool! Now if you load your site, you'll see it's a nice shade of light blue, and our about page is also light blue!
+
+![](http://puu.sh/kcZvP/7bd3a29807.png)
+
+Link js files, images, and the such in exactly the same way. You can use site.baseurl in any file that jekyll reads - that is, you cannot use it in js (for example, to change the mouseover logo image in GRNsight. You'll have to hard-code that.) 
+
+For the last part of this piece of the tutorial, I'm going to add an image to the about page. I found an awesome image of the mona lisa drawn with a graphing calculator in my downloads folder, so I'm going to throw that on my about page. In the "assets" folder, I'm going to create a folder called "images" and throw in that image of the graphing calculator mona lisa.
+
+![](http://puu.sh/kcZx3/0e53912880.png)
+
+To link this to my about page, all I need to do is add in a reference to the image! When referencing the image, I'm going to use baseurl, since it can be used in the html pages too! So I added this line to my about.html file under my paragraph:
+
+    <img src="{{ site.baseurl }}/assets/images/monalisacalc.png">
+
+After saving, I loaded up the page and was greeted with this: 
+
+![](http://puu.sh/kcZyt/973645d51e.png)
+
+Beautiful.
+
+So some last few points:
+1. Use site.baseurl!
+2. When in doubt, check the generated static site file! Also check the generated js and such to make sure they're up to date if you're having problems!
+3. Keep good spacing (if you want)!
+4. The front matter is required on any page you want rendered with jekyll that isn't an include! Make variables in there and use them (see Step Three for more on this).
+
+## Part Three: Using Jekyll with GRNsight
+
+Now that you've got jekyll and know some of the basics, mosey on over to the GRNsight repo. Make sure that you've pulled the latest, jekyll-ized version. 
+
+### New requirements:
+
+You'll notice two new files in the repo: Gemfile and Gemfile.lock. That Gemfile is basically like a rubygems version of dependencies with node. The Gemfile.lock file makes sure you get the exact same versions of the rubygems that I have. However, before you can use the Gemfile, there's just one more thing you need: Bundle. All you have to do to install bundle is run the command
+
+    gem install bundler
+
+and you'll get bundle. Now you're ready to go!
+
+To get started with using Jekyll with GRNsight, cd into the GRNsight repo and run the command:
+
+    bundle install
+
+and it will install everything you need! Now you're ready to go. 
+
+You might notice is that there is no "_gh_pages" folder. That's because I put that in the .gitignore file. When you run the site locally on your machine, it will generate that folder for you. When you push the repo, that folder will be ignored. That folder can potentially break the way github handles the site, so.. make sure not to push that!
+
+Adding Jekyll to GRNsight didn't overall change much other than the inclusion of includes and layouts. However, there are some differences that need to be addressed. The first thing I'll talk about is the way that you launch the testing site. Which, by the way, you can preview the GRNsight site easily before pushing to the server!
+
+### The testing site:
+
+If you try to run "jekyll serve", you'll notice that it will throw errors at you. In gh_pages, you don't run jekyll serve. Instead, you run this command:
+
+    bundle exec jekyll serve
+
+This will prevent anything from erroring out, so make sure to utilize that whenever you're wanting to test github sites. 
+
+I set up the _config.yml with two things that are different from the previous tutorial, and these will slightly change how you view the testing site. The first is the inclusion of a baseurl that is not blank. This is because, like I said before, the site is hosted on [dondi.github.io/GRNsight/](dondi.github.io/GRNsight/), not [dondi.github.io](dondi.github.io). The second is the port. I made the port 3001 instead of 3000. Because of the inclusion of a baseurl and a different port, when you run "bundle exec jekyll serve", navigate to [localhost:3001/GRNsight/](localhost:3001/GRNsight/) to view the site. 
+
+### Changes:
+
+I moved the "stylesheets", "images", and "js" folders into a folder called "assets", and also renamed the "stylesheets" folder to "css". You'll notice in main.js, I changed the file path for the mouseover to "/GRNsight/assets/images/..." to account for the fact that you can't use site.baseurl in javascript files, and also the fact that the pages are generated in folders now. You'll see this if you run jekyll serve. 
+
+You're going to see site.baseurl pretty much everywhere in the includes, as well as in some of the content html files themselves.  This is to make sure everything renders properly. 
+
+### More changes:
+
+Aside from the billions of `{{ site.baseurl }}` inclusions, there's a few things that are changed. The two major things are the "modified" variable and the "version" variable (this is only in beta.html and index.html).
+
+"modified" is exactly what it sounds like. If you modify a file, change the value of this variable. This will write into the last modified section of that page exactly what the last modified date was! This means that the last modified can stay in the same place it was before, while remaining dynamic for each page. The "version" variable on the index and beta pages are the same way. They just contain the current version. There is no longer a need to hunt down where the last modified date is or the version is. Just change those variables and jekyll will change it for you. Simple as that!
+
+If you want to add something new to the sidebar or footer, the contents of both of those are located in "menu.html" (so changing that will change the content of both - yay!). All of the scripts we run are located in scripts.html.
+
+I think that's about it! If you read the jekyll tutorial above, you'll be able to make your way around everything pretty easily. 
