@@ -21,7 +21,7 @@
 * To install, use `$ npm install stylus`
 
 [Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2014
-* To install, use `$ npm install express`
+* To install, use `$ npm install express@v3.3.8`
 * For GRNsight to run, you must use an older version of this library than is currently released.
 
 [Jade](https://github.com/jadejs/jade) v1.10.0 - released on 5/24/2015
