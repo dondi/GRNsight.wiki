@@ -8,7 +8,6 @@ GRNsight is a web application and service for visualizing models of gene regulat
 
 Future Directions:
 * Adding node coloring
-*
 
 Abstract Guidelines: http://experimentalbiology.org/PDFS/2016/InstructionsGuidelines.aspx
 "Submit an Abstract" Page: http://submissions.mirasmart.com/EB2016/Splash.aspx
