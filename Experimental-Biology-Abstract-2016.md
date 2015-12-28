@@ -1,6 +1,6 @@
 Test-Driven Development Improves GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
-Anindita Varshneya, Nicole A. Anguiano, Mihir Samdarshi, John David N. Dionisio, and Ben G. Fitzpatrick, Kam D. Dahlquist, 
+Anindita Varshneya, Nicole A. Anguiano, Mihir Samdarshi, John David N. Dionisio, Ben G. Fitzpatrick, and Kam D. Dahlquist, 
 
 Department of Electrical Engineering & Computer Science, Department of Biology, Department of Mathematics, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045 USA
 
