@@ -1,13 +1,75 @@
 The production GRNsight server runs multiple processes, each accessed by the main GRNsight website (http://dondi.github.io/GRNsight) in specific contexts. These contexts are:
 
-* _master_: The most recent stable version of GRNsight
+* _production_: The most recent stable version of GRNsight
 * _beta_: The branch of GRNsight on which development is taking place
 
 For each version of GRNsight, two processes are then needed:
 
-* _server_: This is the process that accepts GRNmap spreadsheets and parses them into JSON objects for visualization by GRNsight
+* _server_: This is the process that accepts GRNmap spreadsheets and parses them into JSON objects for visualization by GRNsight; this process also interacts with Google Analytics to track site activity
 * _web-client_: This is the process that delivers the GRNsight user interface
 
-Thus, the GRNsight server runs a total of four processes: _master server_, _master web-client_, _beta server_, and _beta web-client_.
+Thus, the GRNsight server runs a total of four processes: _production server_, _production web-client_, _beta server_, and _beta web-client_.
 
 This document describes how the production GRNsight server is set up to run these four processes concurrently.
+
+# Server Processes
+
+Currently, `screen` is used for running the four GRNsight server processes. This lets the processes run “headless” while still keeping their console output available. To run the processes:
+
+## Clone the GitHub Repositories
+
+Clone the GitHub repository for GRNsight twice: once for the _production_ deployment and another for the _beta_ deployment. The clones should be given distinct destination directory names so you can tell them apart.
+
+    $ git clone https://github.com/dondi/GRNsight.git GRNsight-production
+    $ git clone https://github.com/dondi/GRNsight.git GRNsight-beta
+
+For the clone that will run the _beta_ version of GRNsight, make sure to checkout the `beta` branch.
+
+    $ cd GRNsight-beta
+    $ git checkout beta
+
+## Install Dependencies
+
+Follow the instructions in https://github.com/dondi/GRNsight/wiki/Running-the-Applications to get each clone ready.
+
+The GRNsight _production server_ should also have PEM files for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
+
+## Start the Processes
+
+The overall outline for starting each process is the same, differing in terms of directory and environment variables:
+
+1. Start `screen`
+2. `cd` to the appropriate directory
+3. Run `nodejs app.js` with the corresponding environment variables. (in some environments, the Node executable is named `node` alone; adjust accordingly)
+
+With this in mind, the specific instructions are as follows (using the target directories from the earlier examples).
+
+### _production server_
+
+    $ screen
+    $ cd GRNsight-production/server
+    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs app.js
+
+The values of `GRNsight service email` and `GRNmap service email` are private and must be acquired from the GRNsight principal investigators.
+
+### _production web-client_
+
+    $ screen
+    $ cd GRNsight-production/web-client
+    $ NODE_ENV=production nodejs app.js
+
+### _beta server_
+
+    $ screen
+    $ cd GRNsight-beta/server
+    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs app.js
+
+### _beta web-client_
+
+    $ screen
+    $ cd GRNsight-production/web-client
+    $ NODE_ENV=beta nodejs app.js
+
+Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
+
+# Server Paths
