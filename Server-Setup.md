@@ -67,7 +67,7 @@ The values of `GRNsight service email` and `GRNmap service email` are private an
 ### _beta web-client_
 
     $ screen
-    $ cd GRNsight-production/web-client
+    $ cd GRNsight-beta/web-client
     $ NODE_ENV=beta nodejs app.js
 
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
