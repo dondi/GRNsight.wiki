@@ -32,7 +32,7 @@ For the clone that will run the _beta_ version of GRNsight, make sure to checkou
 
 Follow the instructions in https://github.com/dondi/GRNsight/wiki/Running-the-Applications to get each clone ready.
 
-The GRNsight _production server_ should also have PEM files for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
+The GRNsight _production server_ should also have PEM files in the `server` subdirectory for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
 
 ## Start the Processes
 
