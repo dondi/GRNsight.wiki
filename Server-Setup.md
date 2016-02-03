@@ -73,3 +73,21 @@ The values of `GRNsight service email` and `GRNmap service email` are private an
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
 
 # Server Paths
+
+The four processes can coexist because they all run on different ports. To hide these ports from the outside, the GRNsight server uses [Nginx](https://www.nginx.com) to map paths to ports:
+
+    location /server/ {
+        proxy_pass http://localhost:3000/;
+    }
+
+    location /client/ {
+        proxy_pass http://localhost:3001/;
+    }
+
+    location /beta/server/ {
+        proxy_pass http://grnsight.cs.lmu.edu:4000/;
+    }
+
+    location /beta/client/ {
+        proxy_pass http://grnsight.cs.lmu.edu:4001/;
+    }
