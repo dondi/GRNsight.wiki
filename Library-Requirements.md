@@ -30,7 +30,7 @@
 [Moment](https://github.com/moment/moment/) v2.10.3 - released on 5/12/2015
 * To install, use `$ npm install moment`
 
-[Should](https://github.com/tj/should.js/) v8.2.1 - released on 1/25/2016
+[Should](https://github.com/tj/should.js/) v8.2.1 - released on 1/26/2016
 * To install, use `$ npm install should`
 
 [Supertest](https://github.com/visionmedia/supertest) v1.1.0 - released on 8/26/2015
