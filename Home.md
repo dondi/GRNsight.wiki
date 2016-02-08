@@ -17,6 +17,7 @@ Welcome to the GRNsight wiki!
 * [WCBSURC 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/WCBSURC--2015-Abstract)
 * [SURP 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
 * [Experimental Biology 2016 Abstract](https://github.com/dondi/GRNsight/wiki/Experimental-Biology-Abstract-2016)
+* [LMU Undergraduate Research Symposium 2016 Abstract](https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2016-Abstract)
 
 ### Meeting Notes
 * [F2F Meeting 2-6-14] (https://github.com/dondi/GRNsight/wiki/F2F Meeting 2-6-14)
