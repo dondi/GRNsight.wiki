@@ -7,18 +7,21 @@
 
 [Google Apis](https://github.com/google/google-api-nodejs-client) v2.0.4 - released on 5/17/2015
 * To install, use `$ npm install googleapis --save`
+* Currently using v1.1.5 in beta (v1.1.3 in master)
 
 [Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.2 - released on 5/9/2015
 * To install, use `$ npm install multiparty`
 
 [Cors](https://github.com/troygoode/node-cors/) v2.6.1 - released on 5/27/2015
 * To install, use `$ npm install cors`
+* Currently using v2.4.1 (v2.2.1 in master)
 
 [Chai](https://github.com/chaijs/chai) v2.3.0 - released on 4/26/2015
 * To install, use `$ npm install chai`
 
 [Stylus](https://github.com/stylus/stylus) v0.51.1 - released on 4/28/2015
 * To install, use `$ npm install stylus`
+* On beta v0.47.1, on master v0.42.1
 
 [Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2014
 * To install, use `$ npm install express@v3.3.8`
@@ -26,6 +29,7 @@
 
 [Jade](https://github.com/jadejs/jade) v1.10.0 - released on 5/24/2015
 * To install, use `$ npm install jade`
+* Currently on beta v1.3.1, master v1.3.0
 
 [Moment](https://github.com/moment/moment/) v2.10.3 - released on 5/12/2015
 * To install, use `$ npm install moment`
