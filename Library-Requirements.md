@@ -1,3 +1,8 @@
+[Node.js/NPM](https://nodejs.org/) v1.1.0 (node.js)& v2.8.1 (NPM) - released on 2/3/2015 (node.js) & released on 4/12/2015
+* To install, go to https://nodejs.org/en/download/
+* NPM is bundled with node.js
+* For GRNsight to run, you must have at least the version specified.
+
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.4.0 - released on 2/6/2014
 * To install, use `$ npm install node-xlsx@0.4.0`
 * For GRNsight to run, you must use an older version of this library than is currently released.
