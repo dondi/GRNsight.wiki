@@ -44,6 +44,12 @@ The overall outline for starting each process is the same, differing in terms of
 
 With this in mind, the specific instructions are as follows (using the target directories from the earlier examples).
 
+### _production web-client_
+
+    $ screen
+    $ cd GRNsight-production/web-client
+    $ NODE_ENV=production nodejs app.js
+
 ### _production server_
 
     $ screen
@@ -52,11 +58,11 @@ With this in mind, the specific instructions are as follows (using the target di
 
 The values of `GRNsight service email` and `GRNmap service email` are private and must be acquired from the GRNsight principal investigators.
 
-### _production web-client_
+### _beta web-client_
 
     $ screen
-    $ cd GRNsight-production/web-client
-    $ NODE_ENV=production nodejs app.js
+    $ cd GRNsight-beta/web-client
+    $ NODE_ENV=beta nodejs app.js
 
 ### _beta server_
 
@@ -64,13 +70,24 @@ The values of `GRNsight service email` and `GRNmap service email` are private an
     $ cd GRNsight-beta/server
     $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs app.js
 
-### _beta web-client_
-
-    $ screen
-    $ cd GRNsight-beta/web-client
-    $ NODE_ENV=beta nodejs app.js
-
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
+
+## Restarting the Server
+
+If the screens were opened in the order above, the screens should be listed as follows:
+    
+    beta server
+    beta web-client
+    production server
+    production web-client
+
+To restart the server, complete the following steps:
+
+1. Go to screen that contains the server of whichever version was updated.
+2. Ctrl+C to stop the server.
+3. Enter the command: `git pull origin -name-`
+    - `-name-` refers to either beta or master, depending on which server you are restarting.
+4. Push up arrow to restart using the previous command (or reenter the "start" command).
 
 # Server Paths
 
@@ -91,3 +108,13 @@ The four processes can coexist because they all run on different ports. To hide 
     location /beta/client/ {
         proxy_pass http://grnsight.cs.lmu.edu:4001/;
     }
+
+# Important SSH Commands
+
+* To start a new screen: `screen`
+* To see a list of current screens: `screen -r`
+* To start a particular screen: `screen -r ####`
+    - The number value corresponds to the screen id listed using `screen -r`.
+* Exit a screen (while keeping the screen active): `Ctrl+A d`
+* Exit a screen (close the screen): `Ctrl+a :quit`
+* To see which node processes are running and who owns them: `ps aux | grep node`
