@@ -45,7 +45,7 @@
 [Supertest](https://github.com/visionmedia/supertest) v1.1.0 - released on 8/26/2015
 * To install, use `$npm install supertest`
 
-== Dependency Update Procedure
+## Dependency Update Procedure
 
 When we are made aware of an update to these dependencies (we can proactively sign up for notifications on most of these), the process for validating the update would be:
 
