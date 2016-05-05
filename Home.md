@@ -19,8 +19,5 @@ Welcome to the GRNsight wiki!
 * [Experimental Biology 2016 Abstract](https://github.com/dondi/GRNsight/wiki/Experimental-Biology-Abstract-2016)
 * [LMU Undergraduate Research Symposium 2016 Abstract](https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2016-Abstract)
 
-### Nucleic Acids Research Submission Information
-* [Task List] (https://github.com/dondi/GRNsight/wiki/GRNsight-Task-List-for-NAR-Publication)
-
 ### Appendices
 * [References](https://github.com/dondi/GRNsight/wiki/References)
