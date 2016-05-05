@@ -10,7 +10,6 @@ Welcome to the GRNsight wiki!
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
 ### Abstracts
-* [LMU Undergraduate Research Symposium 2014 Abstract] (https://github.com/dondi/GRNsight/wiki/Abstract)
 * [Southern California Conference for Undergraduate Research 2014 Abstract](https://github.com/dondi/GRNsight/wiki/SCCUR-Abstract)
 * [SoCal Systems Biology Conference 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/SoCal-SysBio-2015-Abstract)
 * [LMU Undergraduate Research Symposium 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2015-Abstract)
