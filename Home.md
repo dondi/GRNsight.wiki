@@ -13,7 +13,6 @@ Welcome to the GRNsight wiki!
 * [LMU Undergraduate Research Symposium 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2015-Abstract)
 * [WCBSURC 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/WCBSURC--2015-Abstract)
 * [SURP 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
-* [Experimental Biology 2016 Abstract](https://github.com/dondi/GRNsight/wiki/Experimental-Biology-Abstract-2016)
 * [LMU Undergraduate Research Symposium 2016 Abstract](https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2016-Abstract)
 
 ### Appendices
