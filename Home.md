@@ -10,10 +10,8 @@ Welcome to the GRNsight wiki!
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
 ### Abstracts
-* [LMU Undergraduate Research Symposium 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2015-Abstract)
 * [WCBSURC 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/WCBSURC--2015-Abstract)
 * [SURP 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
-* [LMU Undergraduate Research Symposium 2016 Abstract](https://github.com/dondi/GRNsight/wiki/LMU-Undergraduate-Research-Symposium-2016-Abstract)
 
 ### Appendices
 * [References](https://github.com/dondi/GRNsight/wiki/References)
