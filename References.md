@@ -7,3 +7,5 @@
 * [Adding Labels to Nodes](http://bl.ocks.org/mbostock/950642)
 * [Adding Arrows to Edges](http://bl.ocks.org/mbostock/1153292)
 * [Using Smart Arrows](https://github.com/cdc-leeds/PolicyCommons/blob/b0dea2a4171989123cbee377a6ae260b8612138e/visualize/conn-net-svg.js#L119)
+
+Useful reference on modeling gene regulatory networks:  http://www.cs.ucdavis.edu/~filkov/papers/chapter.pdf
