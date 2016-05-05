@@ -10,7 +10,8 @@ Welcome to the GRNsight wiki!
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
 ### Abstracts
-* [SURP 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
+* See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
+* [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
 
 ### Appendices
 * [References](https://github.com/dondi/GRNsight/wiki/References)
