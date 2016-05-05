@@ -10,7 +10,6 @@ Welcome to the GRNsight wiki!
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
 ### Abstracts
-* [WCBSURC 2015 Abstract] (https://github.com/dondi/GRNsight/wiki/WCBSURC--2015-Abstract)
 * [SURP 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
 
 ### Appendices
