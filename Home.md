@@ -6,7 +6,7 @@ Welcome to the GRNsight wiki!
 * [Formatting a YEASTRACT regulation matrix for use with GRNsight] (https://github.com/dondi/GRNsight/wiki/Formatting-a-YEASTRACT-regulation-matrix-for-use-with-GRNsight)
 
 ### Design
-* [Software Requirements Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Requirements-%28Initial-Statement%29)
+* [Software Requirements Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Spring-2014)
 * [Software Development Plan Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Development-Plan-Spring-2014)
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 
