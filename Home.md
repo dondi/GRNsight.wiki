@@ -24,3 +24,4 @@ Welcome to the GRNsight wiki!
 
 ### Appendices
 * [Links](https://github.com/dondi/GRNsight/wiki/Links)
+* [Style Guide](https://github.com/dondi/GRNsight/wiki/Style-Guide)
