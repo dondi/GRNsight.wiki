@@ -20,4 +20,4 @@ Welcome to the GRNsight wiki!
 * [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
 
 ### Appendices
-* [References](https://github.com/dondi/GRNsight/wiki/References)
+* [Links](https://github.com/dondi/GRNsight/wiki/Links)
