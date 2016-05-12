@@ -9,6 +9,7 @@ Welcome to the GRNsight wiki!
 * [Software Requirements Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Spring-2014)
 * [Software Development Plan Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Development-Plan-Spring-2014)
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
+* [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
 * [Coloring Nodes with Expression Data](https://github.com/dondi/GRNsight/wiki/Coloring-Nodes-with-Expression-Data)
 
 ### Testing
