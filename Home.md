@@ -11,6 +11,11 @@ Welcome to the GRNsight wiki!
 * [Use Case Diagram](https://github.com/dondi/GRNsight/wiki/Use-Case-Diagram)
 * [Coloring Nodes with Expression Data](https://github.com/dondi/GRNsight/wiki/Coloring-Nodes-with-Expression-Data)
 
+### Testing
+* [Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol)
+* [Errors Glossary](https://github.com/dondi/GRNsight/wiki/Errors-Glossary)
+* [Warnings Glossary](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary)
+
 ### Abstracts
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
 * [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
