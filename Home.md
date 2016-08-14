@@ -3,6 +3,7 @@ Welcome to the GRNsight wiki!
 * [Running the Applications](https://github.com/dondi/GRNsight/wiki/Running-the-Applications)
 * [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup)
 * [Jekyll Tutorial](https://github.com/dondi/GRNsight/wiki/Jekyll-Tutorial)
+* [Release Procedure](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 
 ### Design
 * [Software Requirements Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Spring-2014)
