@@ -1,0 +1,25 @@
+This page summarizes the steps that need to be taken when performing a GRNsight release. Steps are manual for now, but documenting them is the first step toward facilitating automation in the future.
+
+- Merge the branch(es) under development into `master`
+    - Resolve any version control conflicts
+    - Test the final merged version
+    - Perform hotfixes on `master` as needed
+- Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
+    - Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
+- Create draft release item on Github repository (name it exactly like the tag)
+- Publish GitHub release item
+- Publish release to GRNsight home page
+    - Update the version number and modification date on `gh-pages`
+- Increment beta version
+    - Merge released `master` with `beta`, especially if hotfixes/merges were made on `master`
+    - Update version number and modified date on `gh-pages`
+- Publish to _npm_
+    - Update version numbers in all _package.json_ files
+    - _npm_ requires all `.0`s in the semantic version
+    - Check to see that BioJS updates its GRNsight entry
+- (optional) Run Istanbul and note new test coverages
+- Update the About page with release notes (GitHub release item without issue numbers)
+    - Update modification date
+- Add news item about the release to the News page
+    - Update modification date
+    - Link news item to the corresponding release notes in the About page
