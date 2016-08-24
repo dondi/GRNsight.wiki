@@ -9,3 +9,6 @@
 * [Using Smart Arrows](https://github.com/cdc-leeds/PolicyCommons/blob/b0dea2a4171989123cbee377a6ae260b8612138e/visualize/conn-net-svg.js#L119)
 
 Useful reference on modeling gene regulatory networks:  http://www.cs.ucdavis.edu/~filkov/papers/chapter.pdf
+
+### Readings on Open Source/Open Develoment
+* [Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure](http://www.fordfoundation.org/library/reports-and-studies/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure)
