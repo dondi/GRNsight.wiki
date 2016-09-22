@@ -24,5 +24,5 @@ Welcome to the GRNsight wiki!
 * [Independent Studies Report: Fall 2014 and Spring 2015](https://github.com/dondi/GRNsight/wiki/Independent-Studies-Report:-Fall-2014---Spring-2015)
 
 ### Appendices
-* [Links](https://github.com/dondi/GRNsight/wiki/Links)
+* [Links & References](https://github.com/dondi/GRNsight/wiki/Links)
 * [Style Guide](https://github.com/dondi/GRNsight/wiki/Style-Guide)
