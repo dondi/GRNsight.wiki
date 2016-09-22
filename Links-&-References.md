@@ -12,3 +12,4 @@ Useful reference on modeling gene regulatory networks:  http://www.cs.ucdavis.ed
 
 ### Readings on Open Source/Open Develoment
 * [Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure](http://www.fordfoundation.org/library/reports-and-studies/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure)
+* [Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group. (2016) Software citation principles. PeerJ Computer Science 2:e86 https://doi.org/10.7717/peerj-cs.86](https://peerj.com/articles/cs-86/)
