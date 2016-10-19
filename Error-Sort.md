@@ -1,4 +1,4 @@
-# Test errors sort in to two types: Semantic, Syntactic
+## Test errors sort in to two types: Semantic, Syntactic
 
 * warningsCountError - syntactic
 * corruptGeneError - syntactic
