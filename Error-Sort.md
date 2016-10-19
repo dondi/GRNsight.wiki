@@ -1,4 +1,6 @@
+
 corruptGeneError - syntactic
+
 missingValueError - syntactic
 duplicateGeneError - semantic
 geneLengthError - semantic
