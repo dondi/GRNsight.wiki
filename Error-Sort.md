@@ -1,15 +1,14 @@
+# Test errors sort in to two types: Semantic, Syntactic
 
-corruptGeneError - syntactic
+-corruptGeneError - syntactic
 
-missingValueError - syntactic
+-missingValueError - syntactic
 
-duplicateGeneError - semantic
+-duplicateGeneError - semantic
 
-geneLengthError - semantic
-
-networkSizeError - semantic
-
-dataTypeError - semantic 
+-geneLengthError - semantic
+-networkSizeError - semantic
+-dataTypeError - semantic 
 
 emptyRowError - syntactics
 
