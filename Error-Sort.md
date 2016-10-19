@@ -9,5 +9,4 @@
 * networkSizeError -semantic
 * geneLengthError - semantic
 * duplicateGeneError - semantic
-
 * unknownError - both
