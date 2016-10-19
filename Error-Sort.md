@@ -4,12 +4,11 @@
 * missingValueError - syntactic
 * emptyRowError - syntactic
 * outsideCellError - syntactic
-* warningsCountError - syntactic 
+* warningsCountError - syntactic
 
 * dataTypeError - semantic
 * networkSizeError -semantic
 * geneLengthError - semantic
 * duplicateGeneError - semantic
-
 
 * unknownError - both
