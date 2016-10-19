@@ -6,6 +6,7 @@
 * outsideCellError - syntactic
 * warningsCountError - syntactic
 
+
 * dataTypeError - semantic
 * networkSizeError -semantic
 * geneLengthError - semantic
