@@ -17,6 +17,7 @@ Welcome to the GRNsight wiki!
 * [Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol)
 * [Errors Glossary](https://github.com/dondi/GRNsight/wiki/Errors-Glossary)
 * [Warnings Glossary](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary)
+* [Error Sort](https://github.com/dondi/GRNsight/wiki/Error-Sort)
 
 ### Abstracts and Documents
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
