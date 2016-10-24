@@ -6,9 +6,9 @@
 * missingValueError - syntactic
 * emptyRowError - syntactic
 * outsideCellError - syntactic
+* dataTypeError - semantic
 
 ###Semantic
-* dataTypeError - semantic
 * networkSizeError -semantic
 * geneLengthError - semantic
 * duplicateGeneError - semantic
