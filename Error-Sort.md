@@ -6,13 +6,13 @@
 * emptyRowError - syntactic
 * outsideCellError - syntactic
 * dataTypeError - syntactic
-* specialCharacterError - syntactic
 
 ###Semantic
-* networkSizeError -semantic
-* geneLengthError - semantic
-* duplicateGeneError - semantic
-* warningsCountError - semantic
+- [x] specialCharacterError - semantic
+- [ ] networkSizeError - semantic
+- [ ] geneLengthError - semantic ....work in progress by @mihirsamdarshi
+- [ ] duplicateGeneError - semantic
+- [ ] warningsCountError - semantic
 
 ###Both
 * unknownError - both
