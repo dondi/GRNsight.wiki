@@ -5,7 +5,8 @@
 * missingValueError - syntactic
 * emptyRowError - syntactic
 * outsideCellError - syntactic
-* dataTypeError - semantic
+* dataTypeError - syntactic
+* specialCharacterError - syntactic
 
 ###Semantic
 * networkSizeError -semantic
