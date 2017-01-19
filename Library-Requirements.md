@@ -3,9 +3,8 @@
 * NPM is bundled with node.js
 * For GRNsight to run, you must have at least the version specified.
 
-[Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.4.0 - released on 2/6/2014
-* To install, use `$ npm install node-xlsx@0.4.0`
-* For GRNsight to run, you must use an older version of this library than is currently released.
+[Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.7.2 - released on 6/13/2016
+* To install, use `$ npm install node-xlsx@0.7.2`
 
 [Mocha](https://github.com/mochajs/mocha) v2.2.5 - released on 5/14/2015
 * To install, use `$ npm install mocha`
