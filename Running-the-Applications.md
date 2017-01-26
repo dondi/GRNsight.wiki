@@ -1,38 +1,31 @@
 ### Dependency Installation
-Before running the applications for the first time, you must first install the dependencies. These instructions assume you already have Nodejs installed.
+Before running the applications for the first time, you must first install the dependencies in three locations. These instructions assume you already have Node.js installed.
 
-Navigate to the server directory
+1. Navigate to the root directory and install the package.
 
-    cd ~/GRNsight/server
+        cd ~/GRNsight
+        npm install
 
-Install the package
+2. Repeat for the _server_ directory
 
-    npm install
+        cd ~/GRNsight/server
+        npm install
 
-Repeat for the Web Client
+3. Repeat for the _web-client_ directory. 
 
-    cd ~/GRNsight/server
-    
-    npm install
+        cd ~/GRNsight/web-client    
+        npm install
 
-For testing, you may need to install mocha at a global level
+### Running GRNSight
 
-    npm install -g mocha 
+1. Run the Server: Navigate to the server directory and enter the following in Terminal
 
-### Running the Server
-Navigate to the server directory, i.e.
+        cd ~/GRNsight/server
+        node app.js
 
-    cd ~/GRNsight/server
+2. Run the Web Client: In a _separate_ Terminal window, navigate to the web-client directory and enter the following
 
-To run the server, enter the following in Terminal
+        cd ~/GRNsight/web-client
+        node app.js
 
-    node app.js
-
-### Running the Web Client
-Navigate to Web Client directory in a separate Terminal window
-
-    cd ~/GRNsight/web-client
-
-To run the web client, enter the following
-
-    node app.js
+3. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
