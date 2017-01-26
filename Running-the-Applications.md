@@ -1,5 +1,5 @@
 ### Dependency Installation
-Before running the applications for the first time, you must first install the dependencies in three locations. These instructions assume you already have Node.js installed.
+Before running the applications for the first time, you must first install the dependencies using npm. These instructions assume you already have Node.js installed.
 
 1. Navigate to the root directory and install the package.
 
@@ -15,6 +15,8 @@ Before running the applications for the first time, you must first install the d
 
         cd ~/GRNsight/web-client    
         npm install
+
+***Note: Beta 2.0.0 has been updated such that the dependencies only need to be installed in the root directory (only step 1).***
 
 ### Running GRNSight
 
