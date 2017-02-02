@@ -28,3 +28,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
+- [ ] Get DOI for new release from Zenodo
+    - [ ] get badge and include in README.md at top level of repo
+    - [ ] update CITATION.md file with DOI (and badge?) for the new release
+    - [ ] update "How to cite GRNsight" section on About page
