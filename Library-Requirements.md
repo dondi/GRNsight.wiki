@@ -1,4 +1,4 @@
-[Node.js/NPM](https://nodejs.org/) v6.9.5 (node.js)& v3.10.10 (NPM) - released on 2/3/2015 (node.js) & released on 4/12/2015
+[Node.js/NPM](https://nodejs.org/) v6.9.5 (Node.js) & v3.10.10 (NPM) - released on 1/31/2017 (Node.js) & released on 1/3/2017 (NPM)
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
 * For GRNsight to run, you must have at least the version specified.
@@ -6,7 +6,7 @@
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.7.2 - released on 6/13/2016
 * To install, use `$ npm install node-xlsx@0.7.2`
 
-[Mocha](https://github.com/mochajs/mocha) v2.5.3 - released on 5/14/2015
+[Mocha](https://github.com/mochajs/mocha) v2.5.3 - released on 5/25/2016
 * To install, use `$ npm install mocha`
 
 [Jade](https://github.com/pugjs/pug) v1.11.0 - released on 5/14/2015
