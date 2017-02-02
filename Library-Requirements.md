@@ -1,4 +1,4 @@
-[Node.js/NPM](https://nodejs.org/) v1.1.0 (node.js)& v2.8.1 (NPM) - released on 2/3/2015 (node.js) & released on 4/12/2015
+[Node.js/NPM](https://nodejs.org/) v6.9.5 (node.js)& v3.10.10 (NPM) - released on 2/3/2015 (node.js) & released on 4/12/2015
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
 * For GRNsight to run, you must have at least the version specified.
@@ -6,25 +6,35 @@
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.7.2 - released on 6/13/2016
 * To install, use `$ npm install node-xlsx@0.7.2`
 
-[Mocha](https://github.com/mochajs/mocha) v2.2.5 - released on 5/14/2015
+[Mocha](https://github.com/mochajs/mocha) v2.5.3 - released on 5/14/2015
 * To install, use `$ npm install mocha`
 
-[Google Apis](https://github.com/google/google-api-nodejs-client) v2.0.4 - released on 5/17/2015
+[Jade](https://github.com/pugjs/pug) v1.11.0 - released on 5/14/2015
+* To install, use `$ npm install jade`
+
+[Google Apis](https://github.com/google/google-api-nodejs-client) v1.1.5 - released on 5/17/2015
 * To install, use `$ npm install googleapis --save`
 * Currently using v1.1.5 in beta (v1.1.3 in master)
 
-[Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.2 - released on 5/9/2015
+[Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.3 - released on 5/9/2015
 * To install, use `$ npm install multiparty`
 
-[Cors](https://github.com/troygoode/node-cors/) v2.6.1 - released on 5/27/2015
+[Cors](https://github.com/troygoode/node-cors/) v2.8.1 - released on 5/27/2015
 * To install, use `$ npm install cors`
 * Currently using v2.4.1 (v2.2.1 in master)
 
-[Chai](https://github.com/chaijs/chai) v2.3.0 - released on 4/26/2015
+[Chai](https://github.com/chaijs/chai) v1.10.0 - released on 4/26/2015
 * To install, use `$ npm install chai`
 
-[Stylus](https://github.com/stylus/stylus) v0.51.1 - released on 4/28/2015
+[Cytoscape](https://github.com/cytoscape/cytoscape.js) v2.7.14 - released on 4/26/2015
+* To install, use `$ npm install cytoscape`
+
+[Stylus](https://github.com/stylus/stylus) v0.54.5 - released on 4/28/2015
 * To install, use `$ npm install stylus`
+* On beta v0.47.1, on master v0.42.1
+
+[Istanbul](https://github.com/gotwarlost/istanbul) v0.4.5 - released on 4/28/2015
+* To install, use `$ npm install istanbul`
 * On beta v0.47.1, on master v0.42.1
 
 [Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2014
@@ -35,13 +45,13 @@
 * To install, use `$ npm install jade`
 * Currently on beta v1.3.1, master v1.3.0
 
-[Moment](https://github.com/moment/moment/) v2.10.3 - released on 5/12/2015
+[Moment](https://github.com/moment/moment/) v2.17.1 - released on 5/12/2015
 * To install, use `$ npm install moment`
 
-[Should](https://github.com/tj/should.js/) v8.2.1 - released on 1/26/2016
+[Should](https://github.com/tj/should.js/) v11.2.0 - released on 1/26/2016
 * To install, use `$ npm install should`
 
-[Supertest](https://github.com/visionmedia/supertest) v1.1.0 - released on 8/26/2015
+[Supertest](https://github.com/visionmedia/supertest) v3.0.0 - released on 8/26/2015
 * To install, use `$npm install supertest`
 
 ## Dependency Update Procedure
