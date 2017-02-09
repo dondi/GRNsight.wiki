@@ -1,4 +1,4 @@
-[Title]
+Test-driven development improves GRNsight: a web application for visualizing models of gene regulatory networks
 
 Mihir Samdarshi, Yeon-Soo Shin, Edward Bachoura, Eileen Choe, Nicole Anguiano, Anindita Varshneya, John David N. Dionisio, and Kam D. Dahlquist​
 
