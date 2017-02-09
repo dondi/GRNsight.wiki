@@ -6,4 +6,4 @@ GRNsight is a web application and service for visualizing models of small- to me
 
 Keywords: bioinformatics, visualization, software engineering, gene regulatory networks
 
-Word Count: 289
+Word Count: 261
