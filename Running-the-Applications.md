@@ -31,3 +31,5 @@ Before running the applications for the first time, you must first install the d
         node app.js
 
 3. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
+
+***Note: Beta 2.0.0 has been updated such that only "npm start" needs to be run in the root directory (eliminates step 1 and 2).***
