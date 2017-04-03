@@ -9,6 +9,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
 - [ ] Create draft release item on Github repository (name it exactly like the tag)
+    - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release
 - [ ] Publish GitHub release item
 - [ ] Publish release to GRNsight home page
     - [ ] Update the version number and modification date on `gh-pages`
@@ -25,6 +26,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Add news item about the release to the News page
     - [ ] Update modification date
     - [ ] Link news item to the corresponding release notes in the About page
+- [ ] Update Documentation page with any new features or updates to old features
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
