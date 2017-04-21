@@ -5,6 +5,7 @@ Welcome to the GRNsight wiki!
 * [Jekyll Tutorial](https://github.com/dondi/GRNsight/wiki/Jekyll-Tutorial)
 * [Release Procedure](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 * [Google Analytics Procedures](https://github.com/dondi/GRNsight/wiki/Google-Analytics-Procedures)
+* [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 
 ### Design
 * [Software Requirements Spring 2014](https://github.com/dondi/GRNsight/wiki/Software-Requirements-Spring-2014)
