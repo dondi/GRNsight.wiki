@@ -2,6 +2,7 @@ This page summarizes the steps that need to be taken when performing a GRNsight 
 
 The list is coded up using checkboxes, so that its source can be copied into a GitHub issue as a starting point for preparing a new release.
 
+- [ ] In the days leading up to the release, all open issues that need to be resolved before the release will be given the label "for next release".
 - [ ] Merge the branch(es) under development into `master`
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
@@ -9,7 +10,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
 - [ ] Create draft release item on Github repository (name it exactly like the tag)
-    - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release
+    - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release.  Note that this at least will be the ones labeled "for next release", with possible others.
 - [ ] Publish GitHub release item
 - [ ] Publish release to GRNsight home page
     - [ ] Update the version number and modification date on `gh-pages`
@@ -22,6 +23,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Check to see that BioJS updates its GRNsight entry
 - [ ] Run Istanbul and note new test coverages (optional)
 - [ ] Update the About page with release notes (GitHub release item without issue numbers)
+    - [ ] Update the browser version compatibility statement with the latest version of Chrome and Firefox for which the new GRNsight version has been tested.
     - [ ] Update modification date
 - [ ] Add news item about the release to the News page
     - [ ] Update modification date
