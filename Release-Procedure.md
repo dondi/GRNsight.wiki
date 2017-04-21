@@ -29,6 +29,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Update modification date
     - [ ] Link news item to the corresponding release notes in the About page
 - [ ] Update Documentation page with any new features or updates to old features
+- [ ] Update README.md at top-level directory of master branch, if necessary
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
