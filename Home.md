@@ -1,7 +1,8 @@
 Welcome to the GRNsight wiki!
 ### Instructions
 * [Running the Applications](https://github.com/dondi/GRNsight/wiki/Running-the-Applications)
-* [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup)
+* [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup) 
+* [Quick Guide to Refreshing the Server](https://github.com/dondi/GRNsight/wiki/Quick-Guide-to-Refreshing-GRNsight)
 * [Jekyll Tutorial](https://github.com/dondi/GRNsight/wiki/Jekyll-Tutorial)
 * [Release Procedure](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 * [Google Analytics Procedures](https://github.com/dondi/GRNsight/wiki/Google-Analytics-Procedures)
