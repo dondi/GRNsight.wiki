@@ -9,5 +9,6 @@ Here is the quick n' easy guide to refreshing GRNsight. This is assuming you alr
 7. Press `Ctrl + A` then press `D`. This will close the screen.
 8. Repeat the above 3 steps with all remaining screen numbers!
 9. `exit` will log you out of the GRNsight server.
+10. Update version number and refresh date on gh-pages
 
 Happy Refreshing!
