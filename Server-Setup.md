@@ -47,28 +47,28 @@ With this in mind, the specific instructions are as follows (using the target di
 ### _production web-client_
 
     $ screen
-    $ cd GRNsight-production/web-client
-    $ NODE_ENV=production nodejs app.js
+    $ cd GRNsight-production
+    $ NODE_ENV=production nodejs web-client/app.js
 
 ### _production server_
 
     $ screen
-    $ cd GRNsight-production/server
-    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs app.js
+    $ cd GRNsight-production
+    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs server/app.js
 
 The values of `GRNsight service email` and `GRNmap service email` are private and must be acquired from the GRNsight principal investigators.
 
 ### _beta web-client_
 
     $ screen
-    $ cd GRNsight-beta/web-client
-    $ NODE_ENV=beta nodejs app.js
+    $ cd GRNsight-beta
+    $ NODE_ENV=beta nodejs web-client/app.js
 
 ### _beta server_
 
     $ screen
-    $ cd GRNsight-beta/server
-    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs app.js
+    $ cd GRNsight-beta
+    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs server/app.js
 
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
 
