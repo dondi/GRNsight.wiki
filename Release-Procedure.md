@@ -7,6 +7,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
     - [ ] Perform hotfixes on `master` as needed
+- [ ] Update README.md at top-level directory of master branch, if necessary
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
 - [ ] Create draft release item on Github repository (name it exactly like the tag)
@@ -21,7 +22,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Update version numbers in all _package.json_ files
     - [ ] _npm_ requires all `.0`s in the semantic version
     - [ ] Check to see that BioJS updates its GRNsight entry
-- [ ] Run Istanbul and note new test coverages (optional)
+- [ ] Run Istanbul and note new test coverages (optional): `npm run-script coverage`
 - [ ] Update the About page with release notes (GitHub release item without issue numbers)
     - [ ] Update the browser version compatibility statement with the latest version of Chrome and Firefox for which the new GRNsight version has been tested.
     - [ ] Update modification date
@@ -29,7 +30,6 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Update modification date
     - [ ] Link news item to the corresponding release notes in the About page
 - [ ] Update Documentation page with any new features or updates to old features
-- [ ] Update README.md at top-level directory of master branch, if necessary
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
