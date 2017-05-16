@@ -51,7 +51,7 @@
 * To install, use `$npm install supertest`
 
 [ESLint](https://github.com/eslint/eslint) v3.19.0 - released on 3/31/2017
-*To install, use `$npm install eslint`
+* To install, use `$npm install eslint`
 
 ## Dependency Update Procedure
 
