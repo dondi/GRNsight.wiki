@@ -50,6 +50,9 @@
 [Supertest](https://github.com/visionmedia/supertest) v3.0.0 - released on 1/29/2017
 * To install, use `$npm install supertest`
 
+[ESLint](https://github.com/eslint/eslint) v3.19.0 - released on 3/31/2017
+*To install, use `$npm install eslint`
+
 ## Dependency Update Procedure
 
 When we are made aware of an update to these dependencies (we can proactively sign up for notifications on most of these), the process for validating the update would be:
