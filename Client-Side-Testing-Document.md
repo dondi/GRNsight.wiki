@@ -1,4 +1,3 @@
-# GRNsight Testing Document
 ## Test 1
 Instructions:
 - Lock Force Graph Parameters-Checked
