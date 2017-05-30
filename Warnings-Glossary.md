@@ -1,10 +1,10 @@
-###Table of Contents
+### Table of Contents
 [Warnings in Test Files](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary#warnings-in-test-files)   
 [Warning List in Code](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary#warning-list-in-code)
 
-##Warnings in Test Files
+## Warnings in Test Files
 
-##Warning List in Code
+## Warning List in Code
     missingSourceGeneWarning: function (type, column) {
         return {
             warningCode: "MISSING_SOURCE",
