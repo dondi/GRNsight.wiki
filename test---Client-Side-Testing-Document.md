@@ -21,9 +21,9 @@
 |Reset|DISABLED | Click | The Force Graph Parameter sliders should revert to the default values, if Lock Force Graph Parameters is unchecked.|
 |Lock Force Graph Parameters|DISABLED | Checked | The Force Graph Parameter sliders should be disabled.|
 |Lock Force Graph Parameters|DISABLED | Unchecked | The Force Graph Parameter sliders should be enabled.|
-|Force Graph Parameter Sliders|DISABLED | Keep at Default Values | The graph should configure according to its default values if there is a graph loaded.|
-|Force Graph Parameter Sliders|DISABLED | Link Distance Increase | The graph edges should visibly decrease in length if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
-|Force Graph Parameter Sliders|DISABLED | Link Distance Decrease | The graph edges should visibly increase in length if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Keep at Default Values | The graph should be laid out according to the default values of the force graph parameter sliders, if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Link Distance Increase | The graph edges should visibly increase in length if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Link Distance Decrease | The graph edges should visibly decrease in length if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Increase | The graph nodes should visibly increase attraction with each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Decrease | The graph nodes should visibly decrease attraction with each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Distance Increase | The graph nodes should visibly increase charge distance if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
