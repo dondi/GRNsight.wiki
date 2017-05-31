@@ -3,7 +3,7 @@ Legend:
 
 | GRNsight Option | Status |  Action | Result | 
 | --------------- | ------ | ------- | ------ | 
-|File - Print|DISABLED | Click | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
+|File Menu -> Print|DISABLED | Click | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
 |File - Export Data|DISABLED | To Unweighted SIF | GRNsight should export an unweighted SIF file from the graph currently loaded, if there is a graph loaded|
 |File - Export Data|DISABLED | To Weighted SIF | GRNsight should export an weighted SIF file from the graph currently loaded, if there is a graph loaded|
 |File - Export Data|DISABLED | To Unweighted GraphML | GRNsight should export an unweighted GraphML file from the graph currently loaded, if there is a graph loaded|
