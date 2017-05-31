@@ -7,7 +7,7 @@
 |File Menu -> Export Data|DISABLED | Select To Weighted SIF | GRNsight should export an weighted SIF file from the graph currently loaded, if there is a graph loaded|
 |File Menu -> Export Data|DISABLED | Select To Unweighted GraphML | GRNsight should export an unweighted GraphML file from the graph currently loaded, if there is a graph loaded|
 |File Menu -> Export Data|DISABLED | Select To Weighted GraphML | GRNsight should export an weighted GraphML file from the graph currently loaded, if there is a graph loaded|
-|File -> Reload|DISABLED | Click | The graph should center, zoom to 100%, and reapply the force graph parameters, if there is a graph loaded|
+|File Menu -> Reload|DISABLED | Select | The graph should center, zoom to 100%, and reapply the force graph parameters, if there is a graph loaded|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Show With Mouse Over | The edge weight should display when user mouses over an edge.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Always Show Edge Weights | The edge weight should always be visible.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Never Show Edge Weights | The edge weight should not be displayed.|
