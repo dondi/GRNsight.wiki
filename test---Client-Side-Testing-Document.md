@@ -15,8 +15,8 @@
 |Viewport Size|ENABLED | Select "Small" | The viewport size should be set to small.|
 |Viewport Size|ENABLED | Select "Medium" | The viewport size should be set to medium.|
 |Viewport Size|ENABLED | Select "Large" | The viewport size should be set to large.|
-|Restrict Graph to Viewport|DISABLED | Checked | The bounding box should always be within the viewport.|
-|Restrict Graph to Viewport|DISABLED | Unchecked | The bounding box should be allowed to be past the viewport|
+|Restrict Graph to Viewport|DISABLED | Checked | The graph bounding box should always be contained within the viewport.|
+|Restrict Graph to Viewport|DISABLED | Unchecked | The graph bounding box should be allowed to extend past the viewport|
 |Undo Reset|DISABLED | Click | The sliders should undo the effects of the reset, if the Undo Reset button is enabled.|
 |Reset|DISABLED | Click | The sliders should revert to its original configuration, if Lock Force Graph Parameters is unchecked.|
 |Lock Force Graph Parameters|DISABLED | Checked | The sliders should be disabled.|
