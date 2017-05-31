@@ -32,9 +32,9 @@ Legend:
 |Sliders|DISABLED | Gravity Increase | The graph response to gravity should visibly increase if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Sliders|DISABLED | Gravity Decrease | The graph response to gravity should visibly decrease if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Load Graph|DISABLED | None | GRNsight should have no graph in the viewport|
-|Load Graph|DISABLED | File Tab - Open Excel Workbook | GRNsight should generate a network graph from the Excel workbook given no warnings or errors are generated.|
-|Load Graph|DISABLED | File Tab - Import SIF | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
-|Load Graph|DISABLED | File Tab - Import GraphML | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
+|Load Graph|DISABLED | File Menu -> Open | GRNsight should generate a network graph from the Excel workbook given no warnings or errors are generated.|
+|Load Graph|DISABLED | File Menu -> Import SIF... | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
+|Load Graph|DISABLED | File Menu -> Import GraphML... | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
 |D-Pad Control|DISABLED | Click Right Arrow | The graph should  if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Left Arrow | The graph should  if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Up Arrow | The graph should  if there is a graph loaded|
