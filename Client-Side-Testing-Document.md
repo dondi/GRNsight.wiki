@@ -1,5 +1,3 @@
-Test Document [here](https://github.com/dondi/GRNsight/wiki/test---Client-Side-Testing-Document)
-
 Legend:
 * "Status" means whether that option is being used in the test procedure.
 
@@ -44,5 +42,5 @@ Legend:
 |D-Pad Control|DISABLED | Click Center Button | The graph should  if there is a graph loaded|
 |Zoom Slider|DISABLED | Increase Zoom Level | The graph should  if there is a graph loaded|
 |Zoom Slider|DISABLED | Decrease Zoom Level | The graph should  if there is a graph loaded|
-|Edit - Preferences|DISABLED | Format edges based on optimized weight parameters | GRNsight should format edges based on optimized weight parameters when a graph is loaded|
-|Edit - Preferences|DISABLED | Default to black edges with regular arrowheads | GRNsight should default to black edges with regular arrowheads when a graph is loaded|
+|Edit Menu -> Preferences|DISABLED | Select "Format edges based on optimized weight parameters" | GRNsight should format edges based on optimized weight parameters when a graph is loaded|
+|Edit Menu -> Preferences|DISABLED | Select "Default to black edges with regular arrowheads" | GRNsight should default to black edges with regular arrowheads when a graph is loaded|
