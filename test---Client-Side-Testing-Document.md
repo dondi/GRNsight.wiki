@@ -29,7 +29,7 @@
 |Force Graph Parameter Sliders|DISABLED | Charge Distance Increase | The graph nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Distance Decrease | The graph nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Gravity Increase | The nodes should more tightly cluster together towards the center of the graph if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
-|Force Graph Parameter Sliders|DISABLED | Gravity Decrease | The nodes should expand away from the center of the graph visibly decrease if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Gravity Decrease | The nodes should expand away from the center of the graph  if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
 |Load Graph|ENABLED | None | GRNsight should have no graph in the viewport|
 |Load Graph|ENABLED | File Tab - Open Excel Workbook | GRNsight should lay out a network graph from the Excel workbook given no warnings or errors are generated.|
 |Load Graph|ENABLED | File Tab - Import SIF | GRNsight should lay out a network graph from the SIF file given no warnings or errors are generated.|
