@@ -4,9 +4,8 @@ Legend:
 * "Status" means whether that option is being used in the test procedure.
 
 
-
-| Included in Testing Document  | GRNsight Option |  User Action | Result |
-| --------------- | ------ | ------- | ------ |
+| Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
+| --------------- | ------ | ------- | ------ | 
 |NO | File Menu -> Print|Select | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
 |NO | File Menu -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded, if there is a graph loaded|
 |NO | File Menu -> Export Data|Select "To Weighted SIF" | GRNsight should export an weighted SIF file from the graph currently loaded, if there is a graph loaded|
@@ -3180,6 +3179,4 @@ Results:
 -  The viewport size should be automatically set to the size of the window
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
-
-
 
