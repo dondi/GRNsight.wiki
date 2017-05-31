@@ -42,11 +42,11 @@
 |D-Pad Control|DISABLED | Click Left Arrow | The graph should shift to the right if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Up Arrow | The graph should shift down if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Down Arrow | The graph should shift up if there is a graph loaded|
-|D-Pad Control|DISABLED | Click Center Button | The graph should move to the center if there is a graph loaded|
-|Zoom Slider|DISABLED | Increase Zoom Level | The graph should zoom in if there is a graph loaded|
-|Zoom Slider|DISABLED | Decrease Zoom Level | The graph should zoom out if there is a graph loaded|
-|Edit - Preferences|DISABLED | Format edges based on optimized weight parameters | GRNsight should format edges based on optimized weight parameters when a graph is loaded|
-|Edit - Preferences|DISABLED | Default to black edges with regular arrowheads | GRNsight should default to black edges with regular arrowheads when a graph is loaded|
+|D-Pad Control|DISABLED | Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if there is a graph loaded|
+|Zoom Slider|DISABLED | Increase Zoom Level | The graph should zoom in (get larger) if there is a graph loaded|
+|Zoom Slider|DISABLED | Decrease Zoom Level | The graph should zoom out (get smaller) if there is a graph loaded|
+|Edit - Preferences|DISABLED | Format edges based on optimized weight parameters | GRNsight should format edges based on optimized weight parameters when a weighted graph is loaded|
+|Edit - Preferences|DISABLED | Default to black edges with regular arrowheads | GRNsight should default to black edges with regular arrowheads when a weighted graph is loaded|
 
 ## Test 1
 Instructions:
