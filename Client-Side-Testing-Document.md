@@ -1,3 +1,6 @@
+Legend:
+* "Status" means whether that option is being used in the test procedure.
+
 | GRNsight Option | Status |  Action | Result | 
 | --------------- | ------ | ------- | ------ | 
 |File - Print|DISABLED | Click | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
