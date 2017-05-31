@@ -8,9 +8,9 @@
 |File Menu -> Export Data|DISABLED | Select To Unweighted GraphML | GRNsight should export an unweighted GraphML file from the graph currently loaded, if there is a graph loaded|
 |File Menu -> Export Data|DISABLED | Select To Weighted GraphML | GRNsight should export an weighted GraphML file from the graph currently loaded, if there is a graph loaded|
 |File Menu -> Reload|DISABLED | Select | The graph should center, zoom to 100%, and reapply the force graph parameters, if there is a graph loaded|
-|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Show With Mouse Over" | The edge weight should display when user mouses over an edge.|
-|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Always Show Edge Weights" | The edge weight should always be visible.|
-|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Never Show Edge Weights" | The edge weight should not be displayed.|
+|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Show With Mouse Over" | A single edge weight should display when user mouses over a single edge.|
+|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Always Show Edge Weights" | All edge weights should always be visible.|
+|Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Never Show Edge Weights" | No edge weights are visible.|
 |Viewport Size|ENABLED | Detected | The viewport size should be automatically detected and set to small, medium, or large, based on the browser window.|
 |Viewport Size|ENABLED | Small | The viewport size should be set to small, unless this was the size automatically detected.|
 |Viewport Size|ENABLED | Medium | The viewport size should be set to medium, unless this was the size automatically detected.|
