@@ -1,3 +1,4 @@
+Test document [here](https://github.com/dondi/GRNsight/wiki/test---Client-Side-Testing-Document)
 Legend:
 * "Status" means whether that option is being used in the test procedure.
 
