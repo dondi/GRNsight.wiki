@@ -19,8 +19,8 @@
 |Restrict Graph to Viewport|DISABLED | Unchecked | The graph bounding box should be allowed to extend past the viewport|
 |Undo Reset|DISABLED | Click | The Force Graph Parameter sliders should return to the values they had before the Undo Reset button (or menu item) was selected, if the Undo Reset button is enabled.|
 |Reset|DISABLED | Click | The Force Graph Parameter sliders should revert to the default values, if Lock Force Graph Parameters is unchecked.|
-|Lock Force Graph Parameters|DISABLED | Checked | The sliders should be disabled.|
-|Lock Force Graph Parameters|DISABLED | Unchecked | The sliders should be enabled.|
+|Lock Force Graph Parameters|DISABLED | Checked | The Force Graph Parameter sliders should be disabled.|
+|Lock Force Graph Parameters|DISABLED | Unchecked | The Force Graph Parameter sliders should be enabled.|
 |Sliders|DISABLED | Keep at Default Values | The graph should configure according to its default values if there is a graph loaded.|
 |Sliders|DISABLED | Link Distance Increase | The graph edges should visibly decrease in length if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Sliders|DISABLED | Link Distance Decrease | The graph edges should visibly increase in length if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
