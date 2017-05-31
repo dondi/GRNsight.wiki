@@ -3,11 +3,11 @@ Legend:
 
 | GRNsight Option | Status |  Action | Result | 
 | --------------- | ------ | ------- | ------ | 
-|File Menu -> Print|DISABLED | Click | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
-|File - Export Data|DISABLED | To Unweighted SIF | GRNsight should export an unweighted SIF file from the graph currently loaded, if there is a graph loaded|
-|File - Export Data|DISABLED | To Weighted SIF | GRNsight should export an weighted SIF file from the graph currently loaded, if there is a graph loaded|
-|File - Export Data|DISABLED | To Unweighted GraphML | GRNsight should export an unweighted GraphML file from the graph currently loaded, if there is a graph loaded|
-|File - Export Data|DISABLED | To Weighted GraphML | GRNsight should export an weighted GraphML file from the graph currently loaded, if there is a graph loaded|
+|File Menu -> |DISABLED | Select | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
+|File -> Export Data|DISABLED | Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded, if there is a graph loaded|
+|File -> Export Data|DISABLED | Select "To Weighted SIF" | GRNsight should export an weighted SIF file from the graph currently loaded, if there is a graph loaded|
+|File -> Export Data|DISABLED | Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded, if there is a graph loaded|
+|File -> Export Data|DISABLED | Select "To Weighted GraphML" | GRNsight should export an weighted GraphML file from the graph currently loaded, if there is a graph loaded|
 |File - Reload|DISABLED | Click | The graph should center, zoom to 100%, and reapply the force graph parameters, if there is a graph loaded|
 |Side Bar - Hide/Show Edge Weights|DISABLED | Show With Mouse Over | The edge weight should display when user mouses over an edge.|
 |Side Bar - Hide/Show Edge Weights|DISABLED | Always Show Edge Weights | The edge weight should always be visible.|
