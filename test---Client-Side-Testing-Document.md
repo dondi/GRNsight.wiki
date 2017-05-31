@@ -11,7 +11,7 @@
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Show With Mouse Over" | A single edge weight should display when user mouses over a single edge.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Always Show Edge Weights" | All edge weights should always be visible.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Never Show Edge Weights" | No edge weights are visible.|
-|Viewport Size|ENABLED | Detected | The viewport size should be automatically detected and set to small, medium, or large, based on the browser window.|
+|Viewport Size|ENABLED | Detected | Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
 |Viewport Size|ENABLED | Small | The viewport size should be set to small, unless this was the size automatically detected.|
 |Viewport Size|ENABLED | Medium | The viewport size should be set to medium, unless this was the size automatically detected.|
 |Viewport Size|ENABLED | Large | The viewport size should be set to large, unless this was the size automatically detected.|
