@@ -43,10 +43,10 @@ Legend:
 |Load Graph|ENABLED | File Menu -> Open | GRNsight should generate a network graph from the Excel workbook given no warnings or errors are generated.|
 |Load Graph|ENABLED | File Menu -> Import SIF | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
 |Load Graph|ENABLED | File Menu -> Import GraphML | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
-|Load Graph|ENABLED | Demo - Demo #1 | GRNsight should generate an unweighted network graph from Demo #1|
-|Load Graph|ENABLED | Demo - Demo #2 | GRNsight should generate a weighted network graph from Demo #2|
-|Load Graph|ENABLED | Demo - Demo #3 | GRNsight should generate an unweighted network graph from Demo #3|
-|Load Graph|ENABLED | Demo - Demo #4 | GRNsight should generate a weighted network graph from Demo #4|
+|Load Graph|ENABLED | File Menu -> Demo - Demo #1 | GRNsight should generate an unweighted network graph from Demo #1|
+|Load Graph|ENABLED | File Menu -> Demo - Demo #2 | GRNsight should generate a weighted network graph from Demo #2|
+|Load Graph|ENABLED | File Menu -> Demo - Demo #3 | GRNsight should generate an unweighted network graph from Demo #3|
+|Load Graph|ENABLED | File Menu -> Demo - Demo #4 | GRNsight should generate a weighted network graph from Demo #4|
 |D-Pad Control|DISABLED | Click Right Arrow | The graph should shift to the left if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Left Arrow | The graph should shift to the right if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Up Arrow | The graph should shift down if there is a graph loaded|
@@ -103,7 +103,7 @@ Results:
 
 ## Test 5
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -114,7 +114,7 @@ Results:
 
 ## Test 6
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -125,7 +125,7 @@ Results:
 
 ## Test 7
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -136,7 +136,7 @@ Results:
 
 ## Test 8
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -191,7 +191,7 @@ Results:
 
 ## Test 13
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Small
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -202,7 +202,7 @@ Results:
 
 ## Test 14
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Small
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -213,7 +213,7 @@ Results:
 
 ## Test 15
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Small
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -224,7 +224,7 @@ Results:
 
 ## Test 16
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Small
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -279,7 +279,7 @@ Results:
 
 ## Test 21
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -290,7 +290,7 @@ Results:
 
 ## Test 22
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -301,7 +301,7 @@ Results:
 
 ## Test 23
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -312,7 +312,7 @@ Results:
 
 ## Test 24
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -367,7 +367,7 @@ Results:
 
 ## Test 29
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Large
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -378,7 +378,7 @@ Results:
 
 ## Test 30
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Large
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -389,7 +389,7 @@ Results:
 
 ## Test 31
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Large
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -400,7 +400,7 @@ Results:
 
 ## Test 32
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Large
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -455,7 +455,7 @@ Results:
 
 ## Test 37
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -466,7 +466,7 @@ Results:
 
 ## Test 38
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -477,7 +477,7 @@ Results:
 
 ## Test 39
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -488,7 +488,7 @@ Results:
 
 ## Test 40
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Show With Mouse Over"
 
@@ -543,7 +543,7 @@ Results:
 
 ## Test 45
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -554,7 +554,7 @@ Results:
 
 ## Test 46
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -565,7 +565,7 @@ Results:
 
 ## Test 47
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -576,7 +576,7 @@ Results:
 
 ## Test 48
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -631,7 +631,7 @@ Results:
 
 ## Test 53
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Small
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -642,7 +642,7 @@ Results:
 
 ## Test 54
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Small
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -653,7 +653,7 @@ Results:
 
 ## Test 55
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Small
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -664,7 +664,7 @@ Results:
 
 ## Test 56
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Small
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -719,7 +719,7 @@ Results:
 
 ## Test 61
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -730,7 +730,7 @@ Results:
 
 ## Test 62
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -741,7 +741,7 @@ Results:
 
 ## Test 63
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -752,7 +752,7 @@ Results:
 
 ## Test 64
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -807,7 +807,7 @@ Results:
 
 ## Test 69
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Large
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -818,7 +818,7 @@ Results:
 
 ## Test 70
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Large
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -829,7 +829,7 @@ Results:
 
 ## Test 71
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Large
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -840,7 +840,7 @@ Results:
 
 ## Test 72
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Large
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -895,7 +895,7 @@ Results:
 
 ## Test 77
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -906,7 +906,7 @@ Results:
 
 ## Test 78
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -917,7 +917,7 @@ Results:
 
 ## Test 79
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -928,7 +928,7 @@ Results:
 
 ## Test 80
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Always Show Edge Weights"
 
@@ -983,7 +983,7 @@ Results:
 
 ## Test 85
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -994,7 +994,7 @@ Results:
 
 ## Test 86
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1005,7 +1005,7 @@ Results:
 
 ## Test 87
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1016,7 +1016,7 @@ Results:
 
 ## Test 88
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Keep as Detected
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1071,7 +1071,7 @@ Results:
 
 ## Test 93
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Small
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1082,7 +1082,7 @@ Results:
 
 ## Test 94
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Small
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1093,7 +1093,7 @@ Results:
 
 ## Test 95
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Small
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1104,7 +1104,7 @@ Results:
 
 ## Test 96
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Small
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1159,7 +1159,7 @@ Results:
 
 ## Test 101
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1170,7 +1170,7 @@ Results:
 
 ## Test 102
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1181,7 +1181,7 @@ Results:
 
 ## Test 103
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1192,7 +1192,7 @@ Results:
 
 ## Test 104
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Medium
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1247,7 +1247,7 @@ Results:
 
 ## Test 109
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Large
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1258,7 +1258,7 @@ Results:
 
 ## Test 110
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Large
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1269,7 +1269,7 @@ Results:
 
 ## Test 111
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Large
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1280,7 +1280,7 @@ Results:
 
 ## Test 112
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Large
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1335,7 +1335,7 @@ Results:
 
 ## Test 117
 Instructions:
-- Load Graph - Demo - Demo #1
+- Load Graph - File Menu -> Demo - Demo #1
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1346,7 +1346,7 @@ Results:
 
 ## Test 118
 Instructions:
-- Load Graph - Demo - Demo #2
+- Load Graph - File Menu -> Demo - Demo #2
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1357,7 +1357,7 @@ Results:
 
 ## Test 119
 Instructions:
-- Load Graph - Demo - Demo #3
+- Load Graph - File Menu -> Demo - Demo #3
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1368,7 +1368,7 @@ Results:
 
 ## Test 120
 Instructions:
-- Load Graph - Demo - Demo #4
+- Load Graph - File Menu -> Demo - Demo #4
 - Viewport Size - Select Fit to Window
 - Menu -> Format - Select "Never Show Edge Weights"
 
@@ -1376,4 +1376,6 @@ Results:
 - GRNsight should generate a weighted network graph from Demo #4
 - The viewport size should be automatically set to the size of the window
 - The edge weight should not be displayed.
+
+
 
