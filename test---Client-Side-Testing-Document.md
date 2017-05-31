@@ -11,10 +11,10 @@
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Show With Mouse Over" | A single edge weight should display when user mouses over a single edge.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Always Show Edge Weights" | All edge weights should always be visible.|
 |Side Bar -> Hide/Show Edge Weights|ENABLED | Select "Never Show Edge Weights" | No edge weights are visible.|
-|Viewport Size|ENABLED | Load webpage | Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
-|Viewport Size|ENABLED | Small | The viewport size should be set to small, unless this was the size automatically detected.|
-|Viewport Size|ENABLED | Medium | The viewport size should be set to medium, unless this was the size automatically detected.|
-|Viewport Size|ENABLED | Large | The viewport size should be set to large, unless this was the size automatically detected.|
+|Viewport Size|ENABLED | Keep as detected | Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
+|Viewport Size|ENABLED | Select "Small" | The viewport size should be set to small.|
+|Viewport Size|ENABLED | Select "Medium" | The viewport size should be set to medium.|
+|Viewport Size|ENABLED | Select "Large" | The viewport size should be set to large.|
 |Restrict Graph to Viewport|DISABLED | Checked | The bounding box should always be within the viewport.|
 |Restrict Graph to Viewport|DISABLED | Unchecked | The bounding box should be allowed to be past the viewport|
 |Undo Reset|DISABLED | Click | The sliders should undo the effects of the reset, if the Undo Reset button is enabled.|
