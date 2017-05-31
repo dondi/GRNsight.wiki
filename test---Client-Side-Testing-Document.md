@@ -26,8 +26,8 @@
 |Force Graph Parameter Sliders|DISABLED | Link Distance Decrease | The graph edges should visibly decrease in length if Lock Force Graph Parameters is unchecked and if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Increase | The graph nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Charge Decrease | The graph nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
-|Force Graph Parameter Sliders|DISABLED | Charge Distance Increase | The graph nodes should visibly increase charge distance if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
-|Force Graph Parameter Sliders|DISABLED | Charge Distance Decrease | The graph nodes should visibly decrease charge distance if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Charge Distance Increase | The graph nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
+|Force Graph Parameter Sliders|DISABLED | Charge Distance Decrease | The graph nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Gravity Increase | The graph response to gravity should visibly increase if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Force Graph Parameter Sliders|DISABLED | Gravity Decrease | The graph response to gravity should visibly decrease if Lock Force Graph Parameters is unchecked and  if there is a graph loaded.|
 |Load Graph|ENABLED | None | GRNsight should have no graph in the viewport|
