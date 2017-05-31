@@ -34,10 +34,10 @@
 |Load Graph|ENABLED | File Tab - Open Excel Workbook | GRNsight should generate a network graph from the Excel workbook given no warnings or errors are generated.|
 |Load Graph|ENABLED | File Tab - Import SIF | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
 |Load Graph|ENABLED | File Tab - Import GraphML | GRNsight should generate a network graph from the SIF file given no warnings or errors are generated.|
-|Load Graph|ENABLED | Demo - Demo #1 | GRNsight should generate an unweighted network graph from Demo #1|
-|Load Graph|ENABLED | Demo - Demo #2 | GRNsight should generate a weighted network graph from Demo #2|
-|Load Graph|ENABLED | Demo - Demo #3 | GRNsight should generate an unweighted network graph from Demo #3|
-|Load Graph|ENABLED | Demo - Demo #4 | GRNsight should generate a weighted network graph from Demo #4|
+|Load Graph|ENABLED | Demo Menu -> Demo #1 | GRNsight should generate an unweighted network graph from Demo #1|
+|Load Graph|ENABLED | Demo Menu -> Demo #2 | GRNsight should generate a weighted network graph from Demo #2|
+|Load Graph|ENABLED | Demo Menu -> Demo #3 | GRNsight should generate an unweighted network graph from Demo #3|
+|Load Graph|ENABLED | Demo Menu -> Demo #4 | GRNsight should generate a weighted network graph from Demo #4|
 |D-Pad Control|DISABLED | Click Right Arrow | The graph should shift to the left if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Left Arrow | The graph should shift to the right if there is a graph loaded|
 |D-Pad Control|DISABLED | Click Up Arrow | The graph should shift down if there is a graph loaded|
