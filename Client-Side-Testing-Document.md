@@ -1,5 +1,7 @@
 Test document [here](https://github.com/dondi/GRNsight/wiki/test---Client-Side-Testing-Document)
 
+Instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-Automatic-Client-Side-Test-Generator)
+
 Legend:
 * "Status" means whether that option is being used in the test procedure.
 
