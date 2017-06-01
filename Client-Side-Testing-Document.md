@@ -2,10 +2,6 @@ Test document [here](https://github.com/dondi/GRNsight/wiki/test---Client-Side-T
 
 Instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-Automatic-Client-Side-Test-Generator)
 
-Legend:
-* "Status" means whether that option is being used in the test procedure.
-
-
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | --------------- | ------ | ------- | ------ | 
 |NO | File Menu -> Print|Select | GRNsight should open the Print Dialogue Box, if there is a graph loaded|
