@@ -1,7 +1,9 @@
-Test document [here](https://github.com/dondi/GRNsight/wiki/test---Client-Side-Testing-Document)
+# Overview
 
-Instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-Automatic-Client-Side-Test-Generator)
 
+# Generating a New Testing Document
+
+# GRNsight Client Side Testing Overview
 
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
@@ -66,6 +68,7 @@ Instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-Automati
 |NO | Zoom Slider|Increase Zoom Level | The graph should zoom in (get larger)|
 |NO | Zoom Slider|Decrease Zoom Level | The graph should zoom out (get smaller)|
 
+# Client Side Tests
 ## Test 1
 Instructions:
 - Load Graph - None
@@ -3185,3 +3188,4 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 -  The viewport size should automatically be set to the size of the browser window
+
