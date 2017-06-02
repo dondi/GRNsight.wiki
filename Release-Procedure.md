@@ -3,7 +3,8 @@ This page summarizes the steps that need to be taken when performing a GRNsight 
 The list is coded up using checkboxes, so that its source can be copied into a GitHub issue as a starting point for preparing a new release.
 
 - [ ] In the days leading up to the release, all open issues that need to be resolved before the release will be given the label "for next release".
-- [ ] Merge the branch(es) under development into `master`
+- [ ] Test the candidate build (typically the `beta` branch)
+- [ ] Merge the branch(es) under development (typically `beta`) into `master`
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
     - [ ] Perform hotfixes on `master` as needed
