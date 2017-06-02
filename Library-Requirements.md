@@ -20,7 +20,6 @@
 
 [Cors](https://github.com/troygoode/node-cors/) v2.8.1 - released on 9/8/2016
 * To install, use `$ npm install cors`
-* Currently using v2.4.1 (v2.2.1 in master)
 
 [Chai](https://github.com/chaijs/chai) v1.10.0 - released on 11/10/2014
 * To install, use `$ npm install chai`
@@ -30,11 +29,9 @@
 
 [Stylus](https://github.com/stylus/stylus) v0.54.5 - released on 4/27/2016
 * To install, use `$ npm install stylus`
-* On beta v0.47.1, on master v0.42.1
 
 [Istanbul](https://github.com/gotwarlost/istanbul) v0.4.5 - released on 4/21/2016
 * To install, use `$ npm install istanbul`
-* On beta v0.47.1, on master v0.42.1
 
 [Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2013
 * To install, use `$ npm install express@v3.3.8`
