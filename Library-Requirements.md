@@ -14,7 +14,6 @@
 
 [Google Apis](https://github.com/google/google-api-nodejs-client) v1.1.5 - released on 5/17/2015
 * To install, use `$ npm install googleapis --save`
-* Currently using v1.1.5 in beta (v1.1.3 in master)
 
 [Multiparty](https://github.com/andrewrk/node-multiparty/) v4.1.3 - released on 1/22/2017
 * To install, use `$ npm install multiparty`
