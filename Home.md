@@ -18,6 +18,7 @@ Welcome to the GRNsight wiki!
 * [Warnings Glossary](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary)
 * [Error Sort](https://github.com/dondi/GRNsight/wiki/Error-Sort)
 * [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document)
+* [GRNsight Function Availability](https://github.com/dondi/GRNsight/wiki/GRNsight-Function-Availability)
 
 ### Abstracts and Documents
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
