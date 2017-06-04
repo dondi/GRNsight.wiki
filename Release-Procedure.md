@@ -19,7 +19,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Increment beta version
     - [ ] Merge released `master` with `beta`, especially if hotfixes/merges were made on `master`
     - [ ] Update version number and modified date on `gh-pages`
-- [ ] Publish to _npm_
+- [ ] Publish to _npm_ (`npm publish`)
     - [ ] Update version numbers in all _package.json_ files
     - [ ] _npm_ requires all `.0`s in the semantic version
     - [ ] Check to see that BioJS updates its GRNsight entry
@@ -35,6 +35,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
 - [ ] Get DOI for new release from Zenodo
-    - [ ] get badge and include in README.md at top level of repo
-    - [ ] update CITATION.md file with DOI (and badge?) for the new release
-    - [ ] update "How to cite GRNsight" section on About page
+    - [ ] Verify that the badge in README.md at top level of repo is correct
+      (it might be necessary to invoke `curl -X PURGE https://camo.githubusercontent.com/`_camo-GitHub-id_ in order to update the badge image)
+    - [ ] Verify that CITATION.md file DOI links to the new release, updating if necessary
+    - [ ] Verify that "How to cite GRNsight" section on About page links to the new release, updating if necessary
