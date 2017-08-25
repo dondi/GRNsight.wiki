@@ -1,35 +1,26 @@
+### Version Notice
+As of this writing, GRNsight uses Node.js 8.4.0.
+
 ### Dependency Installation
-Before running the applications for the first time, you must first install the dependencies using npm. These instructions assume you already have Node.js installed.
+Before running the applications for the first time, you must first install the dependencies using `npm`. These instructions assume you already have Node.js installed.
 
-1. Navigate to the root directory and install the package.
+Navigate to the root directory and install the package.
 
-        cd ~/GRNsight
-        npm install
+    cd ~/GRNsight
+    npm install
 
-2. Repeat for the _server_ directory
+When running GRNsight on platforms other than macOS, you may see this error:
 
-        cd ~/GRNsight/server
-        npm install
+    npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.1.1 (node_modules/nodemon/node_modules/chokidar/node_modules/fsevents):
+    npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.1.1: wanted {"os":"darwin","arch":"any"} (current: {"os":"linux","arch":"x64"})
 
-3. Repeat for the _web-client_ directory. 
-
-        cd ~/GRNsight/web-client    
-        npm install
-
-***Note: Beta 2.0.0 has been updated such that the dependencies only need to be installed in the root directory (only step 1).***
+As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
 ### Running GRNSight
 
-1. Run the Server: Navigate to the server directory and enter the following in Terminal
+1. Navigate to the GRNsight directory and enter the following in Terminal
 
-        cd ~/GRNsight/server
-        node app.js
+       cd ~/GRNsight
+       npm start
 
-2. Run the Web Client: In a _separate_ Terminal window, navigate to the web-client directory and enter the following
-
-        cd ~/GRNsight/web-client
-        node app.js
-
-3. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
-
-***Note: Beta 2.0.0 has been updated such that only "npm start" needs to be run in the root directory (eliminates step 1 and 2).***
+2. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
