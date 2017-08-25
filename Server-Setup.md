@@ -14,7 +14,7 @@ This document describes how the production GRNsight server is set up to run thes
 
 # Server Processes
 
-Currently, `screen` is used for running the four GRNsight server processes. This lets the processes run “headless” while still keeping their console output available. To run the processes:
+Currently, `screen` is used for running the GRNsight processes. This lets the processes run “headless” while still keeping their console output available. To run the processes:
 
 ## Clone the GitHub Repositories
 
@@ -30,64 +30,76 @@ For the clone that will run the _beta_ version of GRNsight, make sure to checkou
 
 ## Install Dependencies
 
-Follow the instructions in https://github.com/dondi/GRNsight/wiki/Running-the-Applications to get each clone ready.
+Follow the installation instructions in https://github.com/dondi/GRNsight/wiki/Running-the-Applications to get each clone ready.
 
-The GRNsight _production server_ should also have PEM files in the `server` subdirectory for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
+## PEM Files for Production Deployment
+
+The GRNsight _production_ clone should also have PEM files in its directory for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
 
 ## Start the Processes
 
 The overall outline for starting each process is the same, differing in terms of directory and environment variables:
 
 1. Start `screen`
-2. `cd` to the appropriate directory
-3. Run `nodejs app.js` with the corresponding environment variables. (in some environments, the Node executable is named `node` alone; adjust accordingly)
+2. `cd` to the GRNsight directory
+3. Run `npm start` with the corresponding environment variables
 
 With this in mind, the specific instructions are as follows (using the target directories from the earlier examples).
 
-### _production web-client_
+### _production_ clone
+
+These instructions will start both the _server_ and _web-client_ processes for the _production_ deployment.
 
     $ screen
     $ cd GRNsight-production
-    $ NODE_ENV=production nodejs web-client/app.js
-
-### _production server_
-
-    $ screen
-    $ cd GRNsight-production
-    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs server/app.js
+    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm start
 
 The values of `GRNsight service email` and `GRNmap service email` are private and must be acquired from the GRNsight principal investigators.
 
-### _beta web-client_
+### _beta_ clone
+
+These instructions will start both the _server_ and _web-client_ processes for the _beta_ deployment.
 
     $ screen
     $ cd GRNsight-beta
-    $ NODE_ENV=beta nodejs web-client/app.js
-
-### _beta server_
-
-    $ screen
-    $ cd GRNsight-beta
-    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> nodejs server/app.js
+    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm start
 
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
 
-## Restarting the Server
+## Updating GRNsight
+
+When a new version is pushed to the GRNsight repository, the corresponding clone (_production_ or _beta_) will need to be updated. To do so, complete the following steps:
+
+1. Go to the GRNsight directory:
+
+        cd GRNsight-production
+
+   or
+
+        cd GRNsight-beta
+
+2. Pull the latest code from GitHub:
+
+        git pull
+
+3. If the updated code includes new library dependencies, install them:
+
+        npm install
+
+The `screen` processes should detect the change and restart the processes accordingly. If in doubt, use `screen -r` (see below) in another command-line window prior to performing the `git pull` in order to monitor the console logs for this restart message.
+
+## Restarting GRNsight
 
 If the screens were opened in the order above, the screens should be listed as follows:
     
-    beta server
-    beta web-client
-    production server
-    production web-client
+    beta
+    production
 
-To restart the server, complete the following steps:
+To restart the GRNsight processes, complete the following steps:
 
-1. Go to screen that contains the server of whichever version was updated.
-2. Ctrl+C to stop the server.
-3. Enter the command: `git pull origin -name-`
-    - `-name-` refers to either beta or master, depending on which server you are restarting.
-4. Push up arrow to restart using the previous command (or reenter the "start" command).
+1. Go to screen that contains the processes of whichever version needs to be restarted.
+2. Ctrl+C to stop the server (if needed).
+3. Push the up arrow to restart using the previous command (or retype the appropriate command from the instructions above).
 
 # Server Paths
 
