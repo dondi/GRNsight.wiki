@@ -1,10 +1,10 @@
 # Overview
-
+Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. At the present, GRNsight allows for N distinct "User Actions"-- each of which have a defined effect on the state of the GRNsight application. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests...
 
 # Generating a New Testing Document
+1. Modify the data.json file in documents > developer_documents > testing_script_generator...
 
-# GRNsight Client Side Testing Overview
-
+# Example
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | --------------- | ------ | ------- | ------ | 
