@@ -1,8 +1,39 @@
 # Overview
-Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. At the present, GRNsight allows for N distinct "User Actions"-- each of which have a defined effect on the state of the GRNsight application. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests...
+Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. All allowable "User Actions" are documented in the file `data.json` located in documents > developer_documents > testing_script_generator. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests. 
+
+# `data.json`
+This JSON file should be updated when new features are added to GRNsight. Each "User Action" is modeled as an object in the array and must adhere to the following syntax:
+
+```javascript
+[
+  ...
+    {
+        "title": "Format Menu",
+        "text": "The edge weight should",
+        "options": {
+            "Select \"Show With Mouse Over\"": "display when user mouses over an edge.",
+            "Select \"Always Show Edge Weights\"": "always be visible.",
+            "Select \"Never Show Edge Weights\"": "not be displayed."
+        },
+        "included": true // This action will be included in the testing script generator. 
+    },
+    {
+        "title": "Zoom Slider",
+        "text": "The graph should",
+        "options": {
+            "NULL": "don't manipulate the slider", // Use the "NULL" option when NOT doing an action is an option.
+            "Increase Zoom Level": "zoom in (get larger)", 
+            "Decrease Zoom Level": "zoom out (get smaller)"
+        },
+        "included": false //  This action will be omitted from the testing script generator.
+    }
+  ...
+]
+```
 
 # Generating a New Testing Document
-1. Modify the data.json file in documents > developer_documents > testing_script_generator...
+1. Modify the data.json file to reflect the User Actions to generate the tests for.
+2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 
 # Example
 
