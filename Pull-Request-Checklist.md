@@ -1,7 +1,7 @@
 For each pull request, the following checklist will be filled out before merging the pull request. Anything not passing will be noted as a bug to be fixed before the pull request is merged.
 
 Pull Request Checklist
-- [ ] All Tests Pass
+- [ ] Travis C.I. Build Passes
 - [ ] All Loaded Demos look as Expected
 - [ ] Reload works as expected
 - [ ] Loading File with Error brings up error modal, and it looks as expected
@@ -18,7 +18,7 @@ Pull Request Checklist
 To copy it into the pull request, copy this:
 ````
 Pull Request Checklist
-- [ ] All Tests Pass
+- [ ] Travis C.I. Build Passes
 - [ ] All Loaded Demos look as Expected
 - [ ] Reload works as expected
 - [ ] Loading File with Error brings up error modal, and it looks as expected
