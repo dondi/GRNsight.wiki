@@ -3,6 +3,8 @@ This page summarizes the steps that need to be taken when performing a GRNsight 
 The list is coded up using checkboxes, so that its source can be copied into a GitHub issue as a starting point for preparing a new release.
 
 - [ ] In the days leading up to the release, all open issues that need to be resolved before the release will be given the label "for next release".
+- [ ] Any new or changed client-side features need to be documented on the [GRNsight Function Availability](https://github.com/dondi/GRNsight/wiki/GRNsight-Function-Availability) and [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document) pages.
+    - [ ] the [data.json](https://github.com/dondi/GRNsight/blob/beta/documents/developer_documents/testing_script_generator/data.json) file should be updated
 - [ ] Test the candidate build (typically the `beta` branch)
 - [ ] Merge the branch(es) under development (typically `beta`) into `master`
     - [ ] Resolve any version control conflicts
