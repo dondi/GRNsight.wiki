@@ -39,6 +39,7 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 
 # GRNsight Client Side Testing Script Report
 ## GRNsight Client Side Testing Overview
+Last Updated: 2017-09-25
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | --------------- | ------ | ------- | ------ | 
@@ -694,6 +695,7 @@ Results:
 - GRNsight should lay out a weighted network graph from Demo #4
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
+
 
 
 
