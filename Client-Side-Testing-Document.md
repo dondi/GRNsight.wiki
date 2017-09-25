@@ -1,7 +1,7 @@
 # Overview
 Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. All allowable "User Actions" are documented in the file `data.json` located in documents > developer_documents > testing_script_generator. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests. 
 
-# `data.json`
+# `featureList.json`
 This JSON file should be updated when new features are added to GRNsight. Each "User Action" is modeled as an object in the array and must adhere to the following syntax:
 
 ```javascript
@@ -15,7 +15,8 @@ This JSON file should be updated when new features are added to GRNsight. Each "
             "Select \"Always Show Edge Weights\"": "always be visible.",
             "Select \"Never Show Edge Weights\"": "not be displayed."
         },
-        "included": true // This action will be included in the testing script generator. 
+        "included": true, // This action will be included in the testing script generator.
+        "availability": {"NoGraphLoaded": true, "WeightedGraphLoaded": true, "UnWeightedGraphLoaded": true }
     },
     {
         "title": "Zoom Slider",
@@ -25,7 +26,8 @@ This JSON file should be updated when new features are added to GRNsight. Each "
             "Increase Zoom Level": "zoom in (get larger)", 
             "Decrease Zoom Level": "zoom out (get smaller)"
         },
-        "included": false //  This action will be omitted from the testing script generator.
+        "included": false, //  This action will be omitted from the testing script generator.
+        "availability": {"NoGraphLoaded": false, "WeightedGraphLoaded": true, "UnWeightedGraphLoaded": true }
     }
   ...
 ]
@@ -36,8 +38,7 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 
 # Example
-
-# GRNsight Client Side Testing Overview
+## GRNsight Client Side Testing Overview
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | --------------- | ------ | ------- | ------ | 
@@ -101,8 +102,72 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 |NO | Zoom Slider|Increase Zoom Level | The graph should zoom in (get larger)|
 |NO | Zoom Slider|Decrease Zoom Level | The graph should zoom out (get smaller)|
 
-# Client Side Tests
-## Test 1
+## GRNsight Function Availability Table
+
+| GRNsight Function | No Graph Loaded | Weighted Graph Loaded | Unweighted Graph Loaded  | 
+|  ---------------- | --------------- | ----------------------- | ---------------------- | 
+| Load Graph - None | YES | YES | YES | 
+| Load Graph - File Menu -> Open | YES | YES | YES | 
+| Load Graph - File Menu -> Import SIF | YES | YES | YES | 
+| Load Graph - File Menu -> Import GraphML | YES | YES | YES | 
+| Load Graph - Demo Menu -> Demo #1 | YES | YES | YES | 
+| Load Graph - Demo Menu -> Demo #2 | YES | YES | YES | 
+| Load Graph - Demo Menu -> Demo #3 | YES | YES | YES | 
+| Load Graph - Demo Menu -> Demo #4 | YES | YES | YES | 
+| File Menu -> Reload - Select | NO | YES | YES | 
+| File Menu -> Export Data - Select "To Unweighted SIF" | NO | YES | YES | 
+| File Menu -> Export Data - Select "To Weighted SIF" | NO | YES | YES | 
+| File Menu -> Export Data - Select "To Unweighted GraphML" | NO | YES | YES | 
+| File Menu -> Export Data - Select "To Weighted GraphML" | NO | YES | YES | 
+| File Menu -> Print - Select | NO | YES | YES | 
+| Edit Menu -> Preferences - Select "Format edges based on optimized weight parameters" | YES | YES | YES | 
+| Edit Menu -> Preferences - Select "Default to black edges with regular arrowheads" | YES | YES | YES | 
+| Format Menu - Check "Lock Force Graph Parameters" | YES | YES | YES | 
+| Format Menu - Uncheck "Lock Force Graph Parameters" | YES | YES | YES | 
+| Format Menu - Select "Reset Force Graph Parameters" | YES | YES | YES | 
+| Format Menu - Click "Undo Reset" | YES | YES | YES | 
+| Format Menu - Select "Show With Mouse Over" | YES | YES | YES | 
+| Format Menu - Select "Always Show Edge Weights" | YES | YES | YES | 
+| Format Menu - Select "Never Show Edge Weights" | YES | YES | YES | 
+| Help Menu - Select "Getting Started" | YES | YES | YES | 
+| Help Menu - Select "GRNsight Wiki" | YES | YES | YES | 
+| Help Menu - Select "About GRNsight" | YES | YES | YES | 
+| Force Graph Parameter Sliders - Keep at Default Values | YES | YES | YES | 
+| Force Graph Parameter Sliders - Decrease Link Distance | YES | YES | YES | 
+| Force Graph Parameter Sliders - Increase Link Distance | YES | YES | YES | 
+| Force Graph Parameter Sliders - Increase Charge | YES | YES | YES | 
+| Force Graph Parameter Sliders - Decrease Charge | YES | YES | YES | 
+| Force Graph Parameter Sliders - Increase Charge Distance | YES | YES | YES | 
+| Force Graph Parameter Sliders - Decrease Charge Distance | YES | YES | YES | 
+| Force Graph Parameter Sliders - Increase Gravity | YES | YES | YES | 
+| Force Graph Parameter Sliders - Decrease Gravity | YES | YES | YES | 
+| Lock Force Graph Parameters CheckBox - Check | YES | YES | YES | 
+| Lock Force Graph Parameters CheckBox - Uncheck | YES | YES | YES | 
+| Reset Force Graph Parameters Button - Click | YES | YES | YES | 
+| Undo Reset Button - Click | YES | YES | YES | 
+| Restrict Graph to Viewport - Check | YES | YES | YES | 
+| Restrict Graph to Viewport - Uncheck | YES | YES | YES | 
+| Viewport Size - Keep as Detected | YES | YES | YES | 
+| Viewport Size - Select "Small" | YES | YES | YES | 
+| Viewport Size - Select "Medium" | YES | YES | YES | 
+| Viewport Size - Select "Large" | YES | YES | YES | 
+| Viewport Size - Select "Fit to Window" | YES | YES | YES | 
+| Hide/Show Edge Weights - Select "Show With Mouse Over" | NO | YES | NO | 
+| Hide/Show Edge Weights - Select "Always Show Edge Weights" | NO | YES | NO | 
+| Hide/Show Edge Weights - Select "Never Show Edge Weights" | NO | YES | NO | 
+| Set Normalization Factor - Enter a Number in the Box and Click "Set Normalization Factor" button | NO | YES | NO | 
+| Reset Normalization Parameters Button - Click | NO | YES | NO | 
+| Gray Threshold Slider - Change the Grey Threshold Value | NO | YES | NO | 
+| D-Pad Control - Click Right Arrow | NO | YES | YES | 
+| D-Pad Control - Click Left Arrow | NO | YES | YES | 
+| D-Pad Control - Click Up Arrow | NO | YES | YES | 
+| D-Pad Control - Click Down Arrow | NO | YES | YES | 
+| D-Pad Control - Click Center Button | NO | YES | YES | 
+| Zoom Slider - Increase Zoom Level | NO | YES | YES | 
+| Zoom Slider - Decrease Zoom Level | NO | YES | YES | 
+
+## Client Side Tests
+### Test 1
 Instructions:
 - Load Graph - None
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -113,7 +178,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 2
+### Test 2
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -124,7 +189,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 3
+### Test 3
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -135,7 +200,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 4
+### Test 4
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -146,7 +211,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 5
+### Test 5
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -157,7 +222,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 6
+### Test 6
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -168,7 +233,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 7
+### Test 7
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -179,7 +244,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 8
+### Test 8
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -190,7 +255,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 9
+### Test 9
 Instructions:
 - Load Graph - None
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -201,7 +266,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 10
+### Test 10
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -212,7 +277,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 11
+### Test 11
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -223,7 +288,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 12
+### Test 12
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -234,7 +299,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 13
+### Test 13
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -245,7 +310,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 14
+### Test 14
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -256,7 +321,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 15
+### Test 15
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -267,7 +332,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 16
+### Test 16
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -278,7 +343,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should display when user mouses over an edge.
 
-## Test 17
+### Test 17
 Instructions:
 - Load Graph - None
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -289,7 +354,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 18
+### Test 18
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -300,7 +365,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 19
+### Test 19
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -311,7 +376,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 20
+### Test 20
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -322,7 +387,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 21
+### Test 21
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -333,7 +398,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 22
+### Test 22
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -344,7 +409,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 23
+### Test 23
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -355,7 +420,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 24
+### Test 24
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -366,7 +431,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should always be visible.
 
-## Test 25
+### Test 25
 Instructions:
 - Load Graph - None
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -377,7 +442,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 26
+### Test 26
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -388,7 +453,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 27
+### Test 27
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -399,7 +464,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 28
+### Test 28
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -410,7 +475,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 29
+### Test 29
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -421,7 +486,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 30
+### Test 30
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -432,7 +497,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 31
+### Test 31
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -443,7 +508,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 32
+### Test 32
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -454,7 +519,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should always be visible.
 
-## Test 33
+### Test 33
 Instructions:
 - Load Graph - None
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -465,7 +530,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 34
+### Test 34
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -476,7 +541,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 35
+### Test 35
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -487,7 +552,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 36
+### Test 36
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -498,7 +563,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 37
+### Test 37
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -509,7 +574,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 38
+### Test 38
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -520,7 +585,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 39
+### Test 39
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -531,7 +596,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 40
+### Test 40
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Check "Lock Force Graph Parameters"
@@ -542,7 +607,7 @@ Results:
 - The Force Graph Parameter sliders should be disabled.
 - The edge weight should not be displayed.
 
-## Test 41
+### Test 41
 Instructions:
 - Load Graph - None
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -553,7 +618,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 42
+### Test 42
 Instructions:
 - Load Graph - File Menu -> Open
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -564,7 +629,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 43
+### Test 43
 Instructions:
 - Load Graph - File Menu -> Import SIF
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -575,7 +640,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 44
+### Test 44
 Instructions:
 - Load Graph - File Menu -> Import GraphML
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -586,7 +651,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 45
+### Test 45
 Instructions:
 - Load Graph - Demo Menu -> Demo #1
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -597,7 +662,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 46
+### Test 46
 Instructions:
 - Load Graph - Demo Menu -> Demo #2
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -608,7 +673,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 47
+### Test 47
 Instructions:
 - Load Graph - Demo Menu -> Demo #3
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -619,7 +684,7 @@ Results:
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
 
-## Test 48
+### Test 48
 Instructions:
 - Load Graph - Demo Menu -> Demo #4
 - Format Menu - Uncheck "Lock Force Graph Parameters"
@@ -629,4 +694,6 @@ Results:
 - GRNsight should lay out a weighted network graph from Demo #4
 - The Force Graph Parameter sliders should be enabled.
 - The edge weight should not be displayed.
+
+
 
