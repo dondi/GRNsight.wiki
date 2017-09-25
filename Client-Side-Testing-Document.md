@@ -37,7 +37,7 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 1. Modify the data.json file to reflect the User Actions to generate the tests for.
 2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 
-# Example
+# GRNsight Client Side Testing Script Report
 ## GRNsight Client Side Testing Overview
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
