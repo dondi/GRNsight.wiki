@@ -1,5 +1,5 @@
 # Overview
-Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. All allowable "User Actions" are documented in the file `data.json` located in documents > developer_documents > testing_script_generator. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests. 
+Client side testing ensures that the GRNsight web application predictably and consistently responds to user interaction. All allowable "User Actions" are documented in the file `featureList.json` located in documents > developer_documents > testing_script_generator. A client side testing script has been written so that a subset of allowable GRNsight User Actions can be selected to automatically generate client side tests. 
 
 # `featureList.json`
 This JSON file should be updated when new features are added to GRNsight. Each "User Action" is modeled as an object in the array and must adhere to the following syntax:
@@ -34,7 +34,7 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 ```
 
 # Generating a New Testing Document
-1. Modify the data.json file to reflect the User Actions to generate the tests for.
+1. Modify the `featureList.json` file to reflect the User Actions to generate the tests for.
 2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 3. Copy/Paste the contents of the generated `GRNsightTestingDocument.md` below.
 
