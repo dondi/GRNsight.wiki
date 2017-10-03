@@ -1,23 +1,10 @@
-Visualization and Testing Improvements for GRNsight: a web application for visualizing models of gene regulatory networks
+## Abstract
+GRNsight v2: a web application for visualizing models of gene regulatory networks
 
-GRNsight is a web application and service for visualizing small- to medium-scale gene regulatory networks (GRNs). A GRN consists of genes, transcription factors, and the regulatory connections between them which govern the level of expression of mRNA and protein from genes. GRNsight produces weighted or unweighted network graphs by representing genes as nodes and regulatory connections as edges, with colors, end markers, and thicknesses corresponding to the sign and magnitude of activation or repression. Visualizations can be modified through manual node dragging and sliders that adjust the force graph parameters. New features have been developed to lay the groundwork towards extending the visualization capabilities of GRNsight. The Excel spreadsheet importer has been redesigned to read and store data from the entire Excel output produced by GRNmap, a MATLAB GRN modeling program, allowing temporal gene expression data and the results of the GRNmap forward simulation to be available for visualization. Additionally, GRNsight's underlying force simulation has been updated to be consistent with the latest features of d3.js, a JavaScript visualization library. Using the extended capabilities of the importer and the latest d3.js visualization library, future work includes developing a framework to visualize the gene expression over time, through coloring the nodes in the network graph. The node coloring feature provides a more complete visual representation of the GRN, allowing GRNsight users to better derive insights from the data that model these networks. New testing features include a comprehensive SIF syntactic test suite, and an automatic client-side test generator, which produces a document that can be followed by a user to systematically test specific combinations of user interface functions. GRNsight follows open and test-driven development best practices, where a testing framework consisting of over 160 automated unit tests ensures that the program is running as expected. The GRNsight application http://dondi.github.io/GRNsight/ and code https://github.com/dondi/GRNsight are available under the open source BSD license.
+GRNsight is a web application and service for visualizing small- to medium-scale gene regulatory networks (GRNs). A GRN consists of genes, transcription factors, and the regulatory connections between them which govern the level of expression of mRNA and protein from genes. GRNsight produces weighted or unweighted network graphs by representing genes as nodes and regulatory connections as edges, with colors, end markers, and thicknesses corresponding to the sign and magnitude of activation or repression. Since the release of GRNsight v1, feedback from peer review and the related GRNmap software modeling team has motivated improvements and new features. In GRNsight v2, the graph bounding box is separated from the viewport and is allowed to expand as far as required for the graph to converge to a steady-state, allowing the force graph parameters to be fully applied. Because of this change, the ability for the user to zoom and scroll the graph within the viewport was also added. New analysis features in GRNsight v2 include the option to customize the normalization factor applied to edge thicknesses to facilitate comparisons of weighted graphs on the same scale and options for edge weight display. The addition of features in GRNsight v2 increased the complexity of possible combinations of functions a user performs on GRNsight. Thus, an automatic client-side test generator has been written which produces a document that can be followed by a user to systematically test specific combinations of user interface functions. On the server side, syntactic tests for malformed Simple Interaction Format (.sif) files were written, which return errors to the user if an incorrectly formatted SIF file is imported into GRNsight. Future work includes developing a framework to visualize the gene expression over time, through coloring the nodes in the network graph. The node coloring feature coupled with the visual and analysis features in GRNsight v2 will provide a more complete visual representation of the GRN, allowing GRNsight users to better derive insights from the data that model these networks. The GRNsight application http://dondi.github.io/GRNsight/ and code https://github.com/dondi/GRNsight are available under the open source BSD license.
+(344 words)
 
-(309 words)
+Keywords: Scientific Visualization, Software Engineering, Bioinformatics
 
-Keywords: Scientific Visualization, Software Engineering
-
-NOTES:
-
-Completed 
-- SIF Syntactic testing
-- Devops Improvements (CI, Automated Code Coverage)
-- Viewport size and zoom slider fixes
-- Automated Client Side Testing Document generation
-
-In Progress
-- D3 port to v4
-- Update underlying force simulation library to be consistent with the latest features in d3.js. 
-- Generalized data structure for Excel Import
-
-Future
-- Node Coloring
+## Research Results
+We have successfully built upon GRNsight in v2 to expand its visualization and layout capabilities, giving the user more control over the visual display of the network graph. Based on feedback from initial usability testing by the GRNmap modeling group and undergraduates in the Biomathematical Modeling course at Loyola Marymount University, GRNsight's visualization features enable the interpretation of weight values more easily than one could from the numerical data alone. GRNsight follows open and test-driven development software engineering best practices, with an exhaustive testing framework consisting of over 230 unit tests for quality control.
