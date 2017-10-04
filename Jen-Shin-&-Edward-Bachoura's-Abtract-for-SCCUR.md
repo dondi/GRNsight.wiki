@@ -1,4 +1,4 @@
-Title: Improved Visual Performance and Enhanced Test Files for Different File Formats for GRNsight: a web application for visualizing models of gene regulatory networks
+Title: Improved Visual Performance and Enhanced Test Files for Different File Formats for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
 Yeon-Soo Shin, Edward Bachoura, Eileen Choe, John David N. Dionisio, and Kam D. Dahlquist
 
