@@ -6,7 +6,7 @@ Before running the applications for the first time, you must first install the d
 
 Navigate to the root directory and install the package.
 
-    cd ~/GRNsight
+    cd <GRNsight folder>
     npm install
 
 When running GRNsight on platforms other than macOS, you may see this error:
@@ -20,7 +20,7 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
-       cd ~/GRNsight
+       cd <GRNsight folder>
        npm start
 
 2. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
