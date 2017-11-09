@@ -4,7 +4,7 @@ As of this writing, GRNsight uses Node.js 8.4.0.
 ### Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`. These instructions assume you already have Node.js installed.
 
-Navigate to the root directory and install the package.
+Navigate to the directory that contains the GRNsight project (substitute `<GRNsight folder>` accordingly in the commands below) and install the project’s dependencies.
 
     cd <GRNsight folder>
     npm install
