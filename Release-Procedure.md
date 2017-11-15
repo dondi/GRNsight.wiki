@@ -11,28 +11,31 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Test the final merged version
     - [ ] Perform hotfixes on `master` as needed
 - [ ] Update README.md at top-level directory of master branch, if necessary
+    - [ ] Update Travis and Coveralls badges to reference the master branch
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
+    - [ ] Update version numbers in _package.json_
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
 - [ ] Create draft release item on Github repository (name it exactly like the tag)
     - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release.  Note that this at least will be the ones labeled "for next release", with possible others.
 - [ ] Publish GitHub release item
 - [ ] Publish release to GRNsight home page
+    - [ ] Refresh (pull) the `master` clone on _grnsight.cs.lmu.edu_
     - [ ] Update the version number and modification date on `gh-pages`
+    - [ ] Update the About page with release notes (GitHub release item without issue numbers)
+        - [ ] Update the browser version compatibility statement with the latest version of Chrome and Firefox for which the new GRNsight version has been tested.
+        - [ ] Update modification date
+    - [ ] Add news item about the release to the News page
+        - [ ] Update modification date
+        - [ ] Link news item to the corresponding release notes in the About page
+    - [ ] Update Documentation page with any new features or updates to old features
 - [ ] Increment beta version
     - [ ] Merge released `master` with `beta`, especially if hotfixes/merges were made on `master`
     - [ ] Update version number and modified date on `gh-pages`
+    - [ ] Update Travis and Coveralls badges to reference the beta branch
+    - [ ] Refresh (pull) the `beta` clone on _grnsight.cs.lmu.edu_
 - [ ] Publish to _npm_ (`npm publish`)
-    - [ ] Update version numbers in all _package.json_ files
     - [ ] _npm_ requires all `.0`s in the semantic version
     - [ ] Check to see that BioJS updates its GRNsight entry
-- [ ] Run Istanbul and note new test coverages (optional): `npm run-script coverage`
-- [ ] Update the About page with release notes (GitHub release item without issue numbers)
-    - [ ] Update the browser version compatibility statement with the latest version of Chrome and Firefox for which the new GRNsight version has been tested.
-    - [ ] Update modification date
-- [ ] Add news item about the release to the News page
-    - [ ] Update modification date
-    - [ ] Link news item to the corresponding release notes in the About page
-- [ ] Update Documentation page with any new features or updates to old features
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
