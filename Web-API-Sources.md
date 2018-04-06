@@ -31,25 +31,25 @@
 * Two Hybrid: SGD
 
 ## Genetic Interactions
-*Dosage Rescue: SGD
-*Negative Genetic: SGD
-*Phenotypic Enhancement: SGD
-*Phenotypic Suppresion: SGD
-*Synthetic Growth Defect: SGD
-*Synthetic Haploin Sufficency: SGD
-*Synthetic Lethality: SGD
-*Synthetic Rescue: SGD
+* Dosage Rescue: SGD
+* Negative Genetic: SGD
+* Phenotypic Enhancement: SGD
+* Phenotypic Suppresion: SGD
+* Synthetic Growth Defect: SGD
+* Synthetic Haploin Sufficency: SGD
+* Synthetic Lethality: SGD
+* Synthetic Rescue: SGD
 
 ###Gene Ontology
 *Gene Summary: SGD
-*Molecular Function: SGD
-*Biological Process: SGD
-*Cellular Component: SGD
+* Molecular Function: SGD
+* Biological Process: SGD
+* Cellular Component: SGD
 
 ###Frequency Matrix and Sequence Logo
-*Sequence Logo: JASPAR
-*Frequency Matrix: JASPAR
-*Frequency of A: JASPAR (Based off Frequency Matrix)
-*Frequency of C: JASPAR (Based off Frequency Matrix)
-*Frequency of G: JASPAR (Based off Frequency Matrix)
-*Frequency of T: JASPAR (Based off Frequency Matrix)
+* Sequence Logo: JASPAR
+* Frequency Matrix: JASPAR
+* Frequency of A: JASPAR (Based off Frequency Matrix)
+* Frequency of C: JASPAR (Based off Frequency Matrix)
+* Frequency of G: JASPAR (Based off Frequency Matrix)
+* Frequency of T: JASPAR (Based off Frequency Matrix)
