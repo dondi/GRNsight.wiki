@@ -20,6 +20,7 @@
 * Targets: SGD
 
 ### Interaction
+
 ##Physical Interactions
 * Total Interactions: SGD
 * Affinity Capture MS: SGD
@@ -41,7 +42,7 @@
 * Synthetic Rescue: SGD
 
 ### Gene Ontology
-*Gene Summary: SGD
+* Gene Summary: SGD
 * Molecular Function: SGD
 * Biological Process: SGD
 * Cellular Component: SGD
