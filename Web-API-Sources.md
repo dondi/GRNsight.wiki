@@ -40,13 +40,13 @@
 * Synthetic Lethality: SGD
 * Synthetic Rescue: SGD
 
-###Gene Ontology
+### Gene Ontology
 *Gene Summary: SGD
 * Molecular Function: SGD
 * Biological Process: SGD
 * Cellular Component: SGD
 
-###Frequency Matrix and Sequence Logo
+### Frequency Matrix and Sequence Logo
 * Sequence Logo: JASPAR
 * Frequency Matrix: JASPAR
 * Frequency of A: JASPAR (Based off Frequency Matrix)
