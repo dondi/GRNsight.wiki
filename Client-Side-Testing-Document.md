@@ -91,7 +91,7 @@ Last Updated: 2018-04-11
 |NO | Hide/Show Edge Weights|Select "Never Show Edge Weights" |  No edge weights should be visible.|
 |NO | Set Normalization Factor|Enter a Number in the Box and Click "Set Normalization Factor" button | The graph should reload with the new normalization factor applied to its edge weight thicknesses|
 |NO | Reset Normalization Parameters Button|Click | The graph should reset to its default normalization factor and reload the graph|
-|NO | Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray|
+|Yes | Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray|
 |NO | D-Pad Control|Click Right Arrow | The graph should shift to the left if "Restrict Graph to Viewport" is Unchecked.|
 |NO | D-Pad Control|Click Left Arrow | The graph should shift to the right if "Restrict Graph to Viewport" is Unchecked.|
 |NO | D-Pad Control|Click Up Arrow | The graph should shift down if "Restrict Graph to Viewport" is Unchecked.|
@@ -101,6 +101,7 @@ Last Updated: 2018-04-11
 |NO | Zoom Slider|Decrease Zoom Level | The graph should zoom out (get smaller)|
 |YES | Grid Layout|Click Grid Layout Button | The graph should change to grid layout|
 |YES | Grid Layout|Click Force Graph Layout Button | The graph should change back to force graph layout|
+|YES| Dashed Line|Click Dashed Line Checkbox|The graph should reload, with all gray edges are displayed as dashed gray lines|
 
 ## GRNsight Function Availability Table
 
@@ -154,6 +155,7 @@ Last Updated: 2018-04-11
 | Set Normalization Factor - Enter a Number in the Box and Click "Set Normalization Factor" button | NO | YES | NO |
 | Reset Normalization Parameters Button - Click | NO | YES | NO |
 | Gray Threshold Slider - Change the Grey Threshold Value | NO | YES | NO |
+| Dashed Gray Line Checkbox| NO | YES | NO|
 | D-Pad Control - Click Right Arrow | NO | YES | YES |
 | D-Pad Control - Click Left Arrow | NO | YES | YES |
 | D-Pad Control - Click Up Arrow | NO | YES | YES |
