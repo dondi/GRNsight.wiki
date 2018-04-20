@@ -166,7 +166,7 @@ Last Updated: 2018-04-11
 | Zoom Slider - Decrease Zoom Level | NO | YES | YES |
 | Grid Layout - Click Grid Layout Button | YES | YES | YES |
 | Grid Layout - Click Force Graph Layout Button | YES | YES | YES |
-| Loaded Gene Information Page - Load Gene Page in New Tab | NO | YES | YES |
+| Load Gene Information Page - Load Gene Page in New Tab | NO | YES | YES |
 
 
 ## Client Side Tests
