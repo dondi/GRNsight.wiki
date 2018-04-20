@@ -44,6 +44,7 @@ Last Updated: 2018-04-11
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result |
 | --------------- | ------ | ------- | ------ |
+|NO | Load Gene Page |Layout -> Right Click Any Node | GRNsight should open a "Gene Information" page in a new tab|
 |NO | Load Graph|None | GRNsight should have no graph in the viewport|
 |NO | Load Graph|File Menu -> Open | GRNsight should lay out a network graph from the Excel workbook if there are no errors in the file|
 |NO | Load Graph|File Menu -> Import SIF | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
@@ -165,6 +166,8 @@ Last Updated: 2018-04-11
 | Zoom Slider - Decrease Zoom Level | NO | YES | YES |
 | Grid Layout - Click Grid Layout Button | YES | YES | YES |
 | Grid Layout - Click Force Graph Layout Button | YES | YES | YES |
+| Loaded Gene Information Page - Load Gene Page in New Tab | NO | YES | YES |
+
 
 ## Client Side Tests
 ### Test 1
