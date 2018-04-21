@@ -7,6 +7,8 @@ This JSON file should be updated when new features are added to GRNsight. Each "
 ```javascript
 [
   ...
+    // Each user interaction group is modeled as a JSON object.
+    // For example, this object describes the three button options for edge weights in the Format Menu.
     {
         "title": "Format Menu",
         "text": "The edge weight should",
@@ -15,23 +17,37 @@ This JSON file should be updated when new features are added to GRNsight. Each "
             "Select \"Always Show Edge Weights\"": "always be visible.",
             "Select \"Never Show Edge Weights\"": "not be displayed."
         },
-        "included": true, // This action will be included in the testing script generator.
+        "included": true, // Includes this interaction group when generating tests.
         "availability": {"NoGraphLoaded": true, "WeightedGraphLoaded": true, "UnWeightedGraphLoaded": true }
-    },
-    {
-        "title": "Zoom Slider",
-        "text": "The graph should",
-        "options": {
-            "NULL": "don't manipulate the slider", // Use the "NULL" option when NOT doing an action is an option.
-            "Increase Zoom Level": "zoom in (get larger)", 
-            "Decrease Zoom Level": "zoom out (get smaller)"
-        },
-        "included": false, //  This action will be omitted from the testing script generator.
-        "availability": {"NoGraphLoaded": false, "WeightedGraphLoaded": true, "UnWeightedGraphLoaded": true }
     }
+    // The test generator programmatically creates sentences to describe the instruction and the result from this object.
+    // The instruction sentence is created by combining the "title" value with the key of a property in the options object.
+    // For example, the first instruction generated will be "Format Menu - Select "Show with Mouse Over""
+    // The result sentence is created by combining the "text" value with the value of a property in the options object.
+    // The corresponding result for the first instruction will read as follows:
+    // "The edge weight should display when user mouses over an edge"
   ...
 ]
 ```
+Optionally, a "conditional" may be specified, which will be appended to the end of the result sentence. For example, the node coloring functionality only exists when the input workbook contains expression data. Thus, in the `featureList.json`, user interaction objects for node coloring include an optional property with key "conditional".
+
+```
+    {
+        "title": "Node Coloring Menu - Top Dataset",
+        "text": "The top half of each node should be colored using data from",
+        "options": {
+            "Keep Default Selection": "the first expression dataset detected in the input workbook",
+            "Select Top Dataset from Dropdown List": "the selected dataset"
+        },
+        "included": true,
+        "conditional": "if expression data sheets are present in input workbook",
+        "availability": {"NoGraphLoaded": false, "WeightedGraphLoaded": true, "UnWeightedGraphLoaded": true }
+    },
+```
+
+Thus, the first instruction/result pair generated from this object will be:
+- Node Coloring Menu - Top Dataset - Keep Default Selection
+- The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook
 
 # Generating a New Testing Document
 1. Modify the `featureList.json` file to reflect the User Actions to generate the tests for.
