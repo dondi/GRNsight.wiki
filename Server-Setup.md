@@ -42,7 +42,7 @@ The overall outline for starting each process is the same, differing in terms of
 
 1. Start `screen`
 2. `cd` to the GRNsight directory
-3. Run `npm start` with the corresponding environment variables
+3. Run `npm run start-prod` with the corresponding environment variables
 
 With this in mind, the specific instructions are as follows (using the target directories from the earlier examples).
 
@@ -52,7 +52,7 @@ These instructions will start both the _server_ and _web-client_ processes for t
 
     $ screen
     $ cd GRNsight-production
-    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm start
+    $ NODE_ENV=production SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm run start-prod
 
 The values of `GRNsight service email` and `GRNmap service email` are private and must be acquired from the GRNsight principal investigators.
 
@@ -62,7 +62,7 @@ These instructions will start both the _server_ and _web-client_ processes for t
 
     $ screen
     $ cd GRNsight-beta
-    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm start
+    $ NODE_ENV=beta SERVICE_EMAIL=<GRNsight service email> GRNMAP_SERVICE_EMAIL=<GRNmap service email> npm run start-prod
 
 Once the processes have launched, test them by accessing the Home and Beta pages of http://dondi.github.io/GRNsight
 
