@@ -16,11 +16,11 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-### Running GRNSight
+### Running GRNSight in Development Mode
 
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
        cd <GRNsight folder>
-       npm start
+       npm run start-dev
 
 2. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application.
