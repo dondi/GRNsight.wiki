@@ -6,8 +6,7 @@ Here is the quick n' easy guide to refreshing GRNsight. This is assuming you alr
 4. `screen -r`
 5. Press `Ctrl + C` to stop the server (It's also Control on Mac!). Press the up arrow and re-run the previous command. Make sure everything starts as normal, and then...
 6. Press `Ctrl + A` then press `D`. This will close the screen.
-7. Repeat the above 3 steps with all remaining screen numbers!
-8. `exit` will log you out of the GRNsight server.
-9. Update version number and refresh date on gh-pages
+7. `exit` will log you out of the GRNsight server.
+8. Update version number and refresh date on gh-pages
 
 Happy Refreshing!
