@@ -14,6 +14,10 @@ Pull Request Checklist
 - [ ] Weighted graph loaded with the "default to black edges" option checked appears as expected
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF and GraphML
+- [ ] Toggle between grid layout and force graph works as expected
+- [ ] Enabling and disabling node coloring works as expected
+- [ ] Edge Weight Normalization Factor can be changed
+- [ ] Gray Edge Threshold can be changed
 
 To copy it into the pull request, copy this:
 ````
@@ -31,4 +35,8 @@ Pull Request Checklist
 - [ ] Weighted graph loaded with the "default to black edges" option checked appears as expected
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF and GraphML
+- [ ] Toggle between grid layout and force graph works as expected
+- [ ] Enabling and disabling node coloring works as expected
+- [ ] Edge Weight Normalization Factor can be changed
+- [ ] Gray Edge Threshold can be changed
 ````
