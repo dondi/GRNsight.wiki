@@ -16,9 +16,13 @@ Pull Request Checklist
 - [ ] Graph can be exported to SIF and GraphML
 - [ ] Toggle between Grid Layout and Force Graph Layout works as expected
 - [ ] Enabling and disabling node coloring works as expected
+- [ ] Node coloring options work as expected (selection top/bottom dataset, averaging values, changing scale)
 - [ ] Edge Weight Normalization Factor can be changed (set/reset)
 - [ ] Gray Edge Threshold can be changed, slider changes the number and has an effect on the graph
 - [ ] Checking Show Gray Edges as Dashed works as expected (check/uncheck)
+- [ ] Print works as expected
+- [ ] D-pad left/right/top/bottom/center works as expected
+- [ ] Zoom slider changes number and has effect on graph
 
 To copy it into the pull request, copy this:
 ````
