@@ -168,7 +168,6 @@ Last Updated: 2018-04-25
 
 | GRNsight Function | No Graph Loaded | Weighted-No Node Color Graph Loaded | Unweighted-No Node Color Graph Loaded | Weighted-Node Color Graph Loaded | Unweighted-Node Color Graph Loaded 
 | ----------------- | --------------- | ----------------------------------- | -------------------------------------- | ------------------------------- | ---------------------------------- |
-| Load Graph - None | YES | YES | YES | | |
 | Load Graph - Dropdown Menu: File -> Open | YES | YES | YES | | |
 | Load Graph - Dropdown Menu: File -> Import SIF | YES | YES | YES | | |
 | Load Graph - Dropdown Menu: File -> Import GraphML | YES | YES | YES | | |
