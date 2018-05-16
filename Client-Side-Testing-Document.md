@@ -177,9 +177,9 @@ Last Updated: 2018-04-25
 | Load Graph - Dropdown Menu: Demo -> Demo #4 | YES | YES | YES | | |
 | Dropdown Menu: File -> Reload - Select | NO | YES | YES | | |
 | Dropdown Menu: File -> Export Data - Select "To Unweighted SIF" | NO | YES | YES | | |
-| Dropdown Menu: File -> Export Data - Select "To Weighted SIF" | NO | YES | YES | | |
+| Dropdown Menu: File -> Export Data - Select "To Weighted SIF" | NO | YES | NO (issue #441) | | |
 | Dropdown Menu: File -> Export Data - Select "To Unweighted GraphML" | NO | YES | YES | | |
-| Dropdown Menu: File -> Export Data - Select "To Weighted GraphML" | NO | YES | YES | | |
+| Dropdown Menu: File -> Export Data - Select "To Weighted GraphML" | NO | YES | NO (issue #441) | | |
 | Dropdown Menu: File -> Print - Select | NO | YES | YES | | |
 | Dropdown Menu: Help - Select "Getting Started" | YES | YES | YES | | |
 | Dropdown Menu: Help - Select "GRNsight Wiki" | YES | YES | YES | | |
@@ -247,7 +247,8 @@ Last Updated: 2018-04-25
 | Sidebar Menu: Average Replicates Values (Bottom Dataset) - Uncheck | NO | YES | YES | | |
 | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Check | NO | YES | YES | | |
 | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Uncheck | NO | YES | YES | | |
-| Sidebar Menu: Node Coloring Toggle Button - Click | NO | YES | YES | | |
+| Sidebar Menu: Enable Node Coloring Toggle Button - Click | NO | YES | YES | | |
+| Sidebar Menu: Disable Node Coloring Toggle Button - Click | NO | YES | YES | | |
 | Dropdown Menu: Node -> Disable Node Coloring - Check | NO | YES | YES | | |
 | Dropdown Menu: Node -> Disable Node Coloring - Uncheck | NO | YES | YES | | |
 | Sidebar Menu: Grid Layout - Keep at Default | YES | YES | YES | | |
