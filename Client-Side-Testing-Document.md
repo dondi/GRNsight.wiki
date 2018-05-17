@@ -272,6 +272,7 @@ Last Updated: 2018-05-16
 | Dropdown Menu: Layout -> Undo Reset - Click "Undo Reset" | YES | YES | YES | YES | YES |
 | Dropdown Menu: Layout -> Link Distance - Input Value, then Press Enter | YES | YES | YES | YES | YES |
 | Dropdown Menu: Layout -> Charge - Input Value, then Press Enter | YES | YES | YES | YES | YES |
+| Viewport Menu: Right-click on Node Opens New Tab with Gene Information (not fully implemented yet) | NO | YES | YES | YES | YES |
 
 ## Client Side Tests
 ### Test 1
