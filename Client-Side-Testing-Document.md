@@ -247,8 +247,9 @@ Last Updated: 2018-04-25
 | Sidebar Menu: Average Replicates Values (Bottom Dataset) - Uncheck | NO | NO | NO | YES | YES |
 | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Check | NO | NO | NO | YES | YES |
 | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Uncheck | NO | NO | NO | YES | YES |
-| Sidebar Menu: Enable Node Coloring Toggle Button - Click | NO | NO | NO | YES | YES |
+| Sidebar Menu: Node Coloring Toggle Button - Keep at Default Value | NO | NO | NO | YES | YES |
 | Sidebar Menu: Disable Node Coloring Toggle Button - Click | NO | NO | NO | YES | YES |
+| Sidebar Menu: Enable Node Coloring Toggle Button - Click | NO | NO | NO | YES | YES |
 | Dropdown Menu: Node -> Disable Node Coloring - Check | NO | NO | NO | YES | YES |
 | Dropdown Menu: Node -> Disable Node Coloring - Uncheck | NO | NO | NO | YES | YES |
 | Sidebar Menu: Grid Layout - Keep at Default | YES | YES | YES | YES | YES |
