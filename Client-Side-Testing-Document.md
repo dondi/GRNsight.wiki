@@ -58,111 +58,111 @@ Thus, the first instruction/result pair generated from this object will be:
 ## GRNsight Client Side Testing Overview
 Last Updated: 2018-05-17
 
-| Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
-| --------------- | ------ | ------- | ------ | 
-|NO | Load GRNsight webpage |None | GRNsight should have no graph in the viewport|
-|NO | Dropdown Menu: File -> Open| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the Excel workbook if there are no errors in the file|
-|NO | Dropdown Menu: File -> Reload| Select | The graph should center, zoom to 100%, and reapply the force graph parameters (note: see issue #600)|
-|NO | Dropdown Menu: File -> Import SIF| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
-|NO | Dropdown Menu: File -> Import GraphML | Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
-|NO | Dropdown Menu: File -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded|
-|NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded|
-|NO | Dropdown Menu: File -> Export Data|Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded|
-|NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded|
-|NO | Dropdown Menu: File -> Print|Select | GRNsight should open the Print Dialogue Box|
-|NO | Sidebar Menu: Force Graph Parameter Sliders|Keep at Default Values |  The graph should be laid out according to the default values of the force graph parameter sliders|
-|NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Link Distance |  The graph's edges should visibly decrease in length if Lock Force Graph Parameters is unchecked|
-|NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Link Distance |  The graph's edges should visibly increase in length if Lock Force Graph Parameters is unchecked|
-|NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Charge |  The graph's nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked|
-|NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Charge |  The graph's nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked|
-|NO | Sidebar Menu: Lock Force Graph Parameters Checkbox|Check | The Force Graph Parameter sliders should be disabled.|
-|NO | Sidebar Menu: Lock Force Graph Parameters Checkbox|Uncheck | The Force Graph Parameter sliders should be enabled.|
-|NO | Sidebar Menu: Reset Force Graph Parameters Button|Click | The Force Graph Parameter sliders should revert to the default values, if Lock Force Graph Parameters is unchecked.|
-|NO | Sidebar Menu: Undo Reset Button|Click | The Force Graph Parameter sliders should return to the values they had before the Undo Reset button (or menu item) was selected, if the Undo Reset button is enabled.|
-|NO | Sidebar Menu: Restrict Graph to Viewport Checkbox|Check | The graph bounding box should always be contained within the viewport.|
-|NO | Sidebar Menu: Restrict Graph to Viewport Checkbox|Uncheck | The graph bounding box should be allowed to extend past the viewport|
-|NO | Sidebar Menu: Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
-|NO | Sidebar Menu: Viewport Size|Select "Small" |  The viewport size should be set to small|
-|NO | Sidebar Menu: Viewport Size|Select "Medium" |  The viewport size should be set to medium|
-|NO | Sidebar Menu: Viewport Size|Select "Large" |  The viewport size should be set to large|
-|NO | Sidebar Menu: Viewport Size|Select "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
-|NO | Dropdown Menu: Edge|Select "Format edges based on optimized weight parameters" | GRNsight should format edges based on optimized weight parameters|
-|NO | Dropdown Menu: Edge|Select "Default to black edges with regular arrowheads" | GRNsight should default to black edges with regular arrowheads|
-|NO | Sidebar Menu: Hide/Show Edge Weights|Select "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
-|NO | Sidebar Menu: Hide/Show Edge Weights|Select "Always Show Edge Weights" |  All edge weights should always be visible.|
-|NO | Sidebar Menu: Hide/Show Edge Weights|Select "Never Show Edge Weights" |  No edge weights should be visible.|
-|NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
-|NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Always Show Edge Weights" |  All edge weights should always be visible.|
-|NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Never Show Edge Weights" |  No edge weights should be visible.|
-|NO | Sidebar Menu: Edge Weight Normalization Factor|Enter a Number in the Box and Click "Set Factor" button | The graph should reload with the new normalization factor applied to its edge weight thicknesses|
-|NO | Dropdown Menu: Edge -> Edge Weight Normalization Factor|Enter a Number in the Box and Press Enter | The graph should reload with the new normalization factor applied to its edge weight thicknesses|
-|NO | Sidebar Menu: Reset Factor Button|Click | The graph should reset to its default normalization factor and reload the graph|
-|NO | Dropdown Menu: Edge -> Reset Edge Weight Normalization|Click | The graph should reset to its default normalization factor and reload the graph|
-|NO | Sidebar Menu: Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray|
-|NO | Dropdown Menu: Edge -> Gray Threshold Input Box|Change the Grey Threshold Value and Press Enter | The graph should reload, with edges that fall below the threshold value colored gray|
-|NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Uncheck | The graph should show gray lines as solid lines|
-|NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Check | The graph should show gray lines as dashed lines|
-|NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Uncheck | The graph should show gray lines as solid lines|
-|NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Check | The graph should show gray lines as dashed lines|
-|NO | Viewport Menu: D-Pad Control|Click Right Arrow | The graph should shift to the left, if "Restrict Graph to Viewport" is Unchecked.|
-|NO | Viewport Menu: D-Pad Control|Click Left Arrow | The graph should shift to the right, if "Restrict Graph to Viewport" is Unchecked.|
-|NO | Viewport Menu: D-Pad Control|Click Up Arrow | The graph should shift down, if "Restrict Graph to Viewport" is Unchecked.|
-|NO | Viewport Menu: D-Pad Control|Click Down Arrow | The graph should shift up, if "Restrict Graph to Viewport" is Unchecked.|
-|NO | Viewport Menu: D-Pad Control|Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if "Restrict Graph to Viewport" is Unchecked.|
-|NO | Viewport Menu: Zoom Slider|Increase Zoom Level | The graph should zoom in (get larger)|
-|NO | Viewport Menu: Zoom Slider|Decrease Zoom Level | The graph should zoom out (get smaller)|
-|NO | Sidebar Menu: Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Top Dataset|Select Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Select Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Select Top Dataset|Check New Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Bottom Dataset|Select Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Select Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Select Bottom Dataset|Check New Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-|NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-|NO | Sidebar Menu: Node Coloring Toggle Button|Click |  Node coloring should toggle between on and off, with default being on and button text should toggle between 'Enable Node Coloring' and 'Disable Node Coloring', if expression data sheets are present in input workbook|
-|YES | Dropdown Menu: Node -> Disable Node Coloring|Check |  Node coloring should become disabled, and Node Coloring Toggle Button text in sidebar menu should read 'Enable Node Coloring', if expression data sheets are present in input workbook|
-|YES | Dropdown Menu: Node -> Disable Node Coloring|Uncheck |  Node coloring should become enabled, and Node Coloring Toggle Button text in sidebar menu should read 'Disable Node Coloring', if expression data sheets are present in input workbook|
-|YES | Sidebar Menu: Grid Layout|Keep at Default | The graph should default to force graph layout|
-|YES | Sidebar Menu: Grid Layout|Click Grid Layout Button | The graph should change to grid layout|
-|YES | Sidebar Menu: Grid Layout|Click Force Graph Layout Button | The graph should change to force graph layout|
-|YES | Dropdown Menu: View -> Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
-|YES | Dropdown Menu: View -> Viewport Size|Check "Small" |  The viewport size should be set to small|
-|YES | Dropdown Menu: View -> Viewport Size|Check "Medium" |  The viewport size should be set to medium|
-|YES | Dropdown Menu: View -> Viewport Size|Check "Large" |  The viewport size should be set to large|
-|YES | Dropdown Menu: View -> Viewport Size|Check "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
-|YES | Dropdown Menu: View -> Restrict Graph to Viewport|Check | The viewport should always be contained within the viewport.|
-|YES | Dropdown Menu: View -> Restrict Graph to Viewport|Uncheck | The viewport should be allowed to extend past the viewport|
-|NO | Dropdown Menu: View -> Zoom|Enter Zoom Value, then Press Enter | The viewport should should zoom according to the value|
-|NO | Dropdown Menu: Layout -> Graph Options|Keep at Default | The graph should be in force graph layout by default|
-|NO | Dropdown Menu: Layout -> Graph Options|Grid Layout | The graph should apply grid layout|
-|NO | Dropdown Menu: Layout -> Graph Options|Force Graph | The graph should apply force graph layout|
-|NO | Dropdown Menu: Layout -> Lock Force Graph Parameters|Check "Lock Force Graph Parameters" | The Force Graph Parameter sliders should be disabled.|
-|NO | Dropdown Menu: Layout -> Lock Force Graph Parameters|Uncheck "Lock Force Graph Parameters" | The Force Graph Parameter sliders should be enabled.|
-|NO | Dropdown Menu: Layout -> Reset Force Graph Parameters|Click "Reset Force Graph Parameters" | The force graph parameters should revert to the default values, if Lock Force Graph Parameters is unchecked|
-|NO | Dropdown Menu: Layout -> Undo Reset|Click "Undo Reset" | The force graph parameters should return to the values they had before the Undo Reset button (or menu item) was selected, if Undo Reset is enabled.|
-|NO | Dropdown Menu: Layout -> Link Distance|Input Value, then Press Enter |  The graph's edges should visibly change in length to the value entered if Lock Force Graph Parameters is unchecked|
-|NO | Dropdown Menu: Layout -> Charge|Input Value, then Press Enter |  The graph's nodes should visibly change it's level of attraction to each other to the value entered if Lock Force Graph Parameters is unchecked|
-|NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
-|NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
-|NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
-|NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
-|NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
-|NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
-|NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
+| Index (just for this table to facilitate reading) | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
+| --- | --------------- | ------ | ------- | ------ | 
+| 1 |NO | Load GRNsight webpage |None | GRNsight should have no graph in the viewport|
+| 2 |NO | Dropdown Menu: File -> Open| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the Excel workbook if there are no errors in the file|
+| 3 |NO | Dropdown Menu: File -> Reload| Select | The graph should center, zoom to 100%, and reapply the force graph parameters (note: see issue #600)|
+| 4 |NO | Dropdown Menu: File -> Import SIF| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
+| 5 |NO | Dropdown Menu: File -> Import GraphML | Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
+| 6 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded|
+| 7 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded|
+| 8 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded|
+| 9 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded|
+| 10 |NO | Dropdown Menu: File -> Print|Select | GRNsight should open the Print Dialogue Box|
+| 11 |NO | Sidebar Menu: Force Graph Parameter Sliders|Keep at Default Values |  The graph should be laid out according to the default values of the force graph parameter sliders|
+| 12 |NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Link Distance |  The graph's edges should visibly decrease in length if Lock Force Graph Parameters is unchecked|
+| 13 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Link Distance |  The graph's edges should visibly increase in length if Lock Force Graph Parameters is unchecked|
+| 14 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Charge |  The graph's nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked|
+| 15 |NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Charge |  The graph's nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked|
+| 16 |NO | Sidebar Menu: Lock Force Graph Parameters Checkbox|Check | The Force Graph Parameter sliders should be disabled.|
+| 17 |NO | Sidebar Menu: Lock Force Graph Parameters Checkbox|Uncheck | The Force Graph Parameter sliders should be enabled.|
+| 18 |NO | Sidebar Menu: Reset Force Graph Parameters Button|Click | The Force Graph Parameter sliders should revert to the default values, if Lock Force Graph Parameters is unchecked.|
+| 19 |NO | Sidebar Menu: Undo Reset Button|Click | The Force Graph Parameter sliders should return to the values they had before the Undo Reset button (or menu item) was selected, if the Undo Reset button is enabled.|
+| 20 |NO | Sidebar Menu: Restrict Graph to Viewport Checkbox|Check | The graph bounding box should always be contained within the viewport.|
+| 21 |NO | Sidebar Menu: Restrict Graph to Viewport Checkbox|Uncheck | The graph bounding box should be allowed to extend past the viewport|
+| 22 |NO | Sidebar Menu: Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
+| 23 |NO | Sidebar Menu: Viewport Size|Select "Small" |  The viewport size should be set to small|
+| 24 |NO | Sidebar Menu: Viewport Size|Select "Medium" |  The viewport size should be set to medium|
+| 25 |NO | Sidebar Menu: Viewport Size|Select "Large" |  The viewport size should be set to large|
+| 26 |NO | Sidebar Menu: Viewport Size|Select "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
+| 27 |NO | Dropdown Menu: Edge|Select "Format edges based on optimized weight parameters" | GRNsight should format edges based on optimized weight parameters|
+| 28 |NO | Dropdown Menu: Edge|Select "Default to black edges with regular arrowheads" | GRNsight should default to black edges with regular arrowheads|
+| 29 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
+| 30 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Always Show Edge Weights" |  All edge weights should always be visible.|
+| 31 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Never Show Edge Weights" |  No edge weights should be visible.|
+| 32 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
+| 33 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Always Show Edge Weights" |  All edge weights should always be visible.|
+| 34 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Never Show Edge Weights" |  No edge weights should be visible.|
+| 35 |NO | Sidebar Menu: Edge Weight Normalization Factor|Enter a Number in the Box and Click "Set Factor" button | The graph should reload with the new normalization factor applied to its edge weight thicknesses|
+| 36 |NO | Dropdown Menu: Edge -> Edge Weight Normalization Factor|Enter a Number in the Box and Press Enter | The graph should reload with the new normalization factor applied to its edge weight thicknesses|
+| 37 |NO | Sidebar Menu: Reset Factor Button|Click | The graph should reset to its default normalization factor and reload the graph|
+| 38 |NO | Dropdown Menu: Edge -> Reset Edge Weight Normalization|Click | The graph should reset to its default normalization factor and reload the graph|
+| 39 |NO | Sidebar Menu: Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray|
+| 40 |NO | Dropdown Menu: Edge -> Gray Threshold Input Box|Change the Grey Threshold Value and Press Enter | The graph should reload, with edges that fall below the threshold value colored gray|
+| 41 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Uncheck | The graph should show gray lines as solid lines|
+| 42 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Check | The graph should show gray lines as dashed lines|
+| 43 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Uncheck | The graph should show gray lines as solid lines|
+| 44 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Check | The graph should show gray lines as dashed lines|
+| 45 |NO | Viewport Menu: D-Pad Control|Click Right Arrow | The graph should shift to the left, if "Restrict Graph to Viewport" is Unchecked.|
+| 46 |NO | Viewport Menu: D-Pad Control|Click Left Arrow | The graph should shift to the right, if "Restrict Graph to Viewport" is Unchecked.|
+| 47 |NO | Viewport Menu: D-Pad Control|Click Up Arrow | The graph should shift down, if "Restrict Graph to Viewport" is Unchecked.|
+| 48 |NO | Viewport Menu: D-Pad Control|Click Down Arrow | The graph should shift up, if "Restrict Graph to Viewport" is Unchecked.|
+| 49 |NO | Viewport Menu: D-Pad Control|Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if "Restrict Graph to Viewport" is Unchecked.|
+| 50 |NO | Viewport Menu: Zoom Slider|Increase Zoom Level | The graph should zoom in (get larger)|
+| 51 |NO | Viewport Menu: Zoom Slider|Decrease Zoom Level | The graph should zoom out (get smaller)|
+| 52 |NO | Sidebar Menu: Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
+| 53 |NO | Sidebar Menu: Top Dataset|Select Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 54 |NO | Dropdown Menu: Node -> Select Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
+| 55 |NO | Dropdown Menu: Node -> Select Top Dataset|Check New Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 56 |NO | Sidebar Menu: Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
+| 57 |NO | Sidebar Menu: Bottom Dataset|Select Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 58 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
+| 59 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Check New Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 60 |NO | Sidebar Menu: Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
+| 61 |NO | Sidebar Menu: Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
+| 62 |NO | Sidebar Menu: Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
+| 63 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
+| 64 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
+| 65 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
+| 66 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 67 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 68 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 69 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 70 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 71 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 72 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 73 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 74 |NO | Sidebar Menu: Node Coloring Toggle Button|Click |  Node coloring should toggle between on and off, with default being on and button text should toggle between 'Enable Node Coloring' and 'Disable Node Coloring', if expression data sheets are present in input workbook|
+| 75 |YES | Dropdown Menu: Node -> Disable Node Coloring|Check |  Node coloring should become disabled, and Node Coloring Toggle Button text in sidebar menu should read 'Enable Node Coloring', if expression data sheets are present in input workbook|
+| 76 |YES | Dropdown Menu: Node -> Disable Node Coloring|Uncheck |  Node coloring should become enabled, and Node Coloring Toggle Button text in sidebar menu should read 'Disable Node Coloring', if expression data sheets are present in input workbook|
+| 77 |YES | Sidebar Menu: Grid Layout|Keep at Default | The graph should default to force graph layout|
+| 78 |YES | Sidebar Menu: Grid Layout|Click Grid Layout Button | The graph should change to grid layout|
+| 79 |YES | Sidebar Menu: Grid Layout|Click Force Graph Layout Button | The graph should change to force graph layout|
+| 80 |YES | Dropdown Menu: View -> Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
+| 81 |YES | Dropdown Menu: View -> Viewport Size|Check "Small" |  The viewport size should be set to small|
+| 82 |YES | Dropdown Menu: View -> Viewport Size|Check "Medium" |  The viewport size should be set to medium|
+| 83 |YES | Dropdown Menu: View -> Viewport Size|Check "Large" |  The viewport size should be set to large|
+| 84 |YES | Dropdown Menu: View -> Viewport Size|Check "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
+| 85 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Check | The viewport should always be contained within the viewport.|
+| 86 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Uncheck | The viewport should be allowed to extend past the viewport|
+| 87 |NO | Dropdown Menu: View -> Zoom|Enter Zoom Value, then Press Enter | The viewport should should zoom according to the value|
+| 88 |NO | Dropdown Menu: Layout -> Graph Options|Keep at Default | The graph should be in force graph layout by default|
+| 89 |NO | Dropdown Menu: Layout -> Graph Options|Grid Layout | The graph should apply grid layout|
+| 90 |NO | Dropdown Menu: Layout -> Graph Options|Force Graph | The graph should apply force graph layout|
+| 91 |NO | Dropdown Menu: Layout -> Lock Force Graph Parameters|Check "Lock Force Graph Parameters" | The Force Graph Parameter sliders should be disabled.|
+| 92 |NO | Dropdown Menu: Layout -> Lock Force Graph Parameters|Uncheck "Lock Force Graph Parameters" | The Force Graph Parameter sliders should be enabled.|
+| 93 |NO | Dropdown Menu: Layout -> Reset Force Graph Parameters|Click "Reset Force Graph Parameters" | The force graph parameters should revert to the default values, if Lock Force Graph Parameters is unchecked|
+| 94 |NO | Dropdown Menu: Layout -> Undo Reset|Click "Undo Reset" | The force graph parameters should return to the values they had before the Undo Reset button (or menu item) was selected, if Undo Reset is enabled.|
+| 95 |NO | Dropdown Menu: Layout -> Link Distance|Input Value, then Press Enter |  The graph's edges should visibly change in length to the value entered if Lock Force Graph Parameters is unchecked|
+| 96 |NO | Dropdown Menu: Layout -> Charge|Input Value, then Press Enter |  The graph's nodes should visibly change it's level of attraction to each other to the value entered if Lock Force Graph Parameters is unchecked|
+| 97 |NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
+| 98 |NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
+| 99 |NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
+| 100 |NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
+| 101 |NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
+| 102 |NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
+| 103 |NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
 
 ## GRNsight Function Availability Table
 
