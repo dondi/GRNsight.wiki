@@ -60,14 +60,14 @@ Last Updated: 2018-05-16
 
 | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | --------------- | ------ | ------- | ------ | 
-|NO | Load Graph|None | GRNsight should have no graph in the viewport|
-|NO | Load Graph|Dropdown Menu: File -> Open | GRNsight should lay out a network graph from the Excel workbook if there are no errors in the file|
-|NO | Load Graph|Dropdown Menu: File -> Import SIF | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
-|NO | Load Graph|Dropdown Menu: File -> Import GraphML | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
-|NO | Load Graph|Dropdown Menu: Demo -> Demo #1 | GRNsight should lay out an unweighted network graph from Demo #1|
-|NO | Load Graph|Dropdown Menu: Demo -> Demo #2 | GRNsight should lay out a weighted network graph from Demo #2|
-|NO | Load Graph|Dropdown Menu: Demo -> Demo #3 | GRNsight should lay out an unweighted network graph from Demo #3|
-|NO | Load Graph|Dropdown Menu: Demo -> Demo #4 | GRNsight should lay out a weighted network graph from Demo #4|
+|NO | Load GRNsight webpage |None | GRNsight should have no graph in the viewport|
+|NO | Dropdown Menu: File -> Open| Select | GRNsight should lay out a network graph from the Excel workbook if there are no errors in the file|
+|NO | Dropdown Menu: File -> Import SIF| Select | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
+|NO | Dropdown Menu: File -> Import GraphML | Select | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
+|NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
+|NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
+|NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
+|NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
 |NO | Dropdown Menu: File -> Reload|Select | The graph should center, zoom to 100%, and reapply the force graph parameters|
 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded|
 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded|
