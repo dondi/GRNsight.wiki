@@ -65,18 +65,11 @@ Last Updated: 2018-05-17
 |NO | Dropdown Menu: File -> Reload| Select | The graph should center, zoom to 100%, and reapply the force graph parameters (note: see issue #600)|
 |NO | Dropdown Menu: File -> Import SIF| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
 |NO | Dropdown Menu: File -> Import GraphML | Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
-|NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
-|NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
-|NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
-|NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded|
 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded|
 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded|
 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded|
 |NO | Dropdown Menu: File -> Print|Select | GRNsight should open the Print Dialogue Box|
-|NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
-|NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
-|NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
 |NO | Sidebar Menu: Force Graph Parameter Sliders|Keep at Default Values |  The graph should be laid out according to the default values of the force graph parameter sliders|
 |NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Link Distance |  The graph's edges should visibly decrease in length if Lock Force Graph Parameters is unchecked|
 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Link Distance |  The graph's edges should visibly increase in length if Lock Force Graph Parameters is unchecked|
@@ -163,6 +156,13 @@ Last Updated: 2018-05-17
 |NO | Dropdown Menu: Layout -> Undo Reset|Click "Undo Reset" | The force graph parameters should return to the values they had before the Undo Reset button (or menu item) was selected, if Undo Reset is enabled.|
 |NO | Dropdown Menu: Layout -> Link Distance|Input Value, then Press Enter |  The graph's edges should visibly change in length to the value entered if Lock Force Graph Parameters is unchecked|
 |NO | Dropdown Menu: Layout -> Charge|Input Value, then Press Enter |  The graph's nodes should visibly change it's level of attraction to each other to the value entered if Lock Force Graph Parameters is unchecked|
+|NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
+|NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
+|NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
+|NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
+|NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
+|NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
+|NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
 
 ## GRNsight Function Availability Table
 
