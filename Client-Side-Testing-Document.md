@@ -168,109 +168,109 @@ Last Updated: 2018-04-25
 
 | GRNsight Function | No Graph Loaded | Weighted-No Node Color Graph Loaded | Unweighted-No Node Color Graph Loaded | Weighted-Node Color Graph Loaded | Unweighted-Node Color Graph Loaded 
 | ----------------- | --------------- | ----------------------------------- | -------------------------------------- | ------------------------------- | ---------------------------------- |
-| Load Graph - Dropdown Menu: File -> Open | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: File -> Import SIF | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: File -> Import GraphML | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: Demo -> Demo #1 | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: Demo -> Demo #2 | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: Demo -> Demo #3 | YES | YES | YES | | |
-| Load Graph - Dropdown Menu: Demo -> Demo #4 | YES | YES | YES | | |
-| Dropdown Menu: File -> Reload - Select | NO | YES | YES | | |
-| Dropdown Menu: File -> Export Data - Select "To Unweighted SIF" | NO | YES | YES | | |
-| Dropdown Menu: File -> Export Data - Select "To Weighted SIF" | NO | YES | NO (issue #441) | | |
-| Dropdown Menu: File -> Export Data - Select "To Unweighted GraphML" | NO | YES | YES | | |
-| Dropdown Menu: File -> Export Data - Select "To Weighted GraphML" | NO | YES | NO (issue #441) | | |
-| Dropdown Menu: File -> Print - Select | NO | YES | YES | | |
-| Dropdown Menu: Help - Select "Getting Started" | YES | YES | YES | | |
-| Dropdown Menu: Help - Select "GRNsight Wiki" | YES | YES | YES | | |
-| Dropdown Menu: Help - Select "About GRNsight" | YES | YES | YES | | |
-| Sidebar Menu: Force Graph Parameter Sliders - Keep at Default Values | YES | YES | YES | | |
-| Sidebar Menu: Force Graph Parameter Sliders - Decrease Link Distance | YES | YES | YES | | |
-| Sidebar Menu: Force Graph Parameter Sliders - Increase Link Distance | YES | YES | YES | | |
-| Sidebar Menu: Force Graph Parameter Sliders - Increase Charge | YES | YES | YES | | |
-| Sidebar Menu: Force Graph Parameter Sliders - Decrease Charge | YES | YES | YES | | |
-| Sidebar Menu: Lock Force Graph Parameters Checkbox - Check | YES | YES | YES | | |
-| Sidebar Menu: Lock Force Graph Parameters Checkbox - Uncheck | YES | YES | YES | | |
-| Sidebar Menu: Reset Force Graph Parameters Button - Click | YES | YES | YES | | |
-| Sidebar Menu: Undo Reset Button - Click | YES | YES | YES | | |
-| Sidebar Menu: Restrict Graph to Viewport Checkbox - Check | YES | YES | YES | | |
-| Sidebar Menu: Restrict Graph to Viewport Checkbox - Uncheck | YES | YES | YES | | |
-| Sidebar Menu: Viewport Size - Keep as Detected | YES | YES | YES | | |
-| Sidebar Menu: Viewport Size - Select "Small" | YES | YES | YES | | |
-| Sidebar Menu: Viewport Size - Select "Medium" | YES | YES | YES | | |
-| Sidebar Menu: Viewport Size - Select "Large" | YES | YES | YES | | |
-| Sidebar Menu: Viewport Size - Select "Fit to Window" | YES | YES | YES | | |
-| Dropdown Menu: Edge - Select "Format edges based on optimized weight parameters" | YES | YES | YES | | |
-| Dropdown Menu: Edge - Select "Default to black edges with regular arrowheads" | YES | YES | YES | | |
-| Sidebar Menu: Hide/Show Edge Weights - Select "Show With Mouse Over" | NO | YES | NO | | |
-| Sidebar Menu: Hide/Show Edge Weights - Select "Always Show Edge Weights" | NO | YES | NO | | |
-| Sidebar Menu: Hide/Show Edge Weights - Select "Never Show Edge Weights" | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Show With Mouse Over" | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Always Show Edge Weights" | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Never Show Edge Weights" | NO | YES | NO | | |
-| Sidebar Menu: Edge Weight Normalization Factor - Enter a Number in the Box and Click "Set Factor" button | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Edge Weight Normalization Factor - Enter a Number in the Box and Press Enter | NO | YES | NO | | |
-| Sidebar Menu: Reset Factor Button - Click | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Reset Edge Weight Normalization - Click | NO | YES | NO | | |
-| Sidebar Menu: Gray Threshold Slider - Change the Grey Threshold Value | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Gray Threshold Input Box - Change the Grey Threshold Value and Press Enter | NO | YES | NO | | |
-| Sidebar Menu: Show Grey Edges as Dashed Checkbox - Uncheck | NO | YES | NO | | |
-| Sidebar Menu: Show Grey Edges as Dashed Checkbox - Check | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Show Grey Edges as Dashed - Uncheck | NO | YES | NO | | |
-| Dropdown Menu: Edge -> Show Grey Edges as Dashed - Check | NO | YES | NO | | |
-| Viewport Menu: D-Pad Control - Click Right Arrow | NO | YES | YES | | |
-| Viewport Menu: D-Pad Control - Click Left Arrow | NO | YES | YES | | |
-| Viewport Menu: D-Pad Control - Click Up Arrow | NO | YES | YES | | |
-| Viewport Menu: D-Pad Control - Click Down Arrow | NO | YES | YES | | |
-| Viewport Menu: D-Pad Control - Click Center Button | NO | YES | YES | | |
-| Viewport Menu: Zoom Slider - Increase Zoom Level | NO | YES | YES | | |
-| Viewport Menu: Zoom Slider - Decrease Zoom Level | NO | YES | YES | | |
-| Sidebar Menu: Top Dataset - Keep Default Selection | NO | YES | YES | | |
-| Sidebar Menu: Top Dataset - Select Top Dataset from Dropdown List | NO | YES | YES | | |
-| Dropdown Menu: Node -> Select Top Dataset - Keep Default Selection | NO | YES | YES | | |
-| Dropdown Menu: Node -> Select Top Dataset - Check New Top Dataset from Dropdown List | NO | YES | YES | | |
-| Sidebar Menu: Bottom Dataset - Keep Default Selection | NO | YES | YES | | |
-| Sidebar Menu: Bottom Dataset - Select Bottom Dataset from Dropdown List | NO | YES | YES | | |
-| Dropdown Menu: Node -> Select Bottom Dataset - Keep Default Selection | NO | YES | YES | | |
-| Dropdown Menu: Node -> Select Bottom Dataset - Check New Bottom Dataset from Dropdown List | NO | YES | YES | | |
-| Sidebar Menu: Log Fold Change Max Value - Keep Default Value | NO | YES | YES | | |
-| Sidebar Menu: Log Fold Change Max Value - Increase Log Fold Change Max Value | NO | YES | YES | | |
-| Sidebar Menu: Log Fold Change Max Value - Decrease Log Fold Change Max Value | NO | YES | YES | | |
-| Dropdown Menu: Node -> Log Fold Change Max Value - Keep Default Value | NO | YES | YES | | |
-| Dropdown Menu: Node -> Log Fold Change Max Value - Increase Log Fold Change Max Value | NO | YES | YES | | |
-| Dropdown Menu: Node -> Log Fold Change Max Value - Decrease Log Fold Change Max Value | NO | YES | YES | | |
-| Sidebar Menu: Average Replicates Values (Top Dataset) - Check | NO | YES | YES | | |
-| Sidebar Menu: Average Replicates Values (Top Dataset) - Uncheck | NO | YES | YES | | |
-| Dropdown Menu: Node -> Average Replicates Values (Top Dataset) - Check | NO | YES | YES | | |
-| Dropdown Menu: Node -> Average Replicates Values (Top Dataset) - Uncheck | NO | YES | YES | | |
-| Sidebar Menu: Average Replicates Values (Bottom Dataset) - Check | NO | YES | YES | | |
-| Sidebar Menu: Average Replicates Values (Bottom Dataset) - Uncheck | NO | YES | YES | | |
-| Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Check | NO | YES | YES | | |
-| Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Uncheck | NO | YES | YES | | |
-| Sidebar Menu: Enable Node Coloring Toggle Button - Click | NO | YES | YES | | |
-| Sidebar Menu: Disable Node Coloring Toggle Button - Click | NO | YES | YES | | |
-| Dropdown Menu: Node -> Disable Node Coloring - Check | NO | YES | YES | | |
-| Dropdown Menu: Node -> Disable Node Coloring - Uncheck | NO | YES | YES | | |
-| Sidebar Menu: Grid Layout - Keep at Default | YES | YES | YES | | |
-| Sidebar Menu: Grid Layout - Click Grid Layout Button | YES | YES | YES | | |
-| Sidebar Menu: Grid Layout - Click Force Graph Layout Button | YES | YES | YES | | |
-| Dropdown Menu: View -> Viewport Size - Keep as Detected | YES | YES | YES | | |
-| Dropdown Menu: View -> Viewport Size - Check "Small" | YES | YES | YES | | |
-| Dropdown Menu: View -> Viewport Size - Check "Medium" | YES | YES | YES | | |
-| Dropdown Menu: View -> Viewport Size - Check "Large" | YES | YES | YES | | |
-| Dropdown Menu: View -> Viewport Size - Check "Fit to Window" | YES | YES | YES | | |
-| Dropdown Menu: View -> Restrict Graph to Viewport - Check | YES | YES | YES | | |
-| Dropdown Menu: View -> Restrict Graph to Viewport - Uncheck | YES | YES | YES | | |
-| Dropdown Menu: View -> Zoom - Enter Zoom Value, then Press Enter | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Graph Options - Keep at Default | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Graph Options - Grid Layout | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Graph Options - Force Graph | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Lock Force Graph Parameters - Check "Lock Force Graph Parameters" | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Lock Force Graph Parameters - Uncheck "Lock Force Graph Parameters" | NO | YES | YES | | |
-| Dropdown Menu: Layout -> Reset Force Graph Parameters - Click "Reset Force Graph Parameters" | YES | YES | YES | | |
-| Dropdown Menu: Layout -> Undo Reset - Click "Undo Reset" | YES | YES | YES | | |
-| Dropdown Menu: Layout -> Link Distance - Input Value, then Press Enter | YES | YES | YES | | |
-| Dropdown Menu: Layout -> Charge - Input Value, then Press Enter | YES | YES | YES | | |
+| Load Graph - Dropdown Menu: File -> Open | YES | YES | YES | YES | YES |
+| Load Graph - Dropdown Menu: File -> Import SIF | YES | YES | YES | YES | YES |
+| Load Graph - Dropdown Menu: File -> Import GraphML | YES | YES | YES | YES | YES |
+| Load Graph - Dropdown Menu: Demo -> Demo #1 | YES | YES | YES | YES | YES |
+| Load Graph - Dropdown Menu: Demo -> Demo #2 | YES | YES | YES | YES | YES |
+| Load Graph - Dropdown Menu: Demo -> Demo #3 | YES | YES | YES |  YES| YES |
+| Load Graph - Dropdown Menu: Demo -> Demo #4 | YES | YES | YES | YES| YES |
+| Dropdown Menu: File -> Reload - Select | NO | YES | YES | YES | YES |
+| Dropdown Menu: File -> Export Data - Select "To Unweighted SIF" | NO | YES | YES | YES | YES |
+| Dropdown Menu: File -> Export Data - Select "To Weighted SIF" | NO | YES | NO (issue #441) | YES | NO |
+| Dropdown Menu: File -> Export Data - Select "To Unweighted GraphML" | NO | YES | YES | YES | YES |
+| Dropdown Menu: File -> Export Data - Select "To Weighted GraphML" | NO | YES | NO (issue #441) | YES | NO |
+| Dropdown Menu: File -> Print - Select | NO | YES | YES | YES | YES |
+| Dropdown Menu: Help - Select "Getting Started" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Help - Select "GRNsight Wiki" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Help - Select "About GRNsight" | YES | YES | YES | YES | YES |
+| Sidebar Menu: Force Graph Parameter Sliders - Keep at Default Values | YES | YES | YES | YES | YES |
+| Sidebar Menu: Force Graph Parameter Sliders - Decrease Link Distance | YES | YES | YES | YES | YES |
+| Sidebar Menu: Force Graph Parameter Sliders - Increase Link Distance | YES | YES | YES | YES | YES |
+| Sidebar Menu: Force Graph Parameter Sliders - Increase Charge | YES | YES | YES | YES | YES |
+| Sidebar Menu: Force Graph Parameter Sliders - Decrease Charge | YES | YES | YES | YES | YES |
+| Sidebar Menu: Lock Force Graph Parameters Checkbox - Check | YES | YES | YES | YES | YES |
+| Sidebar Menu: Lock Force Graph Parameters Checkbox - Uncheck | YES | YES | YES | YES | YES |
+| Sidebar Menu: Reset Force Graph Parameters Button - Click | YES | YES | YES | YES | YES |
+| Sidebar Menu: Undo Reset Button - Click | YES | YES | YES | YES | YES |
+| Sidebar Menu: Restrict Graph to Viewport Checkbox - Check | YES | YES | YES | YES | YES |
+| Sidebar Menu: Restrict Graph to Viewport Checkbox - Uncheck | YES | YES | YES | YES | YES |
+| Sidebar Menu: Viewport Size - Keep as Detected | YES | YES | YES | YES | YES |
+| Sidebar Menu: Viewport Size - Select "Small" | YES | YES | YES | YES | YES |
+| Sidebar Menu: Viewport Size - Select "Medium" | YES | YES | YES | YES | YES |
+| Sidebar Menu: Viewport Size - Select "Large" | YES | YES | YES | YES | YES |
+| Sidebar Menu: Viewport Size - Select "Fit to Window" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Edge - Select "Format edges based on optimized weight parameters" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Edge - Select "Default to black edges with regular arrowheads" | YES | YES | YES | YES | YES |
+| Sidebar Menu: Hide/Show Edge Weights - Select "Show With Mouse Over" | NO | YES | NO | YES | NO |
+| Sidebar Menu: Hide/Show Edge Weights - Select "Always Show Edge Weights" | NO | YES | NO | YES | NO |
+| Sidebar Menu: Hide/Show Edge Weights - Select "Never Show Edge Weights" | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Show With Mouse Over" | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Always Show Edge Weights" | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Never Show Edge Weights" | NO | YES | NO | YES | NO |
+| Sidebar Menu: Edge Weight Normalization Factor - Enter a Number in the Box and Click "Set Factor" button | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Edge Weight Normalization Factor - Enter a Number in the Box and Press Enter | NO | YES | NO | YES | NO |
+| Sidebar Menu: Reset Factor Button - Click | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Reset Edge Weight Normalization - Click | NO | YES | NO | YES | NO |
+| Sidebar Menu: Gray Threshold Slider - Change the Grey Threshold Value | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Gray Threshold Input Box - Change the Grey Threshold Value and Press Enter | NO | YES | NO | YES | NO |
+| Sidebar Menu: Show Grey Edges as Dashed Checkbox - Uncheck | NO | YES | NO | YES | NO |
+| Sidebar Menu: Show Grey Edges as Dashed Checkbox - Check | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Show Grey Edges as Dashed - Uncheck | NO | YES | NO | YES | NO |
+| Dropdown Menu: Edge -> Show Grey Edges as Dashed - Check | NO | YES | NO | YES | NO |
+| Viewport Menu: D-Pad Control - Click Right Arrow | NO | YES | YES | YES | YES |
+| Viewport Menu: D-Pad Control - Click Left Arrow | NO | YES | YES | YES | YES |
+| Viewport Menu: D-Pad Control - Click Up Arrow | NO | YES | YES | YES | YES |
+| Viewport Menu: D-Pad Control - Click Down Arrow | NO | YES | YES | YES | YES |
+| Viewport Menu: D-Pad Control - Click Center Button | NO | YES | YES | YES | YES |
+| Viewport Menu: Zoom Slider - Increase Zoom Level | NO | YES | YES | YES | YES |
+| Viewport Menu: Zoom Slider - Decrease Zoom Level | NO | YES | YES | YES | YES |
+| Sidebar Menu: Top Dataset - Keep Default Selection | NO | NO | NO | YES | YES |
+| Sidebar Menu: Top Dataset - Select Top Dataset from Dropdown List | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Select Top Dataset - Keep Default Selection | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Select Top Dataset - Check New Top Dataset from Dropdown List | NO | NO | NO | YES | YES |
+| Sidebar Menu: Bottom Dataset - Keep Default Selection | NO | NO | NO | YES | YES |
+| Sidebar Menu: Bottom Dataset - Select Bottom Dataset from Dropdown List | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Select Bottom Dataset - Keep Default Selection | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Select Bottom Dataset - Check New Bottom Dataset from Dropdown List | NO | NO | NO | YES | YES |
+| Sidebar Menu: Log Fold Change Max Value - Keep Default Value | NO | NO | NO | YES | YES |
+| Sidebar Menu: Log Fold Change Max Value - Increase Log Fold Change Max Value | NO | NO | NO | YES | YES |
+| Sidebar Menu: Log Fold Change Max Value - Decrease Log Fold Change Max Value | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Log Fold Change Max Value - Keep Default Value | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Log Fold Change Max Value - Increase Log Fold Change Max Value | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Log Fold Change Max Value - Decrease Log Fold Change Max Value | NO | NO | NO | YES | YES |
+| Sidebar Menu: Average Replicates Values (Top Dataset) - Check | NO | NO | NO | YES | YES |
+| Sidebar Menu: Average Replicates Values (Top Dataset) - Uncheck | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Average Replicates Values (Top Dataset) - Check | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Average Replicates Values (Top Dataset) - Uncheck | NO | NO | NO | YES | YES |
+| Sidebar Menu: Average Replicates Values (Bottom Dataset) - Check | NO | NO | NO | YES | YES |
+| Sidebar Menu: Average Replicates Values (Bottom Dataset) - Uncheck | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Check | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset) - Uncheck | NO | NO | NO | YES | YES |
+| Sidebar Menu: Enable Node Coloring Toggle Button - Click | NO | NO | NO | YES | YES |
+| Sidebar Menu: Disable Node Coloring Toggle Button - Click | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Disable Node Coloring - Check | NO | NO | NO | YES | YES |
+| Dropdown Menu: Node -> Disable Node Coloring - Uncheck | NO | NO | NO | YES | YES |
+| Sidebar Menu: Grid Layout - Keep at Default | YES | YES | YES | YES | YES |
+| Sidebar Menu: Grid Layout - Click Grid Layout Button | YES | YES | YES | YES | YES |
+| Sidebar Menu: Grid Layout - Click Force Graph Layout Button | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Viewport Size - Keep as Detected | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Viewport Size - Check "Small" | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Viewport Size - Check "Medium" | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Viewport Size - Check "Large" | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Viewport Size - Check "Fit to Window" | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Restrict Graph to Viewport - Check | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Restrict Graph to Viewport - Uncheck | YES | YES | YES | YES | YES |
+| Dropdown Menu: View -> Zoom - Enter Zoom Value, then Press Enter | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Graph Options - Keep at Default | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Graph Options - Grid Layout | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Graph Options - Force Graph | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Lock Force Graph Parameters - Check "Lock Force Graph Parameters" | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Lock Force Graph Parameters - Uncheck "Lock Force Graph Parameters" | NO | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Reset Force Graph Parameters - Click "Reset Force Graph Parameters" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Undo Reset - Click "Undo Reset" | YES | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Link Distance - Input Value, then Press Enter | YES | YES | YES | YES | YES |
+| Dropdown Menu: Layout -> Charge - Input Value, then Press Enter | YES | YES | YES | YES | YES |
 
 ## Client Side Tests
 ### Test 1
