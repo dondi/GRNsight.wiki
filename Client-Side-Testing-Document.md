@@ -108,61 +108,63 @@ Last Updated: 2018-05-18
 | 46 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Link Distance |  The graph's edges should visibly increase in length if Lock Force Graph Parameters is unchecked|
 | 47 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Charge |  The graph's nodes should visibly increase attraction to each other if Lock Force Graph Parameters is unchecked|
 | 48 |NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Charge |  The graph's nodes should visibly decrease attraction to each other if Lock Force Graph Parameters is unchecked|
-| 49 |NO | Sidebar Menu: Node Coloring Toggle Button|Click |  Node coloring should toggle between on and off, with default being on and button text should toggle between 'Enable Node Coloring' and 'Disable Node Coloring', if expression data sheets are present in input workbook|
-| 50 |YES | Dropdown Menu: Node -> Disable Node Coloring|Check |  Node coloring should become disabled, and Node Coloring Toggle Button text in sidebar menu should read 'Enable Node Coloring', if expression data sheets are present in input workbook|
-| 51 |YES | Dropdown Menu: Node -> Disable Node Coloring|Uncheck |  Node coloring should become enabled, and Node Coloring Toggle Button text in sidebar menu should read 'Disable Node Coloring', if expression data sheets are present in input workbook|
-| 52 |NO | Sidebar Menu: Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
-| 53 |NO | Sidebar Menu: Top Dataset|Select Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-| 54 |NO | Dropdown Menu: Node -> Select Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
-| 55 |NO | Dropdown Menu: Node -> Select Top Dataset|Check New Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-| 56 |NO | Sidebar Menu: Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
-| 57 |NO | Sidebar Menu: Bottom Dataset|Select Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-| 58 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
-| 59 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Check New Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
-| 60 |NO | Sidebar Menu: Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
-| 61 |NO | Sidebar Menu: Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
-| 62 |NO | Sidebar Menu: Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
-| 63 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
-| 64 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
-| 65 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
-| 66 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
-| 67 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
-| 68 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
-| 69 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
-| 70 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-| 71 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-| 72 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-| 73 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
-| 74 |NO | Dropdown Menu: Edge|Select "Format edges based on optimized weight parameters" | GRNsight should format edges based on optimized weight parameters|
-| 75 |NO | Dropdown Menu: Edge|Select "Default to black edges with regular arrowheads" | GRNsight should default to black edges with regular arrowheads|
-| 76 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
-| 77 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Always Show Edge Weights" |  All edge weights should always be visible.|
-| 78 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Never Show Edge Weights" |  No edge weights should be visible.|
-| 79 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
-| 80 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Always Show Edge Weights" |  All edge weights should always be visible.|
-| 81 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Never Show Edge Weights" |  No edge weights should be visible.|
-| 82 |NO | Sidebar Menu: Edge Weight Normalization Factor|Enter a Number in the Box and Click "Set Factor" button | The graph should reload with the new normalization factor applied to its edge weight thicknesses; see issue #600|
-| 83 |NO | Dropdown Menu: Edge -> Edge Weight Normalization Factor|Enter a Number in the Box and Press Enter | The graph should reload with the new normalization factor applied to its edge weight thicknesses; see issue #600|
-| 84 |NO | Sidebar Menu: Reset Factor Button|Click | The graph should reset to its default normalization factor and reload the graph; see issue #600|
-| 85 |NO | Dropdown Menu: Edge -> Reset Edge Weight Normalization|Click | The graph should reset to its default normalization factor and reload the graph; see issue #600|
-| 86 |NO | Sidebar Menu: Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray; see issue #600|
-| 87 |NO | Dropdown Menu: Edge -> Gray Threshold Input Box|Change the Grey Threshold Value and Press Enter | The graph should reload, with edges that fall below the threshold value colored gray; see issue #600|
-| 88 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Uncheck | The graph should show gray lines as solid lines; see issue #600|
-| 89 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Check | The graph should show gray lines as dashed lines; see issue #600|
-| 90 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Uncheck | The graph should show gray lines as solid lines; see issue #600|
-| 91 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Check | The graph should show gray lines as dashed lines; see issue #600|
-| 92 |NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
-| 93 |NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
-| 94 |NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
-| 95 |NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
-| 96 |NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
-| 97 |NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
-| 98 |NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
-| 99 |NO | Viewport Menu: D-Pad Control|Click Right Arrow | The graph should shift to the left, if "Restrict Graph to Viewport" is Unchecked.|
-| 100 |NO | Viewport Menu: D-Pad Control|Click Left Arrow | The graph should shift to the right, if "Restrict Graph to Viewport" is Unchecked.|
-| 101 |NO | Viewport Menu: D-Pad Control|Click Up Arrow | The graph should shift down, if "Restrict Graph to Viewport" is Unchecked.|
-| 102 |NO | Viewport Menu: D-Pad Control|Click Down Arrow | The graph should shift up, if "Restrict Graph to Viewport" is Unchecked.|
-| 103 |NO | Viewport Menu: D-Pad Control|Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if "Restrict Graph to Viewport" is Unchecked.|
+| 49 |NO | Sidebar Menu: Node Coloring Toggle Button|Keep at Default |  Nodes should be colored and button text should be 'Disable Node Coloring', if expression data sheets are present in input workbook|
+| 50 |NO | Sidebar Menu: Node Coloring Toggle Button|Click 'Disable Node Coloring' |  Nodes should be white and button text should be 'Enable Node Coloring', if expression data sheets are present in input workbook|
+| 51 |NO | Sidebar Menu: Node Coloring Toggle Button|Click 'Enable Node Coloring' |  Nodes should be colored and button text should be 'Disable Node Coloring', if expression data sheets are present in input workbook|
+| 52 |YES | Dropdown Menu: Node -> Disable Node Coloring|Check |  Node coloring should become disabled, and Node Coloring Toggle Button text in sidebar menu should read 'Enable Node Coloring', if expression data sheets are present in input workbook|
+| 53 |YES | Dropdown Menu: Node -> Disable Node Coloring|Uncheck |  Node coloring should become enabled, and Node Coloring Toggle Button text in sidebar menu should read 'Disable Node Coloring', if expression data sheets are present in input workbook|
+| 54 |NO | Sidebar Menu: Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
+| 55 |NO | Sidebar Menu: Top Dataset|Select Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 56 |NO | Dropdown Menu: Node -> Select Top Dataset|Keep Default Selection | The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook|
+| 57 |NO | Dropdown Menu: Node -> Select Top Dataset|Check New Top Dataset from Dropdown List | The top half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 58 |NO | Sidebar Menu: Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
+| 59 |NO | Sidebar Menu: Bottom Dataset|Select Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 60 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Keep Default Selection | The bottom half of each node should be colored using data from the same dataset as the top dataset, if expression data sheets are present in input workbook|
+| 61 |NO | Dropdown Menu: Node -> Select Bottom Dataset|Check New Bottom Dataset from Dropdown List | The bottom half of each node should be colored using data from the selected dataset, if expression data sheets are present in input workbook|
+| 62 |NO | Sidebar Menu: Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
+| 63 |NO | Sidebar Menu: Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
+| 64 |NO | Sidebar Menu: Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
+| 65 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Keep Default Value | The node coloring visualization's color intensity should default to having a Log Fold Change Max Value of 3, if expression data sheets are present in input workbook|
+| 66 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Increase Log Fold Change Max Value | The node coloring visualization's color intensity should decrease, if expression data sheets are present in input workbook|
+| 67 |NO | Dropdown Menu: Node -> Log Fold Change Max Value|Decrease Log Fold Change Max Value | The node coloring visualization's color intensity should increase, if expression data sheets are present in input workbook|
+| 68 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 69 |NO | Sidebar Menu: Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 70 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Check | GRNsight should average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 71 |NO | Dropdown Menu: Node -> Average Replicates Values (Top Dataset)|Uncheck | GRNsight should not average replicate values for top dataset, if expression data sheets are present in input workbook|
+| 72 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 73 |NO | Sidebar Menu: Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 74 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Check | GRNsight should average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 75 |NO | Dropdown Menu: Node -> Average Replicates Values (Bottom Dataset)|Uncheck | GRNsight should not average replicate values for bottom dataset, if expression data sheets are present in input workbook|
+| 76 |NO | Dropdown Menu: Edge|Select "Format edges based on optimized weight parameters" | GRNsight should format edges based on optimized weight parameters|
+| 77 |NO | Dropdown Menu: Edge|Select "Default to black edges with regular arrowheads" | GRNsight should default to black edges with regular arrowheads|
+| 78 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
+| 79 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Always Show Edge Weights" |  All edge weights should always be visible.|
+| 80 |NO | Sidebar Menu: Hide/Show Edge Weights|Select "Never Show Edge Weights" |  No edge weights should be visible.|
+| 81 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Show With Mouse Over" |  A single edge weight should display when user mouses over a single edge.|
+| 82 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Always Show Edge Weights" |  All edge weights should always be visible.|
+| 83 |NO | Dropdown Menu: Edge -> Hide/Show Edge Weights|Check "Never Show Edge Weights" |  No edge weights should be visible.|
+| 84 |NO | Sidebar Menu: Edge Weight Normalization Factor|Enter a Number in the Box and Click "Set Factor" button | The graph should reload with the new normalization factor applied to its edge weight thicknesses; see issue #600|
+| 85 |NO | Dropdown Menu: Edge -> Edge Weight Normalization Factor|Enter a Number in the Box and Press Enter | The graph should reload with the new normalization factor applied to its edge weight thicknesses; see issue #600|
+| 86 |NO | Sidebar Menu: Reset Factor Button|Click | The graph should reset to its default normalization factor and reload the graph; see issue #600|
+| 87 |NO | Dropdown Menu: Edge -> Reset Edge Weight Normalization|Click | The graph should reset to its default normalization factor and reload the graph; see issue #600|
+| 88 |NO | Sidebar Menu: Gray Threshold Slider|Change the Grey Threshold Value | The graph should reload, with edges that fall below the threshold value colored gray; see issue #600|
+| 89 |NO | Dropdown Menu: Edge -> Gray Threshold Input Box|Change the Grey Threshold Value and Press Enter | The graph should reload, with edges that fall below the threshold value colored gray; see issue #600|
+| 90 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Uncheck | The graph should show gray lines as solid lines; see issue #600|
+| 91 |NO | Sidebar Menu: Show Grey Edges as Dashed Checkbox|Check | The graph should show gray lines as dashed lines; see issue #600|
+| 92 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Uncheck | The graph should show gray lines as solid lines; see issue #600|
+| 93 |NO | Dropdown Menu: Edge -> Show Grey Edges as Dashed|Check | The graph should show gray lines as dashed lines; see issue #600|
+| 94 |NO | Dropdown Menu: Help|Select "Getting Started" | GRNsight should open the GRNsight documentation page|
+| 95 |NO | Dropdown Menu: Help|Select "GRNsight Wiki" | GRNsight should open the GRNsight wiki page|
+| 96 |NO | Dropdown Menu: Help|Select "About GRNsight" | GRNsight should open the About GRNsight page|
+| 97 |NO | Dropdown Menu: Demo -> Demo #1 | Select | GRNsight should lay out an unweighted network graph from Demo #1|
+| 98 |NO | Dropdown Menu: Demo -> Demo #2 | Select | GRNsight should lay out a weighted network graph from Demo #2|
+| 99 |NO | Dropdown Menu: Demo -> Demo #3 | Select | GRNsight should lay out an unweighted network graph from Demo #3|
+| 100 |NO | Dropdown Menu: Demo -> Demo #4 | Select | GRNsight should lay out a weighted network graph from Demo #4|
+| 101 |NO | Viewport Menu: D-Pad Control|Click Right Arrow | The graph should shift to the left, if "Restrict Graph to Viewport" is Unchecked.|
+| 102 |NO | Viewport Menu: D-Pad Control|Click Left Arrow | The graph should shift to the right, if "Restrict Graph to Viewport" is Unchecked.|
+| 103 |NO | Viewport Menu: D-Pad Control|Click Up Arrow | The graph should shift down, if "Restrict Graph to Viewport" is Unchecked.|
+| 104 |NO | Viewport Menu: D-Pad Control|Click Down Arrow | The graph should shift up, if "Restrict Graph to Viewport" is Unchecked.|
+| 105 |NO | Viewport Menu: D-Pad Control|Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if "Restrict Graph to Viewport" is Unchecked.|
 
 ## GRNsight Function Availability Table
 
