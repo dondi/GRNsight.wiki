@@ -70,6 +70,13 @@ Last Updated: 2018-05-17
 | 8 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded|
 | 9 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded|
 | 10 |NO | Dropdown Menu: File -> Print|Select | GRNsight should open the Print Dialogue Box|
+| 81 |YES | Dropdown Menu: View -> Viewport Size|Check "Small" |  The viewport size should be set to small|
+| 82 |YES | Dropdown Menu: View -> Viewport Size|Check "Medium" |  The viewport size should be set to medium|
+| 83 |YES | Dropdown Menu: View -> Viewport Size|Check "Large" |  The viewport size should be set to large|
+| 84 |YES | Dropdown Menu: View -> Viewport Size|Check "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
+| 85 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Check | The viewport should always be contained within the viewport.|
+| 86 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Uncheck | The viewport should be allowed to extend past the viewport|
+| 87 |NO | Dropdown Menu: View -> Zoom|Enter Zoom Value, then Press Enter | The viewport should should zoom according to the value|
 | 11 |NO | Sidebar Menu: Force Graph Parameter Sliders|Keep at Default Values |  The graph should be laid out according to the default values of the force graph parameter sliders|
 | 12 |NO | Sidebar Menu: Force Graph Parameter Sliders|Decrease Link Distance |  The graph's edges should visibly decrease in length if Lock Force Graph Parameters is unchecked|
 | 13 |NO | Sidebar Menu: Force Graph Parameter Sliders|Increase Link Distance |  The graph's edges should visibly increase in length if Lock Force Graph Parameters is unchecked|
@@ -140,13 +147,6 @@ Last Updated: 2018-05-17
 | 78 |YES | Sidebar Menu: Grid Layout|Click Grid Layout Button | The graph should change to grid layout|
 | 79 |YES | Sidebar Menu: Grid Layout|Click Force Graph Layout Button | The graph should change to force graph layout|
 | 80 |YES | Dropdown Menu: View -> Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
-| 81 |YES | Dropdown Menu: View -> Viewport Size|Check "Small" |  The viewport size should be set to small|
-| 82 |YES | Dropdown Menu: View -> Viewport Size|Check "Medium" |  The viewport size should be set to medium|
-| 83 |YES | Dropdown Menu: View -> Viewport Size|Check "Large" |  The viewport size should be set to large|
-| 84 |YES | Dropdown Menu: View -> Viewport Size|Check "Fit to Window" |  The viewport size should automatically be set to the size of the browser window|
-| 85 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Check | The viewport should always be contained within the viewport.|
-| 86 |YES | Dropdown Menu: View -> Restrict Graph to Viewport|Uncheck | The viewport should be allowed to extend past the viewport|
-| 87 |NO | Dropdown Menu: View -> Zoom|Enter Zoom Value, then Press Enter | The viewport should should zoom according to the value|
 | 88 |NO | Dropdown Menu: Layout -> Graph Options|Keep at Default | The graph should be in force graph layout by default|
 | 89 |NO | Dropdown Menu: Layout -> Graph Options|Grid Layout | The graph should apply grid layout|
 | 90 |NO | Dropdown Menu: Layout -> Graph Options|Force Graph | The graph should apply force graph layout|
