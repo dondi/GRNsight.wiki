@@ -281,7 +281,11 @@ Last Updated: 2018-05-18
 | Dropdown Menu: Layout -> Undo Reset - Click "Undo Reset" | YES | YES | YES | YES | YES |
 | Dropdown Menu: Layout -> Link Distance - Input Value, then Press Enter | YES | YES | YES | YES | YES |
 | Dropdown Menu: Layout -> Charge - Input Value, then Press Enter | YES | YES | YES | YES | YES |
-| Viewport Menu: Right-click on Node Opens New Tab with Gene Information (not fully implemented yet) | NO | YES | YES | YES | YES |
+| Viewport: left-click on node stops node from responding to physics, if force graph layout is selected | NO | YES | YES | YES | YES |
+| Viewport: left-click on node, drag, release moves node to position of mouse pointer | NO | YES | YES | YES | YES |
+| Viewport: left-click on node does nothing, if grid layout is selected. | NO | YES | YES | YES | YES |
+| Viewport: Right-click on Node Opens New Tab with Gene Information (not fully implemented yet) | NO | YES | YES | YES | YES |
+| Viewport: left-click on blank area of viewport, drag, and release moves entire graph, if if "Restrict Graph to Viewport" is Unchecked.| NO | YES | YES | YES | YES |
 
 ## Client Side Tests
 ### Test 1
