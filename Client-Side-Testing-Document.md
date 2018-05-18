@@ -170,7 +170,7 @@ Last Updated: 2018-05-18
 | 108 |NO | Viewport: left-click on node|Left-click and release | Nothing should happen, if grid layout is selected.|
 | 109 |NO | Viewport: left-click on node, drag, release|Left-click, drag, release | Node should move to position of mouse pointer and stay, if grid layout is selected.|
 | 110 |NO | Viewport: right-click on node |Right-click | Gene page should open in a new tab.|
-| 111 |NO | Viewport: left-click on blank area of viewport, drag, and release| Left-click, drag, release | Entire graph should move to location of mouse pointer and stay, if if "Restrict Graph to Viewport" is Unchecked.|
+| 111 |NO | Viewport: left-click on blank area of viewport, drag, and release| Left-click, drag, release | Entire graph should move to location of mouse pointer and stay, if "Restrict Graph to Viewport" is Unchecked.|
 
 
 ## GRNsight Function Availability Table
