@@ -66,9 +66,9 @@ Last Updated: 2018-05-17
 | 4 |NO | Dropdown Menu: File -> Import SIF| Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the SIF file if there are no errors in the file|
 | 5 |NO | Dropdown Menu: File -> Import GraphML | Select, choose file from File Upload dialog | GRNsight should lay out a network graph from the GraphML file if there are no errors in the file|
 | 6 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted SIF" | GRNsight should export an unweighted SIF file from the graph currently loaded|
-| 7 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded|
+| 7 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted SIF" | GRNsight should export a weighted SIF file from the graph currently loaded, only if a weighted graph is loaded, see issue #441)|
 | 8 |NO | Dropdown Menu: File -> Export Data|Select "To Unweighted GraphML" | GRNsight should export an unweighted GraphML file from the graph currently loaded|
-| 9 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded|
+| 9 |NO | Dropdown Menu: File -> Export Data|Select "To Weighted GraphML" | GRNsight should export a weighted GraphML file from the graph currently loaded, only if a weighted graph is loaded, see issue #441)|
 | 10 |NO | Dropdown Menu: File -> Print|Select | GRNsight should open the Print Dialogue Box|
 | 11 |YES | Dropdown Menu: View -> Viewport Size|Keep as Detected |  Upon loading or reloading the GRNsight webpage, the viewport size should be automatically detected and set to small, medium, or large, based on the size of the browser window.|
 | 12 |YES | Dropdown Menu: View -> Viewport Size|Check "Small" |  The viewport size should be set to small|
