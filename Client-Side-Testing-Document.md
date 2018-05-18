@@ -165,6 +165,13 @@ Last Updated: 2018-05-18
 | 103 |NO | Viewport Menu: D-Pad Control|Click Up Arrow | The graph should shift down, if "Restrict Graph to Viewport" is Unchecked.|
 | 104 |NO | Viewport Menu: D-Pad Control|Click Down Arrow | The graph should shift up, if "Restrict Graph to Viewport" is Unchecked.|
 | 105 |NO | Viewport Menu: D-Pad Control|Click Center Button | The graph should move to the center of the bounding box (note that it is not the same thing as the viewport, if "Restrict Graph to Viewport" is Unchecked.|
+| 106 |NO | Viewport: left-click on node|Left-click and release | Node should stop responding to physics, if force graph layout is selected.|
+| 107 |NO | Viewport: left-click on node, drag, release|Left-click, drag, release | Node should move to position of mouse pointer and stay, if force graph layout is selected.|
+| 108 |NO | Viewport: left-click on node|Left-click and release | Nothing should happen, if grid layout is selected.|
+| 109 |NO | Viewport: left-click on node, drag, release|Left-click, drag, release | Node should move to position of mouse pointer and stay, if grid layout is selected.|
+| 110 |NO | Viewport: right-click on node |Right-click | Gene page should open in a new tab.|
+| 111 |NO | Viewport: left-click on blank area of viewport, drag, and release| Left-click, drag, release | Entire graph should move to location of mouse pointer and stay, if if "Restrict Graph to Viewport" is Unchecked.|
+
 
 ## GRNsight Function Availability Table
 
