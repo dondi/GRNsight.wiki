@@ -2,6 +2,11 @@
 [Errors in Test Files](https://github.com/dondi/GRNsight/wiki/Errors-Glossary#errors-in-test-files)  
 [Error List in Code](https://github.com/dondi/GRNsight/wiki/Errors-Glossary#error-list-in-code)
 
+Note: All warnings and errors thrown in GRNsight should follow a three-part framework:
+1. Explain what the problem is.
+2. Explain why the problem exists.
+3. How the user can approach solving the problem.
+
 ## Errors in Test Files
 All directories mentioned can be found in GRNsight/test-files.
 
