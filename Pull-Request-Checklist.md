@@ -23,6 +23,7 @@ Pull Request Checklist
 - [ ] Checking Show Gray Edges as Dashed works as expected (check/uncheck)
 - [ ] D-pad left/right/top/bottom/center works as expected
 - [ ] Zoom slider changes number and has effect on graph (viewport and menu)
+- [ ] Right click on a node opens gene page, page is populated with correct data
 
 To copy it into the pull request, copy this:
 ````
@@ -49,5 +50,6 @@ Pull Request Checklist
 - [ ] Checking Show Gray Edges as Dashed works as expected (check/uncheck)
 - [ ] D-pad left/right/top/bottom/center works as expected
 - [ ] Zoom slider changes number and has effect on graph (viewport and menu)
+- [ ] Right click on a node opens gene page, page is populated with correct data
 
 ````
