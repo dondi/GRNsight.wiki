@@ -1,4 +1,4 @@
-Implementing Gene Dynamic Webpages for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+Implementing Dynamic Gene Webpages for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
 John L. Lopez, Kam D. Dahlquist, John David N. Dionisio, and Ben G. Fitzpatrick
 
