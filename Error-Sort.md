@@ -14,5 +14,5 @@
 - [ ] duplicateGeneError - semantic
 - [ ] warningsCountError - semantic
 
-###Both
+### Both
 * unknownError - both
