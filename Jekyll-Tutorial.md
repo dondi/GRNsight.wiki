@@ -1,3 +1,7 @@
+## What is Jekyll?
+Jekyll runs GitHub Pages. It is what allows GitHub to automatically convert a repository into a website. It processes the branch called `gh-pages` as if it contained the source code of your website. If you download Jekyll onto your own machine, you can see how the site _would_ look if you made changes, giving you a reasonable testing environment without you having to change and push the code into the repo untested. Jekyll is necessary because the files themselves are not complete web pages; it runs over them and makes web pages out of them. It is not necessary, however, to have Jekyll installed on your own machine unless you wish to test the view of the site in the way previously detailed.
+
+## The Tutorial
 The purpose of this tutorial is threefold:  
 1. To make sure you have everything you need to run Jekyll.  
 2. To introduce you to the syntax and weirdness of Jekyll by running you through creating a simple site in Jekyll.  
