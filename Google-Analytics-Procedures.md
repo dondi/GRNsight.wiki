@@ -1,5 +1,7 @@
 ## Determining upload counts from outside our group ##
 
+Our site uses Google Analytics to track usage numbers and whatnot. If, at any point, you need to access and download the results of these analytics, refer to the following instructions:
+
 Once logged in to Google Analytics:
 
 1. Adjust the query date range to start from September 1, 2014 (actually any date before September 18 will do)
