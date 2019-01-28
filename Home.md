@@ -1,5 +1,5 @@
 Welcome to the GRNsight wiki!
-### Instructions
+### Instructions and Tutorials
 * [Getting Started](https://github.com/dondi/GRNsight/wiki/Getting-Started)
 * [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup) 
 * [Quick Guide to Refreshing the Server](https://github.com/dondi/GRNsight/wiki/Quick-Guide-to-Refreshing-GRNsight)
