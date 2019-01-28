@@ -13,7 +13,9 @@ Thus, the GRNsight server runs a total of four processes: _production server_, _
 This document describes how the production GRNsight server is set up to run these four processes concurrently.
 
 # Server Processes
+**NOTE:** The following instructions are not necessary to the initial setup of GRNsight on your machine. Once your team feels the code is running properly and you are all ready to update the current proto-version of GRNsight, only then will you need to worry about refreshing the beta server with the new version of the code.
 
+## Starting the Process
 Currently, `screen` is used for running the GRNsight processes. This lets the processes run “headless” while still keeping their console output available. To run the processes:
 
 ## Clone the GitHub Repositories
