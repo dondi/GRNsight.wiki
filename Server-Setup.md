@@ -10,6 +10,8 @@ For each version of GRNsight, two processes are then needed:
 
 Thus, the GRNsight server runs a total of four processes: _production server_, _production web-client_, _beta server_, and _beta web-client_.
 
+In all, the _beta_ server includes all of the current changes and updates produced by your team before it has been pushed to the current official version of GRNsight. 
+
 This document describes how the production GRNsight server is set up to run these four processes concurrently.
 
 # Server Processes
