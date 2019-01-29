@@ -148,7 +148,7 @@ As stated in my previous comment, it is possible to retrieve the species name an
 
 ## Ensembl
 ### Documentation
-Access the Ensembl documentation (here)[https://rest.ensembl.org/].
+Access the Ensembl documentation [here](https://rest.ensembl.org/).
 ### API Function
 Requirements for API function as of beta version # (): symbol and species.
 ```
