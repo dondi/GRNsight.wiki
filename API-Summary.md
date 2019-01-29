@@ -1,9 +1,9 @@
-# UniProt
+## UniProt
 
-# NCBI Gene
+## NCBI Gene
 
-# Yeastmine (SGD and GO)
+## Yeastmine (SGD and GO)
 
-# Ensembl
+## Ensembl
 
-# JASPAR
+## JASPAR
