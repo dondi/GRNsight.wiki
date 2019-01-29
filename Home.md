@@ -11,6 +11,7 @@ Welcome to the GRNsight wiki!
 ### Design
 * [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
 * [Coloring Nodes with Expression Data](https://github.com/dondi/GRNsight/wiki/Coloring-Nodes-with-Expression-Data)
+* [Web API Guide](https://github.com/dondi/GRNsight/wiki/Web-API-Guide)
 
 ### Testing
 * [Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol)
