@@ -1,10 +1,10 @@
-## Uniprot
+# Uniprot
 
 ### Documentation
 Access the UniProt documentation [here](https://www.uniprot.org/help/api).
 ### API Function
 
-**Requirements for fetching data**: taxon and symbol.
+The requirements for fetching data are the gene taxon and symbol.
 
 ```
 let getUniProtInfo = function (query) {
@@ -39,11 +39,11 @@ let getUniProtInfo = function (query) {
 * Protein Type
 * Species Name
 
-## NCBI 
+# NCBI 
 ### Documentation
 Access the NCBI Documentation [here](https://www.ncbi.nlm.nih.gov/books/NBK25497/).
 ### API Function
-**Requirements for fetching data as of beta # ( )**: symbol and species name.
+The requirements for fetching data are the gene symbol and species name.
 
 ```
 let getNCBIInfo = function (query) {
@@ -146,11 +146,11 @@ return $.get({
 
 As stated in my previous comment, it is possible to retrieve the species name and the gene name by accessing the [taxonomy database,](https://www.ncbi.nlm.nih.gov/taxonomy/) which would give us the organism name.  It would require a third get() function to be created, however, which isn't difficult but would slow the page down slightly.
 
-## Ensembl
+# Ensembl
 ### Documentation
 Access the Ensembl documentation [here](https://rest.ensembl.org/).
 ### API Function
-Requirements for API function as of beta version # (): symbol and species.
+The requirements for the Ensembl API function are the gene symbol and species name.
 ```
 let getEnsemblInfo = function (query) {
     const geneSymbol = query.symbol;
@@ -171,17 +171,17 @@ let getEnsemblInfo = function (query) {
 ### Possible changes
 As of 1/28/19, the Ensembl database does not offer the requested data for_ Saccharomyces cerevisiae_. This leads future GRNsight researchers to question the viability of using Ensembl as a future data source.
 
-It was discussed in [Issue #696](https://github.com/dondi/GRNsight/issues/696)that the most important thing to obtain for Ensembl was the link to the Ensembl page. To access the Ensembl page for a given gene, you use the following link:
+It was discussed in [Issue #696](https://github.com/dondi/GRNsight/issues/696) that the most important thing to obtain for Ensembl was the link to the Ensembl page. To access the Ensembl page for a given gene, you use the following link:
 
 `https://uswest.ensembl.org/Saccharomyces_cerevisiae/Gene/Summary?db=core;g= + locus tag`.
 
 where the locus tag may be obtained from the NCBI API call. 
 
-## JASPAR
+# JASPAR
 ### Documentation
-Access the JASPAR API documentation (here)[http://jaspar.genereg.net/api/].
+Access the JASPAR API documentation [here](http://jaspar.genereg.net/api/).
 ### API Function
-Requirements for the JASPAR API are: symbol, taxon.
+The requirements for the JASPAR API function are the gene symbol and taxon.
 
 ```
 let getJasparInfo = function (query) {
@@ -252,11 +252,13 @@ So, in the case of our gene pages, all the data we are providing are still for t
 
 This leads future GRNsight researchers to question which taxon will be used to pull data from JASPAR.
 
-## Yeastmine
+# Yeastmine
 ### Documentation
-Access the Yeastmine documentation (here)[https://github.com/yeastgenome/SGDBackend-Nex2/blob/master/docs/webservice.MD].
+Access the Yeastmine documentation [here](https://github.com/yeastgenome/SGDBackend-Nex2/blob/master/docs/webservice.MD).
+
+
 ### API Functions
-All of the YeastMine functions require: symbol.
+All of the YeastMine functions require the gene symbol.
 ```
 let getGeneOntologyInfo = function (query) {
     const geneSymbol = query.symbol;
@@ -296,14 +298,17 @@ let getYeastMineInfo = function (query) {
 };
 ```
 ### Data Pulled from Yeastmine / SGD:
-* Gene Ontology Data: 
-** Molecular Functions
-** Biological Processes
-** Cellular Components
-* Regulators Data
-** List of Regulators
-** List of Targets
-* Description
+
+Gene Ontology Data:
+* Molecular Functions
+* Biological Processes
+* Cellular Components
+
+Regulators Data:
+* List of Regulators
+* List of Targets
+
+Description:
 * SGD ID
 * Standard Name (not used in page)
 * Systematic Name (not used in page)
