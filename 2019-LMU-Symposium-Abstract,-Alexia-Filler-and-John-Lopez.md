@@ -1,0 +1,7 @@
+mplementing Dynamic Gene Webpages for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+
+John L. Lopez, Kam D. Dahlquist, John David N. Dionisio, and Ben G. Fitzpatrick
+
+Department of Electrical Engineering & Computer Science, Department of Biology, Department of Mathematics, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045 USA
+
+GRNsight is a web application and service for visualizing models of gene regulatory networks (GRNs). A gene regulatory network consists of genes, transcription factors, and the regulatory connections between them which govern the level of expression of mRNA and protein from genes. GRNmap, a MATLAB program that performs parameter estimation and forward simulation of a differential equations model of a GRN, can mathematically model GRNs. Using GRNmap output spreadsheets, GRNsight automatically lays out the network graph through a force simulation or in a grid. GRNsight uses pointed and blunt arrowheads on the edges and color-codes and adjusts edge thicknesses based on the sign (activation or repression) and magnitude of the GRNmap weight parameter. Nodes are colored based on experimental or simulated time course gene expression data found in the GRNmap spreadsheet.
