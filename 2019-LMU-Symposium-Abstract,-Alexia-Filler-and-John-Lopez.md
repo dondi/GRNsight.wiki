@@ -1,4 +1,4 @@
-Integrating New Features for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+A New Dynamic Gene Page Feature for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
 John L. Lopez, Alexia M. Filler, John David N. Dionisio, Kam D. Dahlquist 
 
