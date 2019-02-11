@@ -1,4 +1,4 @@
-[Node.js/NPM](https://nodejs.org/) v6.9.5 (Node.js) & v3.10.10 (NPM) - released on 1/31/2017 (Node.js) & released on 1/3/2017 (NPM)
+[Node.js/NPM](https://nodejs.org/) v10.15.1 (Node.js) & v6.4.1 (NPM) - released on 1/29/2019 (Node.js) & released on 8/29/2018 (NPM)
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
 * For GRNsight to run, you must have at least the version specified.
@@ -21,7 +21,7 @@
 [Cors](https://github.com/troygoode/node-cors/) v2.8.1 - released on 9/8/2016
 * To install, use `$ npm install cors`
 
-[Chai](https://github.com/chaijs/chai) v1.10.0 - released on 11/10/2014
+[Chai](https://github.com/chaijs/chai) v4.1.2 - released on 8/31/2017
 * To install, use `$ npm install chai`
 
 [Cytoscape](https://github.com/cytoscape/cytoscape.js) v2.7.14 - released on 1/1/2017
@@ -33,7 +33,7 @@
 [Istanbul](https://github.com/gotwarlost/istanbul) v0.4.5 - released on 4/21/2016
 * To install, use `$ npm install istanbul`
 
-[Express](https://github.com/strongloop/express) v3.3.8 - released before 9/2/2013
+[Express](https://github.com/strongloop/express) v4.16.0 - released before 9/28/2017
 * To install, use `$ npm install express@v3.3.8`
 * For GRNsight to run, you must use an older version of this library than is currently released.
 
