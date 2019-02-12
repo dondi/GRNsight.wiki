@@ -1,3 +1,5 @@
+These requirements were last reviewed February 11, 2019 as part of issue [https://github.com/dondi/GRNsight/issues/717](#717).
+
 [Node.js/NPM](https://nodejs.org/) v10.15.1 (Node.js) & v6.4.1 (NPM) - released on 1/29/2019 (Node.js) & released on 8/29/2018 (NPM)
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
