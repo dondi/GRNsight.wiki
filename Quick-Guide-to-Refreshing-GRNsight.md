@@ -1,4 +1,4 @@
-Here is the quick n' easy guide to refreshing GRNsight. This is assuming you already have an SSH token set up with the server and also have permission to do so. If you don't, check out issue [#388](https://github.com/dondi/GRNsight/issues/388)!
+Here is the quick n' easy guide to refreshing GRNsight. This is assuming you already have an SSH token set up with the server and also have permission to do so. If you don't, check out issue [#388](https://github.com/dondi/GRNsight/issues/388)! (this is the [direct link](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to GitHub's instructions for acquiring a key)
 
 1. `ssh beta@grnsight.cs.lmu.edu` So that you can log into the server...
 2. `cd GRNsight` to get into the right directory so that you can update it!
