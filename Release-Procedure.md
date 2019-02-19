@@ -1,4 +1,4 @@
-This page summarizes the steps that need to be taken when performing a GRNsight release. Steps are manual for now, but documenting them is the first step toward facilitating automation in the future.
+This page summarizes the steps that need to be taken when performing the next major GRNsight release. Steps are manual for now, but documenting them is the first step toward facilitating automation in the future.
 
 The list is coded up using checkboxes, so that its source can be copied into a GitHub issue as a starting point for preparing a new release.
 
