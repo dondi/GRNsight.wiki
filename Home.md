@@ -24,6 +24,9 @@ Welcome to the GRNsight wiki!
 * [Error Sort](https://github.com/dondi/GRNsight/wiki/Error-Sort)
 * [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document)
 
+### Troubleshooting
+
+
 ### Abstracts and Documents
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
 * [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
