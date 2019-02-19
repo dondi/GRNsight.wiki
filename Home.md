@@ -6,6 +6,8 @@ Welcome to the GRNsight wiki!
 * [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup) 
 * [Quick Guide to Refreshing the Server](https://github.com/dondi/GRNsight/wiki/Quick-Guide-to-Refreshing-GRNsight)
 * [Jekyll Tutorial](https://github.com/dondi/GRNsight/wiki/Jekyll-Tutorial)
+
+### Procedures
 * [Release Procedure](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 * [Google Analytics Procedures](https://github.com/dondi/GRNsight/wiki/Google-Analytics-Procedures)
 * [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
