@@ -12,6 +12,8 @@ Welcome to the GRNsight wiki!
 * [Release Procedure (to Master)](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 * [Google Analytics Procedures](https://github.com/dondi/GRNsight/wiki/Google-Analytics-Procedures)
 * [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
+* [Resolving Conflicts During Merge](https://github.com/dondi/GRNsight/wiki/Resolving-Conflicts-During-Merge)
+* [Updating GRNsight Server](https://github.com/dondi/GRNsight/wiki/Updating-the-GRNsight-Server)
 
 ### Design
 * [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
