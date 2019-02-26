@@ -7,4 +7,6 @@ It is not uncommon to run into issues when trying to use `npm install` or `npm s
 * Run `npm install` and `npm run start-dev`
 
 If you still see unexpected problems when running your local version of GRNsight, try the following:
-* TO-DO: thing Dondi and I did to get Node to stop on my computer * (go to the operating system task list [e.g., Windows Task Manager; macOS Activity Monitor; etc.], look for the `node` process and terminate it)
+* Go to the operating system task list [e.g., Windows Task Manager; macOS Activity Monitor; etc.]
+* Look for and terminate the `node` process
+This is a reasonable fix for when the local version of GRNsight has an unexpected appearance or fails to load. Other potential solutions are trying to load the local version in a new window or restarting your machine and trying again.
