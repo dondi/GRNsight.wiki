@@ -73,9 +73,7 @@ let getNCBIInfo = function (query) {
 ### Data Pulled from NCBI
 * NCBI ID
 * Locus Tag
-* Alternative Name
 * Chromosome Sequence
-* Genomic Sequence
 
 ### Possible Changes
 After browsing the capabilities of the NCBI API, I conclude it is not possible to directly retrieve gene data from strictly the taxon ID.
@@ -145,37 +143,6 @@ return $.get({
 ```
 
 As stated in my previous comment, it is possible to retrieve the species name and the gene name by accessing the [taxonomy database,](https://www.ncbi.nlm.nih.gov/taxonomy/) which would give us the organism name.  It would require a third get() function to be created, however, which isn't difficult but would slow the page down slightly.
-
-# Ensembl
-### Documentation
-Access the Ensembl documentation [here](https://rest.ensembl.org/).
-### API Function
-The requirements for the Ensembl API function are the gene symbol and species name.
-```
-let getEnsemblInfo = function (query) {
-    const geneSymbol = query.symbol;
-    const geneSpecies = query.species;
-    return $.get({
-        url: serviceRoot + "/ensembl/lookup/symbol/" + geneSpecies + "/"
-        + geneSymbol + "?content-type=application/json",
-        dataType: "json",
-        timeout: 5000
-    });
-};
-```
-
-### Data pulled from Ensembl:
-* Ensembl ID
-* Ensembl Description
-
-### Possible changes
-As of 1/28/19, the Ensembl database does not offer the requested data for_ Saccharomyces cerevisiae_. This leads future GRNsight researchers to question the viability of using Ensembl as a future data source.
-
-It was discussed in [Issue #696](https://github.com/dondi/GRNsight/issues/696) that the most important thing to obtain for Ensembl was the link to the Ensembl page. To access the Ensembl page for a given gene, you use the following link:
-
-`https://uswest.ensembl.org/Saccharomyces_cerevisiae/Gene/Summary?db=core;g= + locus tag`.
-
-where the locus tag may be obtained from the NCBI API call. 
 
 # JASPAR
 ### Documentation
@@ -310,6 +277,4 @@ Regulators Data:
 
 Description:
 * SGD ID
-* Standard Name (not used in page)
-* Systematic Name (not used in page)
 * Gene Ontology Overview
