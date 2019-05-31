@@ -40,9 +40,13 @@ Follow the installation instructions in https://github.com/dondi/GRNsight/wiki/R
 
 The GRNsight _production_ clone should also have PEM files in its directory for interacting with the GRNsight and GRNmap Google Analytics accounts. This is private data and so must be acquired from the GRNsight principal investigators.
 
-## _New_ PEM Files for Developer Deployment
+## _New_ Self-Signed Key and Certificate Files for Developer Deployment
 
 Now that GRNsight is thoroughly served via the secure HTTPS protocol, developers must create a self-signed certificate and place it into the `encryption` folder located within GRNsight. Two files must be created, one with the suffix ".key" and the other with the suffix ".cert". On Linux/Mac, the command `openssl req -nodes -new -x509 -keyout server.key -out server.cert` will generate these two files.
+
+## _New_ Signed Key and Certificate Files for Production Deployment
+
+The keys and certificates have been generated specifically for GRNsight's production and beta versions. If for any reason, GRNsight must be deleted off the server, it is important to preserve these two files in a separate location before doing so.
 
 ## Start the Processes
 
