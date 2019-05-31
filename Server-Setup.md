@@ -46,7 +46,7 @@ Now that GRNsight is thoroughly served via the secure HTTPS protocol, developers
 
 ## _New_ Signed Key and Certificate Files for Production Deployment
 
-The keys and certificates have been generated specifically for GRNsight's production and beta versions. If for any reason, GRNsight must be deleted off the server, it is important to preserve these two files in a separate location before doing so.
+The keys and certificates have already been generated specifically for GRNsight's production and beta versions. They currently exist in both the production and beta servers. If for any reason, GRNsight must be deleted off any of these two servers, it is important to preserve these two files in a separate location before doing so.
 
 ## Start the Processes
 
