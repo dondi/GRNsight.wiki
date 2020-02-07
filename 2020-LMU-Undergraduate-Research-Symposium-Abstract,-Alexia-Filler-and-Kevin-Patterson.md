@@ -1,4 +1,4 @@
-An Expression Database and Updates to the Gene Page of GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+An Expression Database for Node Coloring and Expansion of Species for Gene Pages for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
 Alexia M. Filler, Kevin B. Patterson, John David N. Dionisio, Kam D. Dahlquist
 
