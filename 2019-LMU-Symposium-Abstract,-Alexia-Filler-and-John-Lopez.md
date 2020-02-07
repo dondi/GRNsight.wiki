@@ -1,6 +1,6 @@
 A Dynamic Gene Page Feature for GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
 
-Alexia M. Filler, Kevin B. Patterson, John David N. Dionisio, Kam D. Dahlquist 
+John L. Lopez, Alexia M. Filler, John David N. Dionisio, Kam D. Dahlquist 
 
 Department of Electrical Engineering & Computer Science, Department of Biology, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045 USA
 
