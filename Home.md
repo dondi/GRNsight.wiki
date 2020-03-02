@@ -18,6 +18,7 @@ Welcome to the GRNsight wiki!
 ### Design
 * [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
 * [Web API Guide](https://github.com/dondi/GRNsight/wiki/Web-API-Guide)
+* [Basics of REST APIs](https://github.com/dondi/GRNsight/wiki/Basics-of-REST-APIs)
 
 ### Testing
 * [Testing Protocol](https://github.com/dondi/GRNsight/wiki/Testing-Protocol)
