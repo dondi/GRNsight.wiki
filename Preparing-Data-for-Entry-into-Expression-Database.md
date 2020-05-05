@@ -2,7 +2,11 @@
 The full database schema can be viewed [here](https://github.com/dondi/GRNsight/blob/master/documents/SDF/CMSI_402/spring_2020/Alexia%20Filler/Expression%20Database%20Schema.pdf).
 
 ## Processing Data for Database
+The following image shows the general flow of how data was converted from the format provided by Dr. Dahlquist's Biological Databases class into the format used in the expression database:
+![A diagram explaining data manipulations for expression database](https://github.com/dondi/GRNsight/blob/master/documents/SDF/CMSI_402/spring_2020/Alexia%20Filler/ExpressionDbLayoutImageSmall.jpg)
+Essentially, we want to create a new row for each expression data timepoint. This means that a good deal of data is repeated, but this is necessary for the sake of making the database easy to query.
 
+I manually made these manipulations in an Excel workbook. This workbook can be found in the shared GRNsight Box folder within the GRNsight Expression folder. The file is named ExpressionDataManipulations.xlsx, and is from this workbook that I was able to extract the finalized ExpressionData.csv which contains all the data used to populate the expressiondata table in the database. The ExpressionDataManipulations workbook will be the most helpful resource for future users who wish to upload their data to the expression database in the proper format. I did not automate this process, but I imagine it would not be terribly difficult for a future student to do so, especially since all of the formulas exist in the workbook.
 
 ## Uploading to the Database
 I put my data into the database by
