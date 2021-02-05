@@ -1,4 +1,4 @@
-Testing/UI Annexes to GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+More Robust Testing of Data and UI for GRNsight: a Web Application for Visualizing Models of GRNs
 
 Onariaginosa O. Igbinedion, Ian M. Green, Ahmad R. Mersaghian, John David N. Dionisio, Kam D. Dahlquist
 
