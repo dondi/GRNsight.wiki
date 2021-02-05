@@ -1,4 +1,4 @@
-Testing and User Interface Improvements to GRNsight: a Web Application for Visualizing Models of Gene Regulatory Networks
+Testing and User Interface Improvements to GRNsight: Web Application for Visualizing Models of Gene Regulatory Networks
 
 Onariaginosa O. Igbinedion, Ian M. Green, Ahmad R. Mersaghian, John David N. Dionisio, Kam D. Dahlquist
 
