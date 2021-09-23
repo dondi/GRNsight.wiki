@@ -36,7 +36,6 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Refresh (pull) the `beta` clone on _grnsight.cs.lmu.edu_
 - [ ] Publish to _npm_ (`npm publish`)
     - [ ] _npm_ requires all `.0`s in the semantic version
-    - [ ] Check to see that BioJS updates its GRNsight entry
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] Elixir 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
