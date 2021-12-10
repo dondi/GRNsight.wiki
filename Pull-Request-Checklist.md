@@ -16,7 +16,7 @@ Pull Request Checklist
 - [ ] Locking/Unlocking/Resetting/Undo Resetting the force graph parameters works as expected
 - [ ] Enabling and disabling node coloring works as expected
 - [ ] Node coloring options work as expected (selection top/bottom dataset, averaging values, changing max value)
-- [ ] Weighted graph loaded with the "default to black edges" option checked appears as expected
+- [ ] Weighted graph loaded with the "Enable Edge Coloring" option checked appears as expected
 - [ ] Hide/Show Weights works as expected (always/never/upon mouseover)
 - [ ] Edge Weight Normalization Factor can be changed (set/reset)
 - [ ] Gray Edge Threshold can be changed, slider changes the number and has an effect on the graph
@@ -43,7 +43,7 @@ Pull Request Checklist
 - [ ] Locking/Unlocking/Resetting/Undo Resetting the force graph parameters works as expected
 - [ ] Enabling and disabling node coloring works as expected
 - [ ] Node coloring options work as expected (selection top/bottom dataset, averaging values, changing max value)
-- [ ] Weighted graph loaded with the "default to black edges" option checked appears as expected
+- [ ] Weighted graph loaded with the "Enable Edge Coloring" option checked appears as expected
 - [ ] Hide/Show Weights works as expected (always/never/upon mouseover)
 - [ ] Edge Weight Normalization Factor can be changed (set/reset)
 - [ ] Gray Edge Threshold can be changed, slider changes the number and has an effect on the graph
