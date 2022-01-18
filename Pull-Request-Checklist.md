@@ -7,7 +7,7 @@ Pull Request Checklist
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
 - [ ] Import works for both SIF and GraphML
-- [ ] Graph can be exported to SIF and GraphML
+- [ ] Graph can be exported to SIF, GraphML and Excel
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
 - [ ] Viewport Size Changing works as expected (small/medium/large/fit)
@@ -34,7 +34,7 @@ Pull Request Checklist
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
 - [ ] Import works for both SIF and GraphML
-- [ ] Graph can be exported to SIF and GraphML
+- [ ] Graph can be exported to SIF, GraphML and Excel
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
 - [ ] Viewport Size Changing works as expected (small/medium/large/fit)
