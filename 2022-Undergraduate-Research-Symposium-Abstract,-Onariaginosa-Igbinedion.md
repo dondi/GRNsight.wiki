@@ -1,4 +1,4 @@
-A Gene Regulatory Network Database, an updated Expression Database and New Export Functionality for GRNsight: a Web Application for Visualizing Models of GRNs
+New Databases and Export Features for GRNsight: a Web Application for Visualizing Models of GRNs
 
 Onariaginosa O. Igbinedion, John David N. Dionisio, Kam D. Dahlquist
 
