@@ -22,7 +22,7 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-#### Running GRNSight in Development Mode
+#### Running GRNsight in Development Mode
 
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
@@ -30,3 +30,5 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
        npm run start-dev
 
 2. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application. This will provide you with a view of the current state of the GRNsight site as the code on your computer produces it.
+
+* _Compatibility note:_ On recent versions of macOS, a service called “AirPlay Receiver” has been added which happens to use port 5000, the same port used by the GRNsight local dev server. As such, in order to allow the local dev server to run, “AirPlay Receiver” needs to be disabled in System Preferences > Sharing while GRNsight development is taking place
