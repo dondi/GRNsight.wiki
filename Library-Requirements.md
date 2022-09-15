@@ -4,6 +4,7 @@ These requirements were last reviewed February 11, 2019 as part of issue [https:
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
 * Note: GRNsight uses the LTS (Long Term Support) version of Node, which is the version that will remain constant and be continuously supported until April 2020.
+* Newer versions of Node.js appear to be compatible as well, with the exception of Node 17 due to a [one-time issue involving SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
 
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.7.2 - released on 6/13/2016
 * To install, use `$ npm install node-xlsx@0.7.2`
