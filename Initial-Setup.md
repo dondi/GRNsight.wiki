@@ -5,7 +5,7 @@ The first step to being able to view and edit the code on this project as well a
 
 ### Running the Application
 #### Version Notice
-As of this writing, GRNsight uses Node.js 8.4.0. The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details).
+As of this writing, GRNsight uses Node.js 8.4.0, but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details).
 
 #### Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
