@@ -22,8 +22,32 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-#### Running GRNsight in Development Mode
+#### Database setup
+1. In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. Instructions are [located here](https://github.com/dondi/GRNsight/tree/master/database#readme).
 
+    1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
+        * [OPTION 1]: Adding a password to default user postgres
+
+            1. To edit the default user postgres, in Terminal type the following (replacing <new-password> with your chosen password).
+
+                    sudo -u postgres psql -c "ALTER USER postgres PASSWORD '<new-password>';"
+
+        * [OPTION 2]: Creating a new user with a password
+
+            1. To add a new user, in Terminal type the following (replacing <username> with your chosen username and <new-password> with your chosen password).
+
+                    sudo -u postgres psql -c "CREATE ROLE <username> SUPERUSER LOGIN PASSWORD '<new-password>';"
+
+2. After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
+    
+   1. Navigate to the top-level GRNsight directory and create a file named `.env`.
+
+   2. Inside the `.env` file add the following lines, replacing the <password> and <user> with the requested information.
+
+           EXPRESSION_DB_USERNAME =<user>
+           EXPRESSION_DB_PASSWORD =<password>
+
+#### Running GRNsight in Development Mode
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
        cd <GRNsight folder>
