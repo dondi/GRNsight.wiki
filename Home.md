@@ -2,6 +2,7 @@ Welcome to the GRNsight wiki!
 ### First Steps
 * [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup)
 * [Onboarding Checklist](https://github.com/dondi/GRNsight/wiki/Onboarding-Checklist) for new team members
+* [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
 
 ### Instructions and Tutorials
 * [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup) 
