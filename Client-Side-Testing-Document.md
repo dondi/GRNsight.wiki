@@ -55,7 +55,7 @@ Thus, the first instruction/result pair generated from this object will be:
 3. Copy/Paste the contents of the generated `GRNsightTestingDocument.md` below.
 
 ## GRNsight Client Side Testing Overview
-Last Updated: 2022-04-25
+Last Updated: 2023-01-24
 
 | ID | Included in Testing Protocol  | GRNsight Option |  User Action | Result | 
 | ---- |  --------------- | ------ | ------- | ------ | 
@@ -1088,4 +1088,22 @@ Results:
 -  The viewport size should automatically be set to the size of the browser window
 - The graph should be allowed to extend past the viewport
 
+### Test 61
 
+Instructions:
+
+- Dropdown Menu: Edge -> Hide/Show Edge Weights - Check "Never Show Edge Weights"
+- Sidebar Menu: Edge Weight Normalization Factor - Enter a Number in the Box and Click "Set Factor" button
+- Dropdown Menu: Edge -> Edge Weight Normalization Factor - Enter a Number in the Box and Press Enter
+- Sidebar Menu: Export -› Export Data - "TO Excel"
+- Sidebar Menu: Export -> Export Image - "To Pdf"
+- Sidebar Menu: Export -> Print
+
+Results:
+
+- No edge weights should be visible.
+- The graph should reload with the new normalization factor applied to its edge weight thicknesses
+- The graph should reload with the new normalization factor applied to its edge weight thicknesses
+- An excel file with the data selected should be downloaded, and exported to your device
+- A pdf file with the graph picture should be downloaded onto device.
+- A pdf of the graph selected should be able to get printed.
