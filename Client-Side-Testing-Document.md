@@ -50,7 +50,7 @@ Thus, the first instruction/result pair generated from this object will be:
 - The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook
 
 # Generating a New Testing Document
-1. Modify the `[GRNsight-archives]Features.json` to reflect the User Actions to generate the tests for, or adding command line arguments to generate tests for specific IDs.
+1. Modify the `[GRNsight-archives]Features.json` files to reflect the User Actions to generate the tests for, or adding command line arguments to generate tests for specific IDs.
 2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 3. Copy/Paste the contents of the generated `GRNsightTestingDocument.md` below.
 
