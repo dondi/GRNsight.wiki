@@ -29,7 +29,7 @@ The JSON files should be updated when new features are added to GRNsight. Each "
   ...
 ]
 ```
-Optionally, a "conditional" may be specified, which will be appended to the end of the result sentence. For example, the node coloring functionality only exists when the input workbook contains expression data. Thus, in the , user interaction objects for node coloring include an optional property with key "conditional".
+Optionally, a "conditional" may be specified, which will be appended to the end of the result sentence. For example, the node coloring functionality only exists when the input workbook contains expression data. Thus, in the JSON files, user interaction objects for node coloring include an optional property with key "conditional".
 
 ```
     {
