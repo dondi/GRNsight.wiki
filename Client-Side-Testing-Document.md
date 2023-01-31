@@ -29,7 +29,7 @@ The JSON files should be updated when new features are added to GRNsight. Each "
   ...
 ]
 ```
-Optionally, a "conditional" may be specified, which will be appended to the end of the result sentence. For example, the node coloring functionality only exists when the input workbook contains expression data. Thus, in the JSON files, user interaction objects for node coloring include an optional property with key "conditional".
+Optionally, a "conditional" may be specified, which will be appended to the end of the result sentence. For example, the node coloring functionality only exists when the input workbook contains expression data. Thus, in the `[GRNsight-archives]Features.json`, user interaction objects for node coloring include an optional property with key "conditional".
 
 ```
     {
@@ -50,7 +50,7 @@ Thus, the first instruction/result pair generated from this object will be:
 - The top half of each node should be colored using data from the first expression dataset detected in the input workbook, if expression data sheets are present in input workbook
 
 # Generating a New Testing Document
-1. Modify the JSON files to reflect the User Actions to generate the tests for, or adding command line arguments to generate tests for specific IDs.
+1. Modify the `[GRNsight-archives]Features.json` to reflect the User Actions to generate the tests for, or adding command line arguments to generate tests for specific IDs.
 2. In the testing_script_generator folder run `node testing-script-generator.js`. This generates a markdown and pdf file containing the client side tests.
 3. Copy/Paste the contents of the generated `GRNsightTestingDocument.md` below.
 
