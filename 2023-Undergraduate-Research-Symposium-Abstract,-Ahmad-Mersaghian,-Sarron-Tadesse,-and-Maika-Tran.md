@@ -1,6 +1,6 @@
 Improved Functionality of GRNsight 6.0: a Web Application for Visualizing Gene Regulatory Network Models
 
-Ahmad R. Mersaghian, Sarron A. Tadesse, Maika Tran, John David N. Dionisio, Kam D. Dahlquist
+Ahmad R. Mersaghian, Sarron A. Tadesse, Ngan N. Tran, John David N. Dionisio, Kam D. Dahlquist
 
 Department of Computer Science, Department of Biology, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045 USA
 
