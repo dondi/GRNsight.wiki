@@ -7,7 +7,7 @@ The first step to being able to view and edit the code on this project as well a
 #### Version Notice
 As of this writing, GRNsight uses Node.js 14.21.2, but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details). 
 
-#### Steps to install temporary older version node for macOS:
+#### Steps to install temporary older version of node for macOS:
 1. Install the older version using brew: 
 
     `brew install node@version`
