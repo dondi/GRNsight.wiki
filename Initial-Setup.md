@@ -67,6 +67,8 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
            EXPRESSION_DB_PASSWORD =<password>
 
 #### Running GRNsight in Development Mode
+0. Start the database server (to be fleshed out)
+
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
        cd <GRNsight folder>
