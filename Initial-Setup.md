@@ -24,7 +24,7 @@ GRNsight may need to run on a different version of node than is used for your ot
 
      `export PATH="your path to node@version"`
 
-* _Notes_: This is a temporary set up, so whenever you close the terminal window, it will be set back to your original node version
+* _Notes: This is a temporary set up, so whenever you close the terminal window, it will be set back to your original node version_
 
 #### Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
