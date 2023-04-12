@@ -8,6 +8,7 @@ Pull Request Checklist
 - [ ] Loading file with Warning brings up warnings modal
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF, GraphML and Excel
+- [ ] Graph can be exported to PNG, SVG and PDF
 - [ ] Expression data and Additional Sheets can be exported to Excel
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
@@ -36,6 +37,8 @@ Pull Request Checklist
 - [ ] Loading file with Warning brings up warnings modal
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF, GraphML and Excel
+- [ ] Graph can be exported to PNG, SVG and PDF
+- [ ] Expression data and Additional Sheets can be exported to Excel
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
 - [ ] Viewport Size Changing works as expected (small/medium/large/fit)
