@@ -6,6 +6,7 @@ Pull Request Checklist
 - [ ] Reload works as expected
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
+- [ ] Loading a network from the database looks as expected when loaded
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF, GraphML and Excel
 - [ ] Graph can be exported to PNG, SVG and PDF
@@ -35,6 +36,7 @@ Pull Request Checklist
 - [ ] Reload works as expected
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
+- [ ] Loading a network from the database looks as expected when loaded
 - [ ] Import works for both SIF and GraphML
 - [ ] Graph can be exported to SIF, GraphML and Excel
 - [ ] Graph can be exported to PNG, SVG and PDF
