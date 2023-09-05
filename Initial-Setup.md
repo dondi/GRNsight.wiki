@@ -85,7 +85,7 @@ There are some commands that you only need to use once, but there are also comma
 
        ```
        cd <GRNsight folder>
-       npm run start-dev`
+       npm run start-dev
        ```
   - Starting the database: `pg_ctl start -D location-of-cluster`
   - Stopping the database: `pg_ctl stop -D location-of-cluster` 
