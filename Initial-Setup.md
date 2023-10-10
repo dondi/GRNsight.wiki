@@ -28,7 +28,7 @@ GRNsight may need to run on a different version of node than is used for your ot
 
 #### Specify a PATH for Windows Users
 Search "Edit the system environment variables" from the Windows taskbar. From there open environment variables and edit the Path variable. 
-Within this variable use new to add `C:\Program Files\PostgresSQL\node version\bin` and `C:\Program Files\PostgresSQL\node version\lib`
+Within this variable use new to add `C:\Program Files\PostgresSQL\{postgres_version}\bin` and `C:\Program Files\PostgresSQL\{postgres_version}\lib`
 
 #### Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
