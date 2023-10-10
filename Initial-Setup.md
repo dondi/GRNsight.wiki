@@ -78,13 +78,24 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
        cd <GRNsight folder>
        npm run start-dev
 
-   If you run into the following error run `npm install --save-dev parallelshell@3.0.1`
-        TypeError [ERR_INVALID_ARG_TYPE]: The "options.cwd" property must be of type string or an instance of Buffer or URL. Received function wrappedCwd
+   * If you run into the following error:
+     ```
+     TypeError [ERR_INVALID_ARG_TYPE]: The "options.cwd" property must be of type string or an instance of Buffer or URL. Received function wrappedCwd
+     ```
+
+     ...run this command:
+     ```
+     npm install --save-dev parallelshell@3.0.1
+     ```
    
-    If that causes the following error, delete node-options from inside the GRNsight folder and run `npm install`
-        Error: Cannot find module 'C:\Users\kdahlqui\Desktop\GRNsight\node_modules\parallelshell\index.js'
+   * If that causes the following error:
+     ```
+     Error: Cannot find module 'C:\Users\kdahlqui\Desktop\GRNsight\node_modules\parallelshell\index.js'
+     ```
+
+     ...delete _node-options_ from inside the GRNsight folder and run `npm install`
     
-    If you receive a google analytics error, delete the node-modules folder from the GRNsight folder and run `npm update`
+   * If you receive a Google Analytics error, delete the _node-modules_ folder from the GRNsight folder and run `npm update`
 
 2. In a web browser, navigate to **localhost:5001** to access the running local GRNsight application. This will provide you with a view of the current state of the GRNsight site as the code on your computer produces it.
 
