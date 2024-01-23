@@ -2,7 +2,7 @@ For each pull request, the following checklist will be filled out before merging
 
 Pull Request Checklist
 - [ ] Travis C.I. build passes
-- [ ] All four Demos look as expected when loaded
+- [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
