@@ -32,7 +32,7 @@ To copy it into the pull request, copy this:
 ````
 Pull Request Checklist
 - [ ] Travis C.I. build passes
-- [ ] All four Demos look as expected when loaded
+- [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
