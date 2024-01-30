@@ -4,5 +4,6 @@ In between major releases of the GRNsight Master, there are smaller releases of 
 * Pull request is merged into `beta` on the GitHub website
 * Resolve any conflicts (see instructions [here](https://github.com/dondi/GRNsight/wiki/Resolving-Conflicts-During-Merge))
 * Once conflicts are resolved and hotfixes are made, `git add`, `git commit`, and `git push` are used to push the updates to beta.
+* When the pending `beta` branch is final, edit _package.json_ to update its version
 * Next, the GRNsight server needs to be updated to the latest version (see instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-GRNsight-Server))
 * Edit `gh-pages` indicating new version number and revision date
