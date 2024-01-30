@@ -7,3 +7,4 @@ In between major releases of the GRNsight Master, there are smaller releases of 
 * When the pending `beta` branch is final, edit _package.json_ to update its version
 * Next, the GRNsight server needs to be updated to the latest version (see instructions [here](https://github.com/dondi/GRNsight/wiki/Updating-the-GRNsight-Server))
 * Edit `gh-pages` indicating new version number and revision date
+* Comment on our [evergreen beta issue](https://github.com/dondi/GRNsight/issues/406) so that the group can be notified of the new version
