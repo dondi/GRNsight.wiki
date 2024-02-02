@@ -60,6 +60,8 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
             1. To add a new user, in Terminal type the following (replacing <username> with your chosen username and <new-password> with your chosen password).
 
                     sudo -u postgres psql -c "CREATE ROLE <username> SUPERUSER LOGIN PASSWORD '<new-password>';"
+        - > On MacOs if you receive the error in your terminal `psql: FATAL:  role "postgres" does not exist`, then try this solution from Stack Overflow(https://stackoverflow.com/questions/15301826/psql-fatal-role-postgres-does-not-exist?page=2&tab=scoredesc#tab-top):
+          - `sudo -u postgres createuser -s postgres`
 
 2. After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
     
