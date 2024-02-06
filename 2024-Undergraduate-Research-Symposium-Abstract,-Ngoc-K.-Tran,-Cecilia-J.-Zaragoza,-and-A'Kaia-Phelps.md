@@ -1,4 +1,4 @@
-New Protein-Protein Physical Interaction Demo and Network Type AutoDetect of GRNsight 7.0: a Web Application for Visualizing Gene Regulatory Network Models
+Propagating Protein-Protein Interaction Network Support into GRNsight 7.0, a Web Application for Visualizing Gene Regulatory Network Models
 
 Ngoc K. Tran, Cecilia J. Zaragoza, A'Kaia Phelps, John David N. Dionisio, Kam D. Dahlquist
 
