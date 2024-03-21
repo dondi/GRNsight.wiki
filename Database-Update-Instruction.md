@@ -1,12 +1,10 @@
-# Database Update Instructions
-
 The database will be updated by running the scripts, and the front end will be updated, too. The front end displayed the option by querying the database source table, so there was no need to change the code in the front end. Please test in your local database before loading data to the server.
 
-## Table of Contents
+### Table of Contents
 - [Update network database locally](#update-network-database-locally)
 - [Update Network Database in Production Database](#update-network-database-in-production-database)
 
-## Update network database locally
+### Update network database locally
 
 1. Go to `database/network-database/scripts` folder
 2. Generate new network and preprocessing data by running file `generate_new_network_version.py`. For more information on how the file works, read the READ.me file in that `database/network-database` folder. Make sure to have all dependencies installed beforehand or you will recieve errors. (pip3 install intermine, tzlocal, etc. [see file for all imports]
@@ -24,7 +22,7 @@ The database will be updated by running the scripts, and the front end will be u
    ```
    python3 loader_updates.py | psql postgresql://localhost/postgres
    ```
-## Update network database in production database
+### Update network database in production database
 
 1. Connect to the database server via SSH tunnel (with authentication performed by having a known SSH key). You need to ask Dondi for database address and password. 
 
