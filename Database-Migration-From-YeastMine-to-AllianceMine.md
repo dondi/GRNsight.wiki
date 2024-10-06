@@ -1,6 +1,10 @@
-# GRNsight Migration From YeastMine to AllianceMine
-
-## Background
+# Table of Contents
+1. [Background](#Background)
+2. [Problem](#Problem)
+3. [Investigation](#Investigation)
+4. [Proposed Solution](#Proposed-Solutions)
+5. [Appendix](#Appendix)
+# Background
 GRNsight includes four primary databases:
 1. Expression database
 2. Grnsettings database
@@ -14,7 +18,7 @@ This document focuses on the **network database** and **protein-protein database
 
 Additionally, the protein-protein database includes a **protein table**. All scripts for downloading and uploading data to these databases are located in the `database` folder.
 
-## Problems
+# Problems
 
 1. **Why do we need to migrate?**
    - [YeastMine is no longer supported](https://yeastmine.yeastgenome.org/yeastmine/service), and we need to transition to AllianceMine. The service link in the sample code is currently non-functional.
@@ -30,16 +34,16 @@ Additionally, the protein-protein database includes a **protein table**. All scr
        
        TBD
 
-## Investigation 
+# Investigation 
 
-### [#1106](https://github.com/dondi/GRNsight/issues/1106) Missing genes in GRN network database
+## [#1106](https://github.com/dondi/GRNsight/issues/1106) Missing genes in GRN network database
 
 The original query approach involved retrieving a list of regulators, followed by querying the targets for each regulator. However, ERT1 was not listed as a regulator in the process. [List of regulators](https://lmu.box.com/s/9fi2ukf84ci7etqw3165plxeuv25a2tn).
 When querying the list of regulations from AllianceMine, ~15 connections showed ERT1 as a regulator. [Relevant data in Box](https://lmu.box.com/s/m28hvyx8t0brnl8710pwu9nn9kamj79n).
 
 _Need to investigate protein-protein-interactions_
 
-#### Server Database vs AllianceMine
+### Server Database vs AllianceMine
    A comparison between the server network database and the AllianceMine network:
 
    |                           | Server Database | AllianceMine |
@@ -50,13 +54,13 @@ _Need to investigate protein-protein-interactions_
 
    For further details, refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
 
-### [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene
+## [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene
 
 TBD
 
-## Proposed Solutions
+# Proposed Solutions
 
-### [#1106](https://github.com/dondi/GRNsight/issues/1106)
+## [#1106](https://github.com/dondi/GRNsight/issues/1106)
 
 **Solution 1: Query the network by requesting the list of regulations in one request.**
 
@@ -101,7 +105,7 @@ Updated query:
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/bfd5757f-f7e9-48d1-8971-f12e3ca47973">
 
 
-### AllianceMine
+## AllianceMine
 
 **Solution 1:** Manually download data from AllianceMine and process it.
 
@@ -122,7 +126,7 @@ Requires further investigation on how to automate downloading of entire tables f
    | | ❌ May violate the website’s terms of service (check AllianceMine policies).| 
    | |❌ Requires ongoing maintenance to ensure functionality. | 
 
-## Appendix
+# Appendix
 
 - **GRN Network AllianceMine Query Builder**
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/44967a6d-55ab-4ebf-99f7-1df4d54f0b69">
