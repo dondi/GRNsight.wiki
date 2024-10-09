@@ -21,7 +21,7 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 # Problems
 
 1. **Why do we need to migrate?**
-   - [YeastMine is no longer supported](https://yeastmine.yeastgenome.org/yeastmine/service), and we need to transition to AllianceMine. The service link in the sample code is currently non-functional.
+   - [YeastMine is no longer supported](https://www.yeastgenome.org/blog/yeastmine-shutting-down-july-15), and we need to transition to AllianceMine. The service link in the sample code is currently non-functional.
 
 2. **What other issues should we address while migrating?**
    1. [#1106](https://github.com/dondi/GRNsight/issues/1106) ERT1 is missing from the network database.
