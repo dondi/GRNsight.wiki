@@ -38,10 +38,12 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 
 ## [#1106](https://github.com/dondi/GRNsight/issues/1106) Missing genes in GRN network database
 
+Our short-term solution was to create a union gene table between PPI and GRN, but now we want to investigate further why our query is missing ERT1 and possibly other genes.
+
 The original query approach involved retrieving a list of regulators, followed by querying the targets for each regulator. However, ERT1 was not listed as a regulator in the process. [List of regulators](https://lmu.box.com/s/9fi2ukf84ci7etqw3165plxeuv25a2tn).
 When querying the list of regulations from AllianceMine, ~15 connections showed ERT1 as a regulator. [Relevant data in Box](https://lmu.box.com/s/m28hvyx8t0brnl8710pwu9nn9kamj79n).
 
-We would conduct a thorough investigation for all networks, genes, proteins table to see whether we are missing any data. 
+We would conduct a thorough investigation of the networks, genes, and proteins table to see whether any data is missing. 
 
 ### Networks 
 
@@ -54,7 +56,7 @@ We would conduct a thorough investigation for all networks, genes, proteins tabl
    | **Missing regulator genes**| 270             | 1            |
    | **Missing target genes**   | 44              | 6            |
 
-   For further details, refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
+   If you would like more details, please refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
 
    _Need to compare PPI_
 
@@ -105,7 +107,7 @@ First, query the list of regulations. Then, query the list of regulators. For an
    |✅ Capture more networks than querying regulators individually.          | | 
    |✅ Avoid multiple manual queries if automatic requests are not possible. | | 
 
-Initially, we query genes that have a regulation summary to ensure we are querying all regulators. However, as we discussed, we need to have all the genes, regardless whether it is a regulator or not in the gene database. Thus, we can modify it by removing the regulation summary constraint. 
+Initially, we query genes that have a regulation summary to ensure we are querying all regulators. However, as we discussed, we need to have all the genes, regardless of whether they are regulators or not, in the gene database. Thus, we can modify it by removing the regulation summary constraint. 
 
    |                           | Server Database | AllianceMine |
    |---------------------------|-----------------|--------------|
