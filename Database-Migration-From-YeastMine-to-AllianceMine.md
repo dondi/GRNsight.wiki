@@ -41,9 +41,11 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 The original query approach involved retrieving a list of regulators, followed by querying the targets for each regulator. However, ERT1 was not listed as a regulator in the process. [List of regulators](https://lmu.box.com/s/9fi2ukf84ci7etqw3165plxeuv25a2tn).
 When querying the list of regulations from AllianceMine, ~15 connections showed ERT1 as a regulator. [Relevant data in Box](https://lmu.box.com/s/m28hvyx8t0brnl8710pwu9nn9kamj79n).
 
-_Need to investigate protein-protein-interactions_
+We would conduct a thorough investigation for all networks, genes, proteins table to see whether we are missing any data. 
 
-### Server Database vs AllianceMine
+### Networks 
+
+#### Server Database vs AllianceMine for GRN
    A comparison between the server network database and the AllianceMine network:
 
    |                           | Server Database | AllianceMine |
@@ -53,6 +55,20 @@ _Need to investigate protein-protein-interactions_
    | **Missing target genes**   | 44              | 6            |
 
    For further details, refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
+
+   _Need to compare PPI_
+
+### Genes
+
+Currently, the gene tables in the server for PPI and GRN are in union. We will compare the [union gene table](https://lmu.box.com/s/wggwyjp0qzzyeup1bbkuv99mqakeougf) with the [AllianceMine gene table](https://lmu.box.com/s/9ez0r38nwqgfa7mxtvyr641rqrcrodq7). 
+
+   |                            | Server Database | AllianceMine |
+   |----------------------------|-----------------|--------------|
+   | **Total Genes**            | 7016            | 7337         |
+   | **Missing genes**          | 321             | 0            |
+   | **Empty display name**     | 0               | 1768         |
+
+After investigation, all genes present in the server database are also found in AllianceMine’s gene query. Additionally, AllianceMine includes an extra set of [321 genes](https://lmu.box.com/s/3gyzly2cwxpf05zesk2g599pwe8bm2rk). Among these extra genes, **150** do not have associated display names. Of the **7016 genes** present in the server database, [1639](https://lmu.box.com/s/32hvgl0n050lp5myehaqbnefcwqyq0if) have differing display names in AllianceMine, and within those **1639**, **1618** lack display names entirely.
 
 ## [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene
 
@@ -78,7 +94,7 @@ First, query the list of regulations. Then, query the list of regulators. For an
    |             **Pros:**     | **Cons:** |
    |---------------------------|-----------------|
    |✅ Capture all regulatory networks. |❌ Requires many queries if there are a lot of missing regulators.    | 
-   |                                   |❌ Automation may not be possible due to AllianceMine's server issues. |
+   |                                    |❌ Automation may not be possible due to AllianceMine's server issues. |
 
 **Solution 3: Modify the gene query, then query the list of regulators **
 
