@@ -21,7 +21,7 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 # Problems
 
 1. **Why do we need to migrate?**
-   - [YeastMine is no longer supported](https://www.yeastgenome.org/blog/yeastmine-shutting-down-july-15), and we need to transition to AllianceMine. The service link in the sample code is currently non-functional.
+   - [YeastMine is no longer supported](https://www.yeastgenome.org/blog/yeastmine-shutting-down-july-15), and we need to transition to AllianceMine.
 
 2. **What other issues should we address while migrating?**
    1. [#1106](https://github.com/dondi/GRNsight/issues/1106) ERT1 is missing from the network database.
@@ -43,7 +43,7 @@ Our short-term solution was to create a union gene table between PPI and GRN, bu
 The original query approach involved retrieving a list of regulators, followed by querying the targets for each regulator. However, ERT1 was not listed as a regulator in the process. [List of regulators](https://lmu.box.com/s/9fi2ukf84ci7etqw3165plxeuv25a2tn).
 When querying the list of regulations from AllianceMine, ~15 connections showed ERT1 as a regulator. [Relevant data in Box](https://lmu.box.com/s/m28hvyx8t0brnl8710pwu9nn9kamj79n).
 
-We would conduct a thorough investigation of the networks, genes, and proteins table to see whether any data is missing. 
+We would thoroughly investigate the networks, genes, and proteins table to see whether any data is missing. 
 
 ### Networks 
 
@@ -113,7 +113,6 @@ Initially, we query genes that have a regulation summary to ensure we are queryi
    |---------------------------|-----------------|--------------|
    | **Total Genes**           | 7014(GRN+PPI)   | 7743         |
 
-
 Original query:
 
 <img width="561" alt="image" src="https://github.com/user-attachments/assets/f301456d-94cb-4542-87d1-e646b166223d">
@@ -121,28 +120,6 @@ Original query:
 Updated query:
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/bfd5757f-f7e9-48d1-8971-f12e3ca47973">
-
-
-## AllianceMine
-
-**Solution 1:** Manually download data from AllianceMine and process it.
-
-Use the AllianceMine query builder to download data and write a Python script to extract relevant genes and regulators.
-
-   |             **Pros:**     | **Cons:** |
-   |---------------------------|-----------------|
-   |✅ Simple process, no need for web scraping.                       |❌ Manual download process can be error-prone and time-consuming. |
-   |✅ Predictable structure of downloaded file.          | | 
-   |✅ API changes won’t affect the process as long as the file format remains the same. | | 
-
-**Solution 2:** Automate data retrieval via web scraping.
-
-Requires further investigation on how to automate downloading of entire tables from AllianceMine.
-   |             **Pros:**     | **Cons:** |
-   |---------------------------|-----------------|
-   |✅ Prevents manual errors. |❌ Can break if the website structure changes. |
-   | | ❌ May violate the website’s terms of service (check AllianceMine policies).| 
-   | |❌ Requires ongoing maintenance to ensure functionality. | 
 
 # Appendix
 
