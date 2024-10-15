@@ -28,7 +28,7 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 
       <img width="556" alt="image" src="https://github.com/user-attachments/assets/b02a8c0a-309a-44de-897d-c828f8f50d12">
 
-        When generating the GRN network, query ERT1 raised an error: "Not found in the database." This issue can also happen to other genes.
+        When generating the GRN network, query ERT1 raised an error message: "Not found in the database." This issue can also affect other genes.
 
    2. [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene in database cause UI problems
        
@@ -58,19 +58,22 @@ We would thoroughly investigate the networks, genes, and proteins table to see w
 
    If you would like more details, please refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
 
-   _Need to compare PPI_
-
 ### Genes
 
-Currently, the gene tables in the server for PPI and GRN are in union. We will compare the [union gene table](https://lmu.box.com/s/wggwyjp0qzzyeup1bbkuv99mqakeougf) with the [AllianceMine gene table](https://lmu.box.com/s/9ez0r38nwqgfa7mxtvyr641rqrcrodq7). 
+AllianceMine provides [a list of all yeast genes](https://www.alliancegenome.org/bluegenes/alliancemine/results/ALL_Yeast_Genes), which is already given without the need to build the query builder from scratch. However, when I created the same query using the [query builder](#query-builder-for-list-of-s-cerevisiae-with-taxon-id-of-559292), I got more genes than the provided yeast genes. 
 
-   |                            | Server Database | AllianceMine |
-   |----------------------------|-----------------|--------------|
-   | **Total Genes**            | 7016            | 7337         |
-   | **Missing genes**          | 321             | 0            |
-   | **Empty display name**     | 0               | 1768         |
+![Screenshot 2024-10-14 at 8 39 11 PM](https://github.com/user-attachments/assets/df13348a-0f27-42f2-8bef-08a3ba9fae2e)
 
-After investigation, all genes present in the server database are also found in AllianceMine’s gene query. Additionally, AllianceMine includes an extra set of [321 genes](https://lmu.box.com/s/3gyzly2cwxpf05zesk2g599pwe8bm2rk). Among these extra genes, **150** do not have associated display names. Of the **7016 genes** present in the server database, [1639](https://lmu.box.com/s/32hvgl0n050lp5myehaqbnefcwqyq0if) have differing display names in AllianceMine, and within those **1639**, **1618** lack display names entirely.
+Currently, the gene tables in the server for PPI and GRN are in union. There are total of 7016 genes in the server, 7173 genes in yeast genes list and 7337 genes in the gene query by query builder. After investigation, all genes present in the server database are also found in AllianceMine’s gene query by the builder. Additionally, the query builder includes an extra set of [321 genes](https://lmu.box.com/s/3gyzly2cwxpf05zesk2g599pwe8bm2rk). Among these additional genes, **150** do not have associated display names. Of the **7016 genes** present in the server database, [1639](https://lmu.box.com/s/32hvgl0n050lp5myehaqbnefcwqyq0if) have differing display names in the query builder, and within those **1639**, **1618** lack display names entirely.
+
+**Questions: Should we add source columns to the gene table? If we add all the genes to the gene table, then it's possible to have gene without connections. Then it's harder to tell whether this gene comes from which source.**
+
+### Protein-Protein Interactions
+
+TBD
+
+### Proteins
+TBD
 
 ## [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene
 
@@ -82,7 +85,7 @@ TBD
 
 **Solution 1: Query the network by requesting the list of regulations in one request.**
 
-The AllianceMine network provides more regulatory connections than the current query. However, it’s unclear whether this is due to differences in data or the fact that YeastMine is down.
+The AllianceMine network provides more regulatory connections than the current query. However, it’s unclear whether this is due to differences in data or that YeastMine is down.
    |             **Pros:**     | **Cons:** |
    |---------------------------|-----------------|
    |✅ Query all regulatory networks in one request.                         |❌ Possibly missing some regulators. |
@@ -108,10 +111,7 @@ First, query the list of regulations. Then, query the list of regulators. For an
    |✅ Avoid multiple manual queries if automatic requests are not possible. | | 
 
 Initially, we query genes that have a regulation summary to ensure we are querying all regulators. However, as we discussed, we need to have all the genes, regardless of whether they are regulators or not, in the gene database. Thus, we can modify it by removing the regulation summary constraint. 
-
-   |                           | Server Database | AllianceMine |
-   |---------------------------|-----------------|--------------|
-   | **Total Genes**           | 7014(GRN+PPI)   | 7743         |
+Below are the gene queries
 
 Original query:
 
@@ -123,8 +123,12 @@ Updated query:
 
 # Appendix
 
-- **GRN Network AllianceMine Query Builder**
+ #### GRN Network AllianceMine Query Builder
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/44967a6d-55ab-4ebf-99f7-1df4d54f0b69">
 
-- **Regulators Query**
+ #### Regulators Query
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/543d9d03-3944-4cc7-aa02-f11b620d9e77">
+
+ #### Query Builder for List of S. cerevisiae with taxon ID of 559292
+![Screenshot 2024-10-14 at 8 52 06 PM](https://github.com/user-attachments/assets/a7b6bc74-327f-4c06-aa29-9c4f9d1d4c80)
+
