@@ -30,10 +30,6 @@ Additionally, the protein-protein database includes a **protein table**. All scr
 
         When generating the GRN network, query ERT1 raised an error message: "Not found in the database." This issue can also affect other genes.
 
-   2. [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene in database cause UI problems
-       
-       TBD
-
 # Investigation 
 
 ## [#1106](https://github.com/dondi/GRNsight/issues/1106) Missing genes in GRN network database
@@ -50,11 +46,10 @@ We would thoroughly investigate the networks, genes, and proteins table to see w
 #### Server Database vs AllianceMine for GRN
    A comparison between the server network database and the AllianceMine network:
 
-   |                           | Server Database | AllianceMine |
-   |---------------------------|-----------------|--------------|
-   | **Missing network**        | 2961            | 17           |
-   | **Missing regulator genes**| 270             | 1            |
-   | **Missing target genes**   | 44              | 6            |
+   
+![networks](https://github.com/user-attachments/assets/fba6b26d-f6d0-420c-96ea-1b7aaacaf45b)
+![regulators](https://github.com/user-attachments/assets/b55ba75f-1a6a-4d7c-862b-46093635c5fe)
+![target genes](https://github.com/user-attachments/assets/0c479eec-162a-46c9-8b32-80c41ba24e2d)
 
    If you would like more details, please refer to [this link](https://lmu.box.com/s/530m9fteatpz5670a2cq43ci9ohlfmt7).
 
@@ -68,58 +63,58 @@ Currently, the gene tables in the server for PPI and GRN are in union. There are
 
 **Questions: Should we add source columns to the gene table? If we add all the genes to the gene table, then it's possible to have gene without connections. Then it's harder to tell whether this gene comes from which source.**
 
-### Protein-Protein Interactions
+### Protein-Protein Interactions and Proteins
 
-TBD
+This is how PPI currently generated:
 
-### Proteins
-TBD
+![ppi](https://github.com/user-attachments/assets/bb749700-a771-41e2-8a3b-26f41b528a51)
 
-## [#1053](https://github.com/dondi/GRNsight/issues/1053) Missing expression data for a gene
+I created a [query](#query-builder-for-ppi) for all the PPI in one query, and here is the comparison:
 
-TBD
+![ppi interactions](https://github.com/user-attachments/assets/7b356696-9c18-469b-97a6-ca6bead5e3d3)
+
+We can see that even though some interactions are missing in the AllianceMine database, there are significantly more missing interactions in the server than in AllianceMine. Additionally, it's reasonable for AllianceMine to miss some interactions compared to the ones on the server because of the different time stamps. 
+
+I also investigated the proteins. I created a [query builder](#query-builder-for-proteins) to query all genes that have proteins.
+
+![proteins in interactions](https://github.com/user-attachments/assets/dfcb02cb-cf0c-4c2a-beb3-efebae3a310e)
+![total proteins](https://github.com/user-attachments/assets/788e8a65-1d58-4eec-983e-9becfa95cb5b)
+
+From the Venn diagram, we can see that querying all PPI at once captured all the proteins in PPI, just missing some interactions. We also see that the server is missing several proteins. 
 
 # Proposed Solutions
 
-## [#1106](https://github.com/dondi/GRNsight/issues/1106)
+## GRN
 
-**Solution 1: Query the network by requesting the list of regulations in one request.**
+**Solution 1: Instead of query regulators, query all genes, then follow original procedures.**
+![solution 2](https://github.com/user-attachments/assets/57024133-c592-407e-9460-7c22b36f1113)
 
-The AllianceMine network provides more regulatory connections than the current query. However, it’s unclear whether this is due to differences in data or that YeastMine is down.
+|             **Pros:**     | **Cons:** |
+   |---------------------------|-----------------|
+   |✅ Capture all networks|❌ Requires many queries. |
+
+But when I look further into how the networks are queried, it's the same as querying all the regulations with filtering.
+
+**Solution 2 [Preffered]: Query the network by requesting the list of regulations in one request.**
+
+![solution 1](https://github.com/user-attachments/assets/43aced6e-1d57-4d8d-a351-674cc3376c17)
+
+The AllianceMine network provides a comprehensive list of all networks. A network can be missing when we query at different times.
    |             **Pros:**     | **Cons:** |
    |---------------------------|-----------------|
-   |✅ Query all regulatory networks in one request.                         |❌ Possibly missing some regulators. |
-   |✅ Capture more networks than querying regulators individually.          | | 
-   |✅ Avoid multiple manual queries if automatic requests are not possible. | | 
+   |✅ Query all regulatory networks in one request.| |
+   |✅ Capture all genes.          | | 
 
-**Solution 2: Combine the results of the regulations query and the regulators/targets query. **
+## PPI
+**Solution: Query all genes and proteins in one query, and query all the interactions in one query**
 
-First, query the list of regulations. Then, query the list of regulators. For any missing regulators, query their targets.
-   
+![ppi new query](https://github.com/user-attachments/assets/2f1c6fa9-4c28-439c-a7be-1330727e39e7)
    |             **Pros:**     | **Cons:** |
    |---------------------------|-----------------|
-   |✅ Capture all regulatory networks. |❌ Requires many queries if there are a lot of missing regulators.    | 
-   |                                    |❌ Automation may not be possible due to AllianceMine's server issues. |
+   |✅ Reduce significant queries to the service.| |
+   |✅ Capture all proteins.          | | 
+   |✅ Capture all interactions.          | |
 
-**Solution 3: Modify the gene query, then query the list of regulators **
-
-   |             **Pros:**     | **Cons:** |
-   |---------------------------|-----------------|
-   |✅ Query all regulatory networks in one request.                         |❌ Possibly missing some regulators. |
-   |✅ Query all genes in one request (can be reuse in PPI and GRN and gene expression)           | |
-   |✅ Capture more networks than querying regulators individually.          | | 
-   |✅ Avoid multiple manual queries if automatic requests are not possible. | | 
-
-Initially, we query genes that have a regulation summary to ensure we are querying all regulators. However, as we discussed, we need to have all the genes, regardless of whether they are regulators or not, in the gene database. Thus, we can modify it by removing the regulation summary constraint. 
-Below are the gene queries
-
-Original query:
-
-<img width="561" alt="image" src="https://github.com/user-attachments/assets/f301456d-94cb-4542-87d1-e646b166223d">
-
-Updated query:
-
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/bfd5757f-f7e9-48d1-8971-f12e3ca47973">
 
 # Appendix
 
@@ -132,3 +127,8 @@ Updated query:
  #### Query Builder for List of S. cerevisiae with taxon ID of 559292
 ![Screenshot 2024-10-14 at 8 52 06 PM](https://github.com/user-attachments/assets/a7b6bc74-327f-4c06-aa29-9c4f9d1d4c80)
 
+ #### Query Builder for PPI
+![Screenshot 2024-10-15 at 1 52 36 PM](https://github.com/user-attachments/assets/46f888ef-50cf-4c3d-9854-35f21904ce23)
+
+ #### Query Builder for Proteins
+![Uploading Screenshot 2024-10-15 at 2.11.23 PM.png…]()
