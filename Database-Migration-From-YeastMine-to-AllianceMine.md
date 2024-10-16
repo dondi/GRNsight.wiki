@@ -62,6 +62,8 @@ AllianceMine provides [a list of all yeast genes](https://www.alliancegenome.org
 Currently, the gene tables in the server for PPI and GRN are in union. There are total of 7016 genes in the server, 7173 genes in yeast genes list and 7337 genes in the gene query by query builder. After investigation, all genes present in the server database are also found in AllianceMine’s gene query by the builder. Additionally, the query builder includes an extra set of [321 genes](https://lmu.box.com/s/3gyzly2cwxpf05zesk2g599pwe8bm2rk). Among these additional genes, **150** do not have associated display names. Of the **7016 genes** present in the server database, [1639](https://lmu.box.com/s/32hvgl0n050lp5myehaqbnefcwqyq0if) have differing display names in the query builder, and within those **1639**, **1618** lack display names entirely.
 
 **Questions: Should we add source columns to the gene table? If we add all the genes to the gene table, then it's possible to have gene without connections. Then it's harder to tell whether this gene comes from which source.**
+*** [KD] I'm not sure what is being asked, but I'm looking at the list of 321 genes from the query builder.
+**** Anything that has a systematic name that begins with "YSC", for example "YSC0058" represents a gene that is not in the S288c strain of yeast that the genome is based on.  We don't need to have those in our database.
 
 ### Protein-Protein Interactions and Proteins
 
