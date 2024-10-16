@@ -55,7 +55,7 @@ We would thoroughly investigate the networks, genes, and proteins table to see w
 
 ### Genes
 
-AllianceMine provides [a list of all yeast genes](https://www.alliancegenome.org/bluegenes/alliancemine/results/ALL_Yeast_Genes), which is already given without the need to build the query builder from scratch. However, when I created the same query using the [query builder](#query-builder-for-list-of-s-cerevisiae-with-taxon-id-of-559292), I got more genes than the provided yeast genes. 
+AllianceMine provides [a list of all yeast genes](https://www.alliancegenome.org/bluegenes/alliancemine/lists), which is already given without the need to build the query builder from scratch. However, when I created the same query using the [query builder](#query-builder-for-list-of-s-cerevisiae-with-taxon-id-of-559292), I got more genes than the provided yeast genes. 
 
 ![Screenshot 2024-10-14 at 8 39 11 PM](https://github.com/user-attachments/assets/df13348a-0f27-42f2-8bef-08a3ba9fae2e)
 
