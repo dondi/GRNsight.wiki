@@ -11,7 +11,7 @@ Welcome to the GRNsight wiki!
 
 ### Procedures
 * [Release Procedure (to Beta)](https://github.com/dondi/GRNsight/wiki/Releasing-to-Beta)
-* [Release Procedure (to Master)](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
+* [Release Procedure (to Main)](https://github.com/dondi/GRNsight/wiki/Release-Procedure)
 * [Google Analytics Procedures](https://github.com/dondi/GRNsight/wiki/Google-Analytics-Procedures)
 * [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 * [Resolving Conflicts During Merge](https://github.com/dondi/GRNsight/wiki/Resolving-Conflicts-During-Merge)
