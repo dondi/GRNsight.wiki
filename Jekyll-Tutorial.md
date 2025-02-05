@@ -21,7 +21,7 @@ Now to the tutorial.
 
 Homebrew is lovely and you should definitely have it. Now if you go to the homebrew site to install it, you'll notice they give you a ruby command. If you already have ruby (macs come with it standard as long as you have xcode I'm pretty sure), then you can just run the command:  
     
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/main/install)"
 
 in the terminal. If you're on a windows machine, you'll need to go through some extra steps, but we'll just assume that you're not for now.
 
