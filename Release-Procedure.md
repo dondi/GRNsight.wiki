@@ -7,12 +7,12 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] the [feature JSON files](https://github.com/dondi/GRNsight-archive/tree/main/documents/developer_documents/testing_script_generator) file should be updated
     - [ ] the new feature also needs to be added to the [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 - [ ] Test the candidate build (typically the `beta` branch)
-- [ ] Merge the branch(es) under development (typically `beta`) into `master`
+- [ ] Merge the branch(es) under development (typically `beta`) into `main`
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
-    - [ ] Perform hotfixes on `master` as needed
-- [ ] Update README.md at top-level directory of master branch, if necessary
-    - [ ] Update Travis and Coveralls badges to reference the master branch
+    - [ ] Perform hotfixes on `main` as needed
+- [ ] Update README.md at top-level directory of main branch, if necessary
+    - [ ] Update Travis and Coveralls badges to reference the main branch
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Update version numbers in _package.json_
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
@@ -20,7 +20,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release.  Note that this at least will be the ones labeled "for next release", with possible others.
 - [ ] Publish GitHub release item
 - [ ] Publish release to GRNsight home page
-    - [ ] Refresh (pull) the `master` clone on _grnsight.cs.lmu.edu_
+    - [ ] Refresh (pull) the `main` clone on _grnsight.cs.lmu.edu_
     - [ ] Update the version number and modification date on `gh-pages`
     - [ ] Update the About page with release notes (GitHub release item without issue numbers)
         - [ ] Update the browser version compatibility statement with the latest version of Chrome and Firefox for which the new GRNsight version has been tested.
@@ -30,7 +30,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
         - [ ] Link news item to the corresponding release notes in the About page
     - [ ] Update Documentation page with any new features or updates to old features
 - [ ] Increment beta version
-    - [ ] Merge released `master` with `beta`, especially if hotfixes/merges were made on `master`
+    - [ ] Merge released `main` with `beta`, especially if hotfixes/merges were made on `main`
     - [ ] Update version number and modified date on `gh-pages`
     - [ ] Update Travis and Coveralls badges to reference the beta branch
     - [ ] Refresh (pull) the `beta` clone on _grnsight.cs.lmu.edu_
