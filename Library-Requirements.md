@@ -72,4 +72,4 @@ When we are made aware of an update to these dependencies (we can proactively si
 2. Observe beta to see how well the update fares
 3. After sufficient successful use, we can update `main` accordingly and update this document
 4. If an update breaks `beta`, we update this document with a fixed version
-5. Periodically (~every 6 months) we can revisit the "capped" versions to decide what needs to be done for that version.l
+5. Periodically (~every 6 months) we can revisit the "capped" versions to decide what needs to be done for that version.
