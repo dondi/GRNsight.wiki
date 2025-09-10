@@ -5,7 +5,7 @@ The first step to being able to view and edit the code on this project as well a
 
 ### Running the Application
 #### Version Notice
-As of this writing, GRNsight uses Node.js 18.19.1, but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details). 
+As of this writing, GRNsight uses Node.js 18.19.1 (and npm version 9.2.0), but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details). 
 
 #### Steps to make a temporary switch to a different version of node for macOS:
 GRNsight may need to run on a different version of node than is used for your other projects. Follow these instructions to make a temporary switch to a different version of node.
