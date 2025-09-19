@@ -36,7 +36,7 @@ Welcome to the GRNsight wiki!
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
 * [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
 * [Independent Studies Report: Fall 2014 and Spring 2015](https://github.com/dondi/GRNsight/wiki/Independent-Studies-Report:-Fall-2014---Spring-2015)
-* [QR code](https://github.com/dondi/GRNsight/wiki/GRNsight-QR-code)
+* [GRNsight QR code](https://github.com/dondi/GRNsight/wiki/GRNsight-QR-code)
 
 ### Appendices
 * [Links & References](https://github.com/dondi/GRNsight/wiki/Links-&-References)
