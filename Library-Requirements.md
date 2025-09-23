@@ -1,9 +1,9 @@
 These requirements were last reviewed March 19, 2025 as part of issue [https://github.com/dondi/GRNsight/issues/1189](#1189). For GRNsight to run, it is safest to have exactly the versions specified.
 
-[Node.js/NPM](https://nodejs.org/) LTS v18.20.6 (Node.js) & v10.8.2 (NPM) - released on 10/24/2023 (Node.js) & released on 1/11/2024 (NPM)
+[Node.js/NPM](https://nodejs.org/) LTS v18.20.8 (Node.js) & v10.8.2 (NPM)
 * To install, go to https://nodejs.org/en/download/
 * NPM is bundled with node.js
-* Newer versions of Node.js appear to be compatible as well, with the exception of Node 17 due to a [one-time issue involving SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
+* Note that the server is running Node.js v18.19.1, but v18.20.8 is what is currently available.  Newer versions of Node.js appear to be compatible as well, with the exception of Node 17 due to a [one-time issue involving SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
 
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.24.0 - released on 3/2/2023
 * To install, use `$ npm install node-xlsx@0.24.0`
