@@ -1,4 +1,4 @@
-Improving GRNsight 7.2's database, display, and devops for gene regulatory and protein interaction visualization
+Improving GRNsight 7.2's database, display, and DevOps for gene regulatory and protein interaction visualization
 
 Ngoc K. Tran, Cecilia J. Zaragoza, A'Kaia Phelps, Amelie Dinh, Milka Zekarias, John David N. Dionisio, Kam D. Dahlquist
 
