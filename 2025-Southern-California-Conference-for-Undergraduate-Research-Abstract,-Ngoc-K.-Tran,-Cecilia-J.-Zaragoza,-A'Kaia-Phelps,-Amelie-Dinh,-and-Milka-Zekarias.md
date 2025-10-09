@@ -1,6 +1,6 @@
 GRNsight v7: a web application for visualizing gene regulatory networks and protein-protein interactions
 
-Ngoc K. Tran, Cecilia J. Zaragoza, A'Kaia Phelps, Amelie Dinh, Milka Zekarias, John David N. Dionisio, Kam D. Dahlquist
+Ngoc K. Tran, Milka Zekarias, Cecilia J. Zaragoza, A'Kaia Phelps, Amelie Dinh, John David N. Dionisio, Kam D. Dahlquist
 
 Department of Computer Science, Department of Biology, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045, USA
 
