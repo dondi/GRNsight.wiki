@@ -28,12 +28,12 @@ The database will be updated by running the scripts, and the front end will be u
 
    Usage:
    ```
-   ssh -L <ssh_tunnel_port>:<database_address>:<db_port> beta@grnsight.cs.lmu.edu
+   ssh -L <ssh_tunnel_port>:<database_address>:<db_port> beta@grnsight.lmucs.org
    ```
 
    Ex:
    ```
-   ssh -L 50000:<database_address>:5432 beta@grnsight.cs.lmu.edu
+   ssh -L 50000:<database_address>:5432 beta@grnsight.lmucs.org
    ```
 2. Open another terminal window and let the database server window open so it can connect to the database server. 
 
