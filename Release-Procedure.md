@@ -37,7 +37,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Publish to _npm_ (`npm publish`)
     - [ ] _npm_ requires all `.0`s in the semantic version
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
-    - [ ] Elixir 
+    - [ ] bio.tools registry (formerly known as Elixir) 
         - [ ] Then change hyperlink on the GRNsight Links page, if necessary
 - [ ] Get DOI for new release from Zenodo
     - [ ] Verify that the badge in README.md at top level of repo is correct
