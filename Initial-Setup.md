@@ -1,32 +1,20 @@
 ### Before You Begin
 
+These instructions assume that you already have the following installed:
+* [Git](https://github.com/git-guides/install-git)
+* Node.js
+** As of this writing, GRNsight uses Node.js 18.19.1 (and npm version 9.2.0), but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details).
+** GRNsight may need to run on a different version of node than is used for your other projects. Follow these instructions to make a temporary switch to a different version of node.
+
 ### Downloading the Files
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
     git clone https://github.com/dondi/GRNsight.git
 
 ### Running the Application
-#### Version Notice
-As of this writing, GRNsight uses Node.js 18.19.1 (and npm version 9.2.0), but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details). 
+ 
 
-#### Steps to make a temporary switch to a different version of node for macOS:
-GRNsight may need to run on a different version of node than is used for your other projects. Follow these instructions to make a temporary switch to a different version of node.
 
-1. Install the older version using brew: 
-
-    `brew install node@version`
-
-2. After the installation, check your terminal at the end, and find this line `If you need to have node@version first in your PATH, run:`, then copy the echo path
-
-    `echo 'path to copy' >> ~/.zshrc`
-
-3. Save the command somewhere that whenever you need to change the version, you can use this command. 
-
-4. Run that command 
-
-     `export PATH="your path to node@version"`
-
-* _Notes: This is a temporary set up, so whenever you close the terminal window, it will be set back to your original node version_
 
 #### Specify a PATH for Windows Users
 Search "Edit the system environment variables" from the Windows taskbar. From there open environment variables and edit the Path variable. 
