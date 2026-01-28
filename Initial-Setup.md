@@ -18,13 +18,6 @@ The first step to being able to view and edit the code on this project as well a
 
 ### Running the Application
  
-
-
-
-#### Specify a PATH for Windows Users
-Search "Edit the system environment variables" from the Windows taskbar. From there open environment variables and edit the Path variable. 
-Within this variable use new to add `C:\Program Files\PostgresSQL\{postgres_version}\bin` and `C:\Program Files\PostgresSQL\{postgres_version}\lib`
-
 #### Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
 
