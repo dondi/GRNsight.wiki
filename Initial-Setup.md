@@ -1,3 +1,5 @@
+### Before You Begin
+
 ### Downloading the Files
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
