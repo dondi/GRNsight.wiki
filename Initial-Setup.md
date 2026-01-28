@@ -8,9 +8,10 @@ These instructions assume that you already have the following installed:
     - To install, go to https://nodejs.org/en/download/
     - NPM is bundled with node.js
     - GRNsight may need to run on a different version of node than is used for your other projects. Follow [these instructions](https://github.com/dondi/GRNsight/wiki/Temporary-switch-to-a-different-version-of-node-for-macOS) to make a temporary switch to a different version of node.
-- PostgreSQL, version?
+- [PostgreSQL](https://www.postgresql.org/download/)
+    - As of this writing, the GRNsight server uses PostgreSQL v16.8, but higher versions should work.
 
-### Downloading the Files
+### Cloning the Repository
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
     git clone https://github.com/dondi/GRNsight.git
