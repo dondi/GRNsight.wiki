@@ -3,7 +3,7 @@
 These instructions assume that you already have the following installed:
 - [Git](https://github.com/git-guides/install-git)
 - [Node.js/NPM](https://nodejs.org/) LTS v18.20.8 (Node.js) & v10.8.2 (NPM)
-    - As of this writing, GRNsight uses Node.js 18.19.1 (and npm version 9.2.0), but it also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). The following instructions assume you have Node.js installed (see [Library Requirements page](https://github.com/dondi/GRNsight/wiki/Library-Requirements) for download details).
+    - As of this writing, GRNsight uses Node.js 18.19.1 (and npm version 9.2.0), but v18.20.8 is what is currently available. GRnsight also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
     - To install, go to https://nodejs.org/en/download/
     - NPM is bundled with node.js
     - GRNsight may need to run on a different version of node than is used for your other projects. Follow [these instructions](https://github.com/dondi/GRNsight/wiki/Temporary-switch-to-a-different-version-of-node-for-macOS) to make a temporary switch to a different version of node.
