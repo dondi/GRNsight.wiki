@@ -5,6 +5,8 @@ These requirements were last reviewed March 19, 2025 as part of issue [https://g
 * NPM is bundled with node.js
 * Note that the server is running Node.js v18.19.1, but v18.20.8 is what is currently available.  Newer versions of Node.js appear to be compatible as well, with the exception of Node 17 due to a [one-time issue involving SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
 
+_Note that when you run_ `npm install` _as part of the [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#running-the-application), these packages will load automatically._
+
 [Node-xlsx](https://github.com/mgcrea/node-xlsx) v0.24.0 - released on 3/2/2023
 * To install, use `$ npm install node-xlsx@0.24.0`
 
