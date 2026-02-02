@@ -1,6 +1,6 @@
 A Modernized Framework for GRNsight, a Web Application for Visualizing Gene Regulatory and Protein-Protein Interaction Network Models
 
-Cecilia J. Zaragoza, Ngoc K. Tran, Amelie Dinh, Milka Zekarias, John David N. Dionisio, Kam D. Dahlquist
+Cecilia J. Zaragoza, Ngoc K. Tran, John David N. Dionisio, Kam D. Dahlquist
 
 Department of Computer Science, Department of Biology, Loyola Marymount University, 1 LMU Drive, Los Angeles, CA 90045, USA
 
