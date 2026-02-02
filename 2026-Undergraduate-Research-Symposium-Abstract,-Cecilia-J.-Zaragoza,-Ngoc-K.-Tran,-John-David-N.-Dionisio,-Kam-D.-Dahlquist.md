@@ -8,4 +8,4 @@ GRNsight is an open-source web application for visualizing models of gene regula
 
 GRNsight has been migrated from Express JS to a React Vite front-end with Grommet UI styling to increase future code maintainability. Improved state management across the web application and the separation of code into reusable components result in increased code maintainability. By combining a durable data backend with a modernized, responsive frontend, GRNsight provides a performant and maintainable framework that allows biologists to gain deeper insights into complex molecular systems. GRNsight React is available at [https://dondi.github.io/GRNsight/react-thesis-4081](https://dondi.github.io/GRNsight/react-thesis-4081).
 
-Word Count: 249
+Word Count: 212
