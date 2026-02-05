@@ -37,7 +37,7 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 #### Database setup
 1. In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
 
-    1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
+    1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
         * [OPTION 1]: Adding a password to default user postgres
 
             1. To edit the default user postgres, in Terminal type the following (replacing <new-password> with your chosen password).
