@@ -58,8 +58,8 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 
    2. Inside the `.env` file add the following lines, replacing the <password> and <user> with the requested information.
 
-           EXPRESSION_DB_USERNAME=<user>
-           EXPRESSION_DB_PASSWORD=<password>
+           DB_USERNAME=<user>
+           DB_PASSWORD=<password>
 
 #### Running GRNsight in Development Mode
 0. Start the database server (to be fleshed out)
