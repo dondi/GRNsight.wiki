@@ -7,6 +7,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] the [feature JSON files](https://github.com/dondi/GRNsight-archive/tree/main/documents/developer_documents/testing_script_generator) file should be updated
     - [ ] the new feature also needs to be added to the [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 - [ ] Test the candidate build (typically the `beta` branch)
+    - [ ] Ensure that the Coveralls badge references the main branch
 - [ ] Merge the branch(es) under development (typically `beta`) into `main`
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
@@ -33,6 +34,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
 - [ ] Increment beta version
     - [ ] Merge released `main` with `beta`, especially if hotfixes/merges were made on `main`
     - [ ] Update version number and modified date on `gh-pages`
+    - [ ] Ensure that the Coveralls badge references the beta branch
     - [ ] Refresh (pull) the `beta` clone on _grnsight.lmucs.org_
 - [ ] Publish to _npm_ (`npm publish`)
     - [ ] _npm_ requires all `.0`s in the semantic version
