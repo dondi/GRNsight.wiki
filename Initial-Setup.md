@@ -1,7 +1,8 @@
 ### Before You Begin
 
 These instructions assume that you already have the following installed:
-- A code editor such as [Visual Studio Code](https://code.visualstudio.com/download)
+- A code editor such as [Visual Studio Code (VS Code)](https://code.visualstudio.com/download)
+  - Note that GRNsight uses [Prettier](https://prettier.io/) for code formatting.  Prettier can be installed as an extension from inside VS Code.  Once it is installed, go to File > Preferences > Settings > Editor: Default Formatter and select Prettier from the dropdown menu.  The GRNsight code formatting conventions are stored in the GitHub repository. Code formatting can be invoked manually in VS Code by pressing `Alt-Shift-F` or you can have it format automatically by going to File > Preferences > Settings and checking the box for Editor: Format on Save.
 - [Git](https://github.com/git-guides/install-git)
 - [Node.js/NPM](https://nodejs.org/) LTS v18.20.8 (Node.js) & v10.8.2 (NPM)
     - As of this writing, the GRNsight server uses Node.js 18.19.1 (and npm version 9.2.0), but v18.20.8 is what is currently available. GRnsight also runs on recent versions _except_ Node 17 due to a [one-time issue regarding SSL](https://stackoverflow.com/a/69789658). Changing to Node 16 and below or Node 18 or above addresses this.
