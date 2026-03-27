@@ -4,13 +4,15 @@ Pull Request Checklist
 - [ ] Travis C.I. build passes
 - [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
+- [ ] Load an Excel file (GRN and PPI)
+- [ ] Load a SIF file (GRN and PPI)
+- [ ] Load a GraphML file (GRN)
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
-- [ ] Loading a network from the database looks as expected when loaded
-- [ ] Import works for both SIF and GraphML
-- [ ] Graph can be exported to SIF, GraphML and Excel
-- [ ] Graph can be exported to PNG, SVG and PDF
-- [ ] Expression data and Additional Sheets can be exported to Excel
+- [ ] Loading a network from the database looks as expected when loaded (GRN and PPI)
+- [ ] Network can be exported to SIF (GRN and PPI) and GraphML (GRN-only)
+- [ ] Network, Expression data, and Additional Sheets can be exported to Excel
+- [ ] Image can be exported to PNG, SVG and PDF
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
 - [ ] Viewport Size Changing works as expected (small/medium/large/fit)
@@ -26,7 +28,7 @@ Pull Request Checklist
 - [ ] Checking Show Gray Edges as Dashed works as expected (check/uncheck)
 - [ ] D-pad left/right/top/bottom/center works as expected
 - [ ] Zoom slider changes number and has effect on graph (viewport and menu)
-- [ ] Right click on a node opens gene page, page is populated with correct data
+- [ ] Right click on a node opens gene page, page is populated with correct data (currently broken, though)
 
 To copy it into the pull request, copy this:
 ````
@@ -34,13 +36,15 @@ Pull Request Checklist
 - [ ] Travis C.I. build passes
 - [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
+- [ ] Load an Excel file (GRN and PPI)
+- [ ] Load a SIF file (GRN and PPI)
+- [ ] Load a GraphML file (GRN)
 - [ ] Loading file with Error brings up error modal, and it looks as expected
 - [ ] Loading file with Warning brings up warnings modal
-- [ ] Loading a network from the database looks as expected when loaded
-- [ ] Import works for both SIF and GraphML
-- [ ] Graph can be exported to SIF, GraphML and Excel
-- [ ] Graph can be exported to PNG, SVG and PDF
-- [ ] Expression data and Additional Sheets can be exported to Excel
+- [ ] Loading a network from the database looks as expected when loaded (GRN and PPI)
+- [ ] Network can be exported to SIF (GRN and PPI) and GraphML (GRN-only)
+- [ ] Network, Expression data, and Additional Sheets can be exported to Excel
+- [ ] Image can be exported to PNG, SVG and PDF
 - [ ] Print works as expected
 - [ ] Restrict graph to viewport works as expected (check/uncheck)
 - [ ] Viewport Size Changing works as expected (small/medium/large/fit)
@@ -56,6 +60,5 @@ Pull Request Checklist
 - [ ] Checking Show Gray Edges as Dashed works as expected (check/uncheck)
 - [ ] D-pad left/right/top/bottom/center works as expected
 - [ ] Zoom slider changes number and has effect on graph (viewport and menu)
-- [ ] Right click on a node opens gene page, page is populated with correct data
-
+- [ ] Right click on a node opens gene page, page is populated with correct data (currently broken, though)
 ````
