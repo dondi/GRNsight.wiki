@@ -47,6 +47,7 @@ Welcome to the GRNsight wiki!
 * [Links & References](https://github.com/dondi/GRNsight/wiki/Links-&-References)
 * [Style Guide](https://github.com/dondi/GRNsight/wiki/Style-Guide)
 * [GRNsight's Embedding and Web Service Approach](https://github.com/dondi/GRNsight/wiki/GRNsight's-Embedding-and-Web-Service-Approach)
+* [Gene Page Web API Sources](https://github.com/dondi/GRNsight/wiki/Gene-Page-Web-API-Sources)
 * [Gene Page Web API Guide](https://github.com/dondi/GRNsight/wiki/Gene-Page-Web-API-Guide)
 
 ### Github Actions
