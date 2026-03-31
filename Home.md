@@ -30,7 +30,7 @@ Welcome to the GRNsight wiki!
 * [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document)
 
 ### Troubleshooting
-* [Problems With NPM](https://github.com/dondi/GRNsight/wiki/NPM-Clean-House-Procedure)
+* [Problems With NPM: NPM Clean House Procedure](https://github.com/dondi/GRNsight/wiki/NPM-Clean-House-Procedure)
 
 ### Abstracts and Documents
 * See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
