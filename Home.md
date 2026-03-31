@@ -29,6 +29,11 @@ Welcome to the GRNsight wiki!
 * [Error Sort](https://github.com/dondi/GRNsight/wiki/Error-Sort)
 * [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document)
 
+### Database Documents
+* [Preparing Data for Entry into Expression Database](https://github.com/dondi/GRNsight/wiki/Preparing-Data-for-Entry-into-Expression-Database)
+* [Database Migration from YeastMine to AllianceMine](https://github.com/dondi/GRNsight/wiki/Database-Migration-From-YeastMine-to-AllianceMine)
+* [Database Update Instructions](https://github.com/dondi/GRNsight/wiki/Database-Update-Instructions)
+
 ### Troubleshooting
 * [Problems With NPM: NPM Clean House Procedure](https://github.com/dondi/GRNsight/wiki/NPM-Clean-House-Procedure)
 
@@ -41,8 +46,6 @@ Welcome to the GRNsight wiki!
 ### Appendices
 * [Links & References](https://github.com/dondi/GRNsight/wiki/Links-&-References)
 * [Style Guide](https://github.com/dondi/GRNsight/wiki/Style-Guide)
-* [Database Migration from YeastMine to AllianceMine](https://github.com/dondi/GRNsight/wiki/Database-Migration-From-YeastMine-to-AllianceMine)
-* [Database Update Instructions](https://github.com/dondi/GRNsight/wiki/Database-Update-Instructions)
 * [GRNsight's Embedding and Web Service Approach](https://github.com/dondi/GRNsight/wiki/GRNsight's-Embedding-and-Web-Service-Approach)
 
 ### Github Actions
