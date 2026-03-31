@@ -28,6 +28,7 @@ Welcome to the GRNsight wiki!
 * [Warnings Glossary](https://github.com/dondi/GRNsight/wiki/Warnings-Glossary)
 * [Error Sort](https://github.com/dondi/GRNsight/wiki/Error-Sort)
 * [Client Side Testing Document](https://github.com/dondi/GRNsight/wiki/Client-Side-Testing-Document)
+* [Updating the Automatic Client-Side Test Generator](https://github.com/dondi/GRNsight/wiki/Updating-the-Automatic-Client-Side-Test-Generator)
 
 ### Database Documents
 * [Preparing Data for Entry into Expression Database](https://github.com/dondi/GRNsight/wiki/Preparing-Data-for-Entry-into-Expression-Database)
@@ -37,11 +38,8 @@ Welcome to the GRNsight wiki!
 ### Troubleshooting
 * [Problems With NPM: NPM Clean House Procedure](https://github.com/dondi/GRNsight/wiki/NPM-Clean-House-Procedure)
 
-### Abstracts and Documents
-* See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
-* [LMU Summer Undergraduate Research Program 2015 Abstract](https://github.com/dondi/GRNsight/wiki/SURP-2015-Abstract)
-* [Independent Studies Report: Fall 2014 and Spring 2015](https://github.com/dondi/GRNsight/wiki/Independent-Studies-Report:-Fall-2014---Spring-2015)
-* [GRNsight QR code](https://github.com/dondi/GRNsight/wiki/GRNsight-QR-code)
+### Github Actions
+* [Migrating from Travis CI to GitHub Actions](https://github.com/dondi/GRNsight/wiki/Migrating-from-Travis-CI-to-GitHub-Actions)
 
 ### Appendices
 * [Links & References](https://github.com/dondi/GRNsight/wiki/Links-&-References)
@@ -49,6 +47,8 @@ Welcome to the GRNsight wiki!
 * [GRNsight's Embedding and Web Service Approach](https://github.com/dondi/GRNsight/wiki/GRNsight's-Embedding-and-Web-Service-Approach)
 * [Gene Page Web API Sources](https://github.com/dondi/GRNsight/wiki/Gene-Page-Web-API-Sources)
 * [Gene Page Web API Guide](https://github.com/dondi/GRNsight/wiki/Gene-Page-Web-API-Guide)
+* [GRNsight QR code](https://github.com/dondi/GRNsight/wiki/GRNsight-QR-code)
 
-### Github Actions
-* [Migrating from Travis CI to GitHub Actions](https://github.com/dondi/GRNsight/wiki/Migrating-from-Travis-CI-to-GitHub-Actions)
+### Abstracts
+* See our presented abstracts on the [GRNsight Publications page.](http://dondi.github.io/GRNsight/publications.html) 
+* [Independent Studies Report: Fall 2014 and Spring 2015](https://github.com/dondi/GRNsight/wiki/Independent-Studies-Report:-Fall-2014---Spring-2015)
