@@ -42,6 +42,7 @@ Welcome to the GRNsight wiki!
 * [Links & References](https://github.com/dondi/GRNsight/wiki/Links-&-References)
 * [Style Guide](https://github.com/dondi/GRNsight/wiki/Style-Guide)
 * [Database Migration from YeastMine to AllianceMine](https://github.com/dondi/GRNsight/wiki/Database-Migration-From-YeastMine-to-AllianceMine)
+* [Database Update Instructions](https://github.com/dondi/GRNsight/wiki/Database-Update-Instructions)
 
 ### Github Actions
 * [Migrating from Travis CI to GitHub Actions](https://github.com/dondi/GRNsight/wiki/Migrating-from-Travis-CI-to-GitHub-Actions)
