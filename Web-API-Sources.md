@@ -21,7 +21,7 @@
 
 ### Interaction
 
-##Physical Interactions
+## Physical Interactions
 * Total Interactions: SGD
 * Affinity Capture MS: SGD
 * Affinity Capture RNA: SGD
