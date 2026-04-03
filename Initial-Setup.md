@@ -100,14 +100,15 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 * _Compatibility note:_ On recent versions of macOS, a service called “AirPlay Receiver” has been added which happens to use port 5000, the same port used by the GRNsight local dev server. As such, in order to allow the local dev server to run, “AirPlay Receiver” needs to be disabled in System Preferences > Sharing while GRNsight development is taking place
 
 #### Reuse Commands 
-There are some commands that you only need to use once, but there are also commands that you have to use it every time you run it. 
-  - Change the version of npm: `export PATH="your path to node@version"`
-  - Running GRNsight in developed mode
+There are some commands that you only need to use once during the initial setup process, but there are also commands that you have to use every time you run GRNsight from code. 
+  - (If necessary) change the version of npm: `export PATH="your path to node@version"`
+  - Running GRNsight in developer mode
 
        ```
        cd <GRNsight folder>
        npm run start-dev
        ```
   - Starting the database: `pg_ctl start -D location-of-cluster`
-  - Stopping the database: `pg_ctl stop -D location-of-cluster` 
+  - Stopping the database: `pg_ctl stop -D location-of-cluster`
+    - _Note that if you have it set up to start the database server automatically, you will not need to start/stop the database._ 
 
