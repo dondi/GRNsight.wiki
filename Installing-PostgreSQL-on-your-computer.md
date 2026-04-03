@@ -113,13 +113,13 @@
         After killing the process, try starting again.
 
 7. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
-        * [OPTION 1]: Adding a password to default user postgres
+    * [OPTION 1]: Adding a password to default user postgres
 
             1. To edit the default user postgres, in Terminal type the following (replacing <new-password> with your chosen password).
 
                     sudo -u postgres psql -c "ALTER USER postgres PASSWORD '<new-password>';"
 
-        * [OPTION 2]: Creating a new user with a password
+     * [OPTION 2]: Creating a new user with a password
 
             1. To add a new user, in Terminal type the following (replacing <username> with your chosen username and <new-password> with your chosen password).
 
