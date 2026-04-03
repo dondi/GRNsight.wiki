@@ -1,8 +1,4 @@
-## Setting up a local PostgreSQL GRNsight Database
-
-### Installing PostgreSQL on your computer
-
-#### macOS Users (Recommended: Homebrew)
+## macOS Users (Recommended: Homebrew)
 
 1. **Install PostgreSQL**
 
@@ -116,7 +112,7 @@
 
         After killing the process, try starting again.
 
-#### Windows Users
+## Windows Users
 
 1. **Install**
 
@@ -166,7 +162,7 @@
     SELECT version();
     ```
 
-#### Linux Users
+## Linux Users
 
 - The MacOS and Windows instructions will _probably_ not work for you. You can try at your own risk to check.
 - Linux users can try these [instructions](https://www.geeksforgeeks.org/install-postgresql-on-linux/) and that should work for you (...maybe...). If it doesn't try googling instructions with your specific operating system. Sorry!
