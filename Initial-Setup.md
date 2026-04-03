@@ -42,7 +42,25 @@ When running GRNsight on platforms other than macOS, you may see this error:
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
 ### 4. Database setup
-1. In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
+In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. 
+
+0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on this page.
+    - Install PostgreSQL
+    - Add it to your PATH
+    - Make sure that you have/add the password for the default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
+    - Manually start the server or configure your system to start it automatically.
+
+1. Setup the Database Schema
+
+2. Install Python Dependencies
+
+3. Populate Data into the Database
+    1. Expression Database
+    2. Network Database
+
+4. Configure environment variables (create .env file)
+
+Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
 
     1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
         * [OPTION 1]: Adding a password to default user postgres
