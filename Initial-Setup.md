@@ -62,20 +62,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
 
 Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
 
-    1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
-        * [OPTION 1]: Adding a password to default user postgres
 
-            1. To edit the default user postgres, in Terminal type the following (replacing <new-password> with your chosen password).
-
-                    sudo -u postgres psql -c "ALTER USER postgres PASSWORD '<new-password>';"
-
-        * [OPTION 2]: Creating a new user with a password
-
-            1. To add a new user, in Terminal type the following (replacing <username> with your chosen username and <new-password> with your chosen password).
-
-                    sudo -u postgres psql -c "CREATE ROLE <username> SUPERUSER LOGIN PASSWORD '<new-password>';"
-        - > On MacOs if you receive the error in your terminal `psql: FATAL:  role "postgres" does not exist`, then try this solution from Stack Overflow(https://stackoverflow.com/questions/15301826/psql-fatal-role-postgres-does-not-exist?page=2&tab=scoredesc#tab-top):
-          - `sudo -u postgres createuser -s postgres`
 
 2. After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
     
