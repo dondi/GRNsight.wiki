@@ -69,7 +69,9 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
            DB_PASSWORD=<password>
 
 ### 5. Running GRNsight in Development Mode
-0. If you are not configured to start the database server automatically, you will need to start it manually: `pg_ctl start -D location-of-cluster`
+0. If you are not configured to start the database server automatically, you will need to start it manually: 
+
+       pg_ctl start -D location-of-cluster
 
 1. Navigate to the GRNsight directory and enter the following in Terminal
 
