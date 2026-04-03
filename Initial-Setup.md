@@ -1,3 +1,10 @@
+There are multiple steps to setting up your development environment to work on the GRNsight project.
+1. Before you begin
+2. Cloning the repository
+3. Dependency installation
+4. Database setup
+5. Running GRNsight in development mode
+
 ### Before You Begin
 
 These instructions assume that you already have the following installed:
