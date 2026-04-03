@@ -1,5 +1,5 @@
 # Schema Overview
-The full database schema can be viewed [here](https://github.com/dondi/GRNsight/blob/master/documents/SDF/CMSI_402/spring_2020/Alexia%20Filler/Expression%20Database%20Schema.pdf).
+The full database schema can be viewed [here](https://github.com/dondi/GRNsight-archive/blob/main/documents/SDF/CMSI_402/spring_2020/Alexia%20Filler/Expression%20Database%20Schema.pdf).
 
 ## Processing Data for Database
 The following image shows the general flow of how data was converted from the format provided by Dr. Dahlquist's Biological Databases class into the format used in the expression database:
