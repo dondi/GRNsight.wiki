@@ -3,7 +3,7 @@ There are multiple steps to setting up your development environment to work on t
 2. [Cloning the repository](https://github.com/dondi/GRNsight/wiki/Initial-Setup#2-cloning-the-repository)
 3. [Dependency installation](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-dependency-installation)
 4. [Database setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-database-setup)
-5. Running GRNsight in development mode
+5. [Running GRNsight in development mode](https://github.com/dondi/GRNsight/wiki/Initial-Setup#5-running-grnsight-in-development-mode)
 
 ### 1. Before You Begin
 
