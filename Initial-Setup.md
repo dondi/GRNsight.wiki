@@ -44,7 +44,7 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 ### 4. Database setup
 In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. 
 
-0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on [this page[(https://github.com/dondi/GRNsight/wiki/Installing-PostgreSQL-on-your-computer).
+0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on [this page](https://github.com/dondi/GRNsight/wiki/Installing-PostgreSQL-on-your-computer).
     - Install PostgreSQL.
     - Make sure that you can invoke Postgres commands on the command line.
     - Make sure that you have/add the password for the default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
