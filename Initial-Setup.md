@@ -20,14 +20,14 @@ These instructions assume that you already have the following installed:
     - As of this writing, the GRNsight server uses PostgreSQL v16.8, but more recent versions should work.
 - [Python](https://www.python.org/downloads/) is required for the loading scripts used to load data into the database
 
-### Cloning the Repository
+### 2. Cloning the Repository
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
     git clone https://github.com/dondi/GRNsight.git
 
-### Running the Application
+### 3. Running the Application
  
-#### Dependency Installation
+#### 4. Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
 
 Navigate to the directory that contains the GRNsight project (substitute `<GRNsight folder>` accordingly in the commands below) and install the project’s dependencies.
