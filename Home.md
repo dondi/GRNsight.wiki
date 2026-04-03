@@ -1,4 +1,6 @@
-Welcome to the GRNsight wiki!
+** Welcome to the GRNsight wiki! **
+_This wiki is targeted towards developers.  If you want information targeted towards using GRNsight, please see our [Documentation](https://dondi.github.io/GRNsight/documentation.html) page._
+
 ### First Steps for Developers
 * [Onboarding Checklist](https://github.com/dondi/GRNsight/wiki/Onboarding-Checklist) for new team members
 * [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup)
