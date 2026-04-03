@@ -5,7 +5,6 @@ This wiki provides information for developers.  If you want information about _u
 ### First Steps for Developers
 * [Onboarding Checklist](https://github.com/dondi/GRNsight/wiki/Onboarding-Checklist) for new team members
 * [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup)
-* [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
 
 ### Instructions and Tutorials
 * [Server Setup](https://github.com/dondi/GRNsight/wiki/Server-Setup) 
