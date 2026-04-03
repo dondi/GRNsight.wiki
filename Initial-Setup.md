@@ -41,7 +41,7 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-### 4. Database setup
+### 4. Database setup <!--Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).-->
 In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. 
 
 0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on [this page](https://github.com/dondi/GRNsight/wiki/Installing-PostgreSQL-on-your-computer).
@@ -58,13 +58,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
     1. Expression Database
     2. Network Database
 
-4. Configure environment variables (create .env file)
-
-Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
-
-
-
-2. After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
+4. Configure environment variables.  After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
     
    1. Navigate to the top-level GRNsight directory and create a file named `.env`.
 
