@@ -24,10 +24,8 @@ These instructions assume that you already have the following installed:
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
     git clone https://github.com/dondi/GRNsight.git
-
-### 3. Running the Application
  
-#### 4. Dependency Installation
+### 3. Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
 
 Navigate to the directory that contains the GRNsight project (substitute `<GRNsight folder>` accordingly in the commands below) and install the project’s dependencies.
@@ -42,7 +40,7 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-#### Database setup
+### 4. Database setup
 1. In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).
 
     1. After installing your local database, you will want to either add a password to your default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
@@ -69,7 +67,7 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
            DB_USERNAME=<user>
            DB_PASSWORD=<password>
 
-#### Running GRNsight in Development Mode
+### 5. Running GRNsight in Development Mode
 0. Start the database server (to be fleshed out)
 
 1. Navigate to the GRNsight directory and enter the following in Terminal
@@ -100,7 +98,7 @@ As stated by the warning, this is an _optional_ dependency, and thus is not an i
 
 * _Compatibility note:_ On recent versions of macOS, a service called “AirPlay Receiver” has been added which happens to use port 5000, the same port used by the GRNsight local dev server. As such, in order to allow the local dev server to run, “AirPlay Receiver” needs to be disabled in System Preferences > Sharing while GRNsight development is taking place
 
-### Reuse Commands 
+#### Reuse Commands 
 There are some commands that you only need to use once, but there are also commands that you have to use it every time you run it. 
   - Change the version of npm: `export PATH="your path to node@version"`
   - Running GRNsight in developed mode
