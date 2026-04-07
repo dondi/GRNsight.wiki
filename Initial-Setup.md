@@ -5,7 +5,7 @@ There are multiple steps to setting up your development environment to work on t
 4. [Database setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-database-setup)
 5. [Running GRNsight in development mode](https://github.com/dondi/GRNsight/wiki/Initial-Setup#5-running-grnsight-in-development-mode)
 
-### 1. Before You Begin
+### 0. Before You Begin
 
 These instructions assume that you already have the following installed:
 - A code editor such as [Visual Studio Code (VS Code)](https://code.visualstudio.com/download)
@@ -18,15 +18,15 @@ These instructions assume that you already have the following installed:
     - NPM is bundled with node.js
     - GRNsight may need to run on a different version of node than is used for your other projects. Follow [these instructions](https://github.com/dondi/GRNsight/wiki/Temporary-switch-to-a-different-version-of-node-for-macOS) to make a temporary switch to a different version of node.
 - [PostgreSQL](https://www.postgresql.org/download/)
-    - As of this writing, the GRNsight server uses PostgreSQL v16.8, but more recent versions should work. There are more detailed instructions for installing PostgreSQL and setting up the GRNsight database in [section 4](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-database-setup).
+    - As of this writing, the GRNsight server uses PostgreSQL v16.8, but more recent versions should work. There are more detailed instructions for installing PostgreSQL and setting up the GRNsight database in [section 3](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-database-setup).
 - [Python](https://www.python.org/downloads/) is required for the loading scripts used to load data into the database.
 
-### 2. Cloning the Repository
+### 1. Cloning the Repository
 The first step to being able to view and edit the code on this project as well as run the application is to clone this repository, either by downloading the zip of the files or by using the following git command in your command line:
 
     git clone https://github.com/dondi/GRNsight.git
  
-### 3. Dependency Installation
+### 2. Dependency Installation
 Before running the applications for the first time, you must first install the dependencies using `npm`.
 
 Navigate to the directory that contains the GRNsight project (substitute `<GRNsight folder>` accordingly in the commands below) and install the project’s dependencies.
@@ -41,7 +41,7 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-### 4. Database setup <!--Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).-->
+### 3. Database setup <!--Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).-->
 In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. 
 
 0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on [this page](https://github.com/dondi/GRNsight/wiki/Installing-PostgreSQL-on-your-computer).
@@ -67,7 +67,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
            DB_USERNAME=<user>
            DB_PASSWORD=<password>
 
-### 5. Running GRNsight in Development Mode
+### 4. Running GRNsight in Development Mode
 0. If you are not configured to start the database server automatically, you will need to start it manually: 
 
        pg_ctl start -D location-of-cluster
