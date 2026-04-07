@@ -1,4 +1,4 @@
-These are instructions for installing PostgreSQL on your computer as part of the [Database Setup step](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-database-setup) of the [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup) for GRNsight.
+These are instructions for installing PostgreSQL on your computer as part of the [Database Setup step](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-database-setup) of the [Initial Setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup) for GRNsight.
 
 ## macOS Users (Recommended: Homebrew)
 
