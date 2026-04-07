@@ -3,7 +3,7 @@ There are multiple steps to setting up your development environment to work on t
 0. [Before you begin](https://github.com/dondi/GRNsight/wiki/Initial-Setup#0-before-you-begin)
 1. [Cloning the repository](https://github.com/dondi/GRNsight/wiki/Initial-Setup#1-cloning-the-repository)
 2. [Dependency installation](https://github.com/dondi/GRNsight/wiki/Initial-Setup#2-dependency-installation)
-3. [Database setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-database-setup-)
+3. [Database setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-database-setup)
 4. [Running GRNsight in development mode](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-running-grnsight-in-development-mode)
 
 ### 0. Before You Begin
@@ -42,7 +42,7 @@ When running GRNsight on platforms other than macOS, you may see this error:
 
 As stated by the warning, this is an _optional_ dependency, and thus is not an issue when running GRNsight.
 
-### 3. Database setup <!--Instructions are [located here](https://github.com/dondi/GRNsight/blob/main/database/README.md).-->
+### 3. Database setup
 In order to run the local GRNsight application, you need to set up a local copy of the GRNsight database. 
 
 0. Before you get to the GRNsight-specific steps, you need to do the following, which is discussed in more detail on [this page](https://github.com/dondi/GRNsight/wiki/Installing-PostgreSQL-on-your-computer).
