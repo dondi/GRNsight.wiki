@@ -1,4 +1,5 @@
 There are multiple steps to setting up your development environment to work on the GRNsight project.
+
 0. [Before you begin](https://github.com/dondi/GRNsight/wiki/Initial-Setup#1-before-you-begin)
 1. [Cloning the repository](https://github.com/dondi/GRNsight/wiki/Initial-Setup#2-cloning-the-repository)
 2. [Dependency installation](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-dependency-installation)
