@@ -63,7 +63,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
     
    1. Navigate to the top-level GRNsight directory and create a file named `.env`.
 
-   2. Inside the `.env` file add the following lines, replacing the <password> and <user> with the requested information.
+   2. Inside the `.env` file add the following lines, replacing the \<password> and \<user> with the requested information.
 
            DB_USERNAME=<user>
            DB_PASSWORD=<password>
