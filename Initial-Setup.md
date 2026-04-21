@@ -33,7 +33,9 @@ Before running the applications for the first time, you must first install the d
 Navigate to the directory that contains the GRNsight project (substitute `<GRNsight folder>` accordingly in the commands below) and install the project’s dependencies.
 
     cd <GRNsight folder>
-    npm install
+    npm ci
+
+_Note that `npm ci` is recommended instead of `npm install` because it will provide the exact versions of the libraries that GRNsight uses.  This ensures that each developer is using the same libraries for consistency and helps prevent bugs that would arise due to different library versions between developers._
 
 When running GRNsight on platforms other than macOS, you may see this error:
 
