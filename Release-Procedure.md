@@ -7,12 +7,12 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] the [feature JSON files](https://github.com/dondi/GRNsight-archive/tree/main/documents/developer_documents/testing_script_generator) file should be updated
     - [ ] the new feature also needs to be added to the [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 - [ ] Test the candidate build (typically the `beta` branch)
-    - [ ] Ensure that the Coveralls badge references the main branch
 - [ ] Merge the branch(es) under development (typically `beta`) into `main`
     - [ ] Resolve any version control conflicts
     - [ ] Test the final merged version
     - [ ] Perform hotfixes on `main` as needed
 - [ ] Update README.md at top-level directory of main branch, if necessary
+    - [ ] Ensure that the Coveralls badge references the main branch
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Update version numbers in _package.json_
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
