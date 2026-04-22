@@ -55,7 +55,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
 
 1. Setup the database schema according to the instructions found in the `README.md` file located in the `schema` folder [here](https://github.com/dondi/GRNsight/blob/main/database/schema/README.md).
 
-2. Install Python Dependencies
+2. [Install Python Dependencies](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-install-python-dependencies)
 
 3. Populate Data into the Database
     1. Expression Database
