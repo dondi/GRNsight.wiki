@@ -35,7 +35,7 @@ Navigate to the directory that contains the GRNsight project (substitute `<GRNsi
     cd <GRNsight folder>
     npm ci
 
-_Note that `npm ci` is recommended instead of `npm install` because it will provide the exact versions of the libraries that GRNsight uses.  This ensures that each developer is using the same libraries for consistency and helps prevent bugs that would arise due to different library versions between developers._
+_Note that `npm ci` is recommended instead of `npm install` because it will provide the exact versions of the libraries that GRNsight uses.  This ensures that each developer is using the same libraries for consistency and helps prevent bugs that would be difficult to track down due to different library versions between developers._
 
 When running GRNsight on platforms other than macOS, you may see this error:
 
