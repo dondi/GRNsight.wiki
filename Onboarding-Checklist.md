@@ -5,3 +5,4 @@ This page summarizes the steps that we recommend for new members joining the tea
     - Add yourself
     - Log the modification date
 - [ ] If applicable, relocate folks who have left the team to the “Former” list
+- [ ] Remind Dr. Dionisio to add you as a collaborator to the `Classic` project board
