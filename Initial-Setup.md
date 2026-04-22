@@ -57,9 +57,9 @@ In order to run the local GRNsight application, you need to set up a local copy 
 
 2. [Install Python Dependencies](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-install-python-dependencies)
 
-3. Populate Data into the Database
-    1. Expression Database
-    2. Network Database
+3. [Populate Data into the Database](https://github.com/dondi/GRNsight/blob/main/database/README.md#3-populate-data-into-database)
+    1. [Expression Database](https://github.com/dondi/GRNsight/blob/main/database/README.md#1-expression-database)
+    2. [Network Database](https://github.com/dondi/GRNsight/blob/main/database/README.md#1-expression-database)
 
 4. Configure environment variables.  After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
     
