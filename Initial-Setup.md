@@ -53,7 +53,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
     - Make sure that you have/add the password for the default user postgres, or create a new user or superuser with a password if this was not done during the installation process. This is necessary so that GRNsight can use these credentials to log in to your database to perform database calls.
     - Manually start the server or configure your system to start it automatically.
 
-1. Setup the database schema according to the instructions found in the `README.md` file located in the `schema` folder [here](https://github.com/dondi/GRNsight/blob/main/database/schema/README.md).
+1. Setup the Database Schema according to the [instructions found in the `README.md` file located in the `schema` folder](https://github.com/dondi/GRNsight/blob/main/database/schema/README.md).
 
 2. [Install Python Dependencies](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-install-python-dependencies)
 
