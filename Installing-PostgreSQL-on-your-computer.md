@@ -169,6 +169,7 @@ These are instructions for installing PostgreSQL on your computer as part of the
     ```
     pg_ctl stop -D "C:\path\to\cluster"
     ```
+- _Note that if you have your computer configured to start the database server automatically, you will not need to manually start/stop the database._
 
 5. **Verify Installation**
 
