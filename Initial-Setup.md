@@ -58,8 +58,8 @@ In order to run the local GRNsight application, you need to set up a local copy 
 2. [Install Python Dependencies](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-install-python-dependencies)
 
 3. [Populate Data into the Database](https://github.com/dondi/GRNsight/blob/main/database/README.md#3-populate-data-into-database)
-    1. Expression Database: [basic instructions](https://github.com/dondi/GRNsight/blob/main/database/README.md#1-expression-database) for onboarding new developers and [more details](https://github.com/dondi/GRNsight/blob/main/database/expression-database/README.md) on how to update or add new datasets to the Expression Database (optional)
-    2. Network Database: [basic instructions](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-network-database-for-grn-gene-regulatory-network-and-ppi-protein-protein-interactions) and [more details](https://github.com/dondi/GRNsight/blob/main/database/network-database/README.md)
+    1. Expression Database: [basic instructions](https://github.com/dondi/GRNsight/blob/main/database/README.md#1-expression-database) for loading released versions of the data and [more details](https://github.com/dondi/GRNsight/blob/main/database/expression-database/README.md) on how to update or add new datasets to the Expression Database (optional)
+    2. Network Database: [basic instructions](https://github.com/dondi/GRNsight/blob/main/database/README.md#2-network-database-for-grn-gene-regulatory-network-and-ppi-protein-protein-interactions) for loading released versions of the data and and [more details](https://github.com/dondi/GRNsight/blob/main/database/network-database/README.md) on how to newly retrieve data from AllianceMine (optional)
 
 4. Configure environment variables.  After you have a local instance of the GRNsight database on your machine, you will need to configure the environment variables for GRNsight to access your database.
     
