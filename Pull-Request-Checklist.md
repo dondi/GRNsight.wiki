@@ -1,7 +1,7 @@
 For each pull request, the following checklist will be filled out before merging the pull request. Anything not passing will be noted as a bug to be fixed before the pull request is merged.
 
 Pull Request Checklist
-- [ ] Travis C.I. build passes
+- [ ] GitHub Actions C.I. build passes
 - [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
 - [ ] Load an Excel file (GRN and PPI)
@@ -33,7 +33,7 @@ Pull Request Checklist
 To copy it into the pull request, copy this:
 ````
 Pull Request Checklist
-- [ ] Travis C.I. build passes
+- [ ] GitHub Actions C.I. build passes
 - [ ] All five Demos look as expected when loaded
 - [ ] Reload works as expected
 - [ ] Load an Excel file (GRN and PPI)
