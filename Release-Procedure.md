@@ -15,6 +15,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Ensure that the Coveralls badge references the main branch
 - [ ] Tag the final, tested version as `v#.#.#` (all three numbers are required, even if `0`; see _npm_ step below)
     - [ ] Update version numbers in _package.json_
+    - [ ] This can be done automatically via `npm version minor` (`minor` is the typical increment; revise as needed)
     - [ ] Remember that the tag needs to be pushed to GitHub: `git push origin <tag-name>`
 - [ ] Create draft release item on Github repository (name it exactly like the tag)
     - [ ] Make release notes: a list of new features/bug fixes with issue numbers covered by this release.  Note that this at least will be the ones labeled "for next release", with possible others.
@@ -36,7 +37,7 @@ The list is coded up using checkboxes, so that its source can be copied into a G
     - [ ] Update version number and modified date on `gh-pages`
     - [ ] Ensure that the Coveralls badge references the beta branch
     - [ ] Refresh (pull) the `beta` clone on _grnsight.lmucs.org_
-- [ ] Publish to _npm_ (`npm publish`)
+- [ ] Publish to _npm_ (`npm login`; `npm publish`)
     - [ ] _npm_ requires all `.0`s in the semantic version
 - [ ] Update version number/other relevant information at current bioinformatics listing sites
     - [ ] bio.tools registry (formerly known as Elixir) 
