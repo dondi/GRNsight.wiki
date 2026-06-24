@@ -1,0 +1,1 @@
+This page details the best practices of the GRNsight Team's DevOps Workflow.
