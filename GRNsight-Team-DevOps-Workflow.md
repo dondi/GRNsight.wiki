@@ -22,4 +22,9 @@ This page details the best practices of the GRNsight Team's DevOps Workflow.
           - `bug` for problems
           - `feature request` or `enhancement` to request new features.
           - `documentation` refers to the Documentation on the website or on this wiki
-          - `testing`
+          - `testing` is used when the task is to test something or write tests
+
+This is a work in progress.  Some useful sources for software carpentry:
+- [Episode 0323: The Non-Accidental Programmer](https://github.com/lmu-cmsi1998-spring2026/assignments/blob/main/the-non-accidental-programmer.md)
+- [Episode 0427: Welcome to the Multiverse](https://github.com/lmu-cmsi1998-spring2026/assignments/blob/main/welcome-to-the-multiverse.md)
+- [Learn Git Branching](https://learngitbranching.js.org/)
