@@ -18,3 +18,8 @@ This page details the best practices of the GRNsight Team's DevOps Workflow.
           - `priority 1` is next in line.  This is used for lower-priority issues and feature requests.
           - `priority 2` is next in line.  This is used for items to be addressed in the future, time-permitting.
           - `ongoing` is used for _evergreen_ issues that are kept open to maintain comment threads and notifications.  For example, Issue #406 is used to notify the team that beta has been refreshed.
+        - One or more functional tags to denote which area of the project the issue refers to.  Commonly used tags are:
+          - `bug` for problems
+          - `feature request` or `enhancement` to request new features.
+          - `documentation` refers to the Documentation on the website or on this wiki
+          - `testing`
