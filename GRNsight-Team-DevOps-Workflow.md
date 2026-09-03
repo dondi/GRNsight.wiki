@@ -1,5 +1,17 @@
 This page details the best practices of the GRNsight Team's DevOps Workflow.
 
+## Work Hours
+- Generally students are enrolled for 1 unit of independent study research on a credit/no credit basis.  To enroll as a CMSI course, an independent study form needs to be filled out and submitted before the add deadline on the Friday of the first week of class.  To enroll as a BIOL course, Dr. Dahlquist will give permission to add the appropriate biology course.
+- 1 unit of independent study research credit is a time committment of 4-5 hours per week.
+  - 1 hour is devoted to the GRNsight meeting.
+  - 4 hours are devoted to work on the project.
+  - The 4-hour block should be consistent at the same day/time from week to week, and the expectation is that you complete those 4 hours each week. In other words, think of it like a job or class obligation that you always go to, regardless of your other workload that week.
+  - Each student will fill out a time-card, which is a spreadsheet on Box shared between Dr. Dahlquist, Dr. Dionisio, and the student. This mimics what is actually done by consultants in industry.
+- During each work session, you need to log an artifact.
+  - If you have completed work that is ready to be merged into beta, submit a Pull Request.
+  - If work is still in progress, post a comment to the issue detailing the work that you did and what is still left to do.
+  - These PRs and comments need to be submitted before the meeting so that they can be reviewed beforehand and the meeting time can be used efficiently to address things that need to be discussed.
+
 ## Issue Tracking
 ### Creating a New Issue
 - Each team member should create new issues as they arise.  When reporting an issue, please follow the following best practices:
