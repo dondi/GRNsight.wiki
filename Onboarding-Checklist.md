@@ -6,3 +6,6 @@ This page summarizes the steps that we recommend for new members joining the tea
     - Log the modification date
 - [ ] If applicable, relocate folks who have left the team to the “Former” list
 - [ ] Remind Dr. Dionisio to add you as a collaborator to the `Classic` project board
+- [ ] Read the entire [GRNsight Documentation](https://dondi.github.io/GRNsight/documentation.html) page to learn about GRNsight's features.  This page not only serves as documentation to a new user, it is a feature specification.
+- [ ] Meet with Dr. Dahlquist to go over the biology background that motivates GRNsight.
+- [ ] Familiarize yourself with our [DevOps Workflow](https://github.com/dondi/GRNsight/wiki/GRNsight-Team-DevOps-Workflow).
