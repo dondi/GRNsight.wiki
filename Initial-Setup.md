@@ -5,6 +5,7 @@ There are multiple steps to setting up your development environment to work on t
 2. [Dependency installation](https://github.com/dondi/GRNsight/wiki/Initial-Setup#2-dependency-installation)
 3. [Database setup](https://github.com/dondi/GRNsight/wiki/Initial-Setup#3-database-setup)
 4. [Running GRNsight in development mode](https://github.com/dondi/GRNsight/wiki/Initial-Setup#4-running-grnsight-in-development-mode)
+5. [Deploying the GRNsight React App](https://github.com/dondi/GRNsight/wiki/Initial-Setup#5-deploying-the-grnsight-react-app)
 
 ### 0. Before You Begin
 
@@ -116,3 +117,35 @@ There are some commands that you only need to use once during the initial setup 
   - Stopping the database: `pg_ctl stop -D location-of-cluster`
     - _Note that if you have your computer configured to start the database server automatically, you will not need to manually start/stop the database._ 
 
+### 5. Deploying the GRNsight React App
+0. In order to deploy the React web app version of GRNsight, you need to have GRNsight Classic running first via the steps above.
+
+1. Once GRNsight Classic is running, in a new terminal window, navigate into the `web-client` folder of GRNsight (_not `web-client-classic`_) and run the command `npm run dev`:
+
+       ```
+       cd <GRNsight folder>
+       cd web-client
+       npm run dev
+       ```
+
+   * If you run into the following warning:
+
+     ```
+     You are using Node.js [XX.XX.XX]. Vite requires Node.js version 20.19+ or 22.12+. Please upgrade your Node.js version.
+     ```
+
+     or the following error:
+     ```
+     error when starting dev server:
+     TypeError: crypto.hash is not a function at getHash ...
+     ```
+
+     ...run this command:
+     ```
+     nvm use 22 || nvm use 20
+     ```
+     and those version numbers can be edited to whichever your device says is needed at the time, in the case of future releases/updates.
+
+     Now try running `npm run dev` again and you should see vite activate.
+
+2. In a web browser, navigate to **http://localhost:5173/GRNsight/react-thesis-4081/** to access the running local GRNsight React application. This will provide you with a view of the current state of the GRNsight React web app as the code on your computer produces it.
