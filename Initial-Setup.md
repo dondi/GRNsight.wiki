@@ -71,7 +71,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
            DB_USERNAME=<user>
            DB_PASSWORD=<password>
 
-### 4. Running GRNsight in Development Mode
+### 4. Running GRNsight Classic in Development Mode
 0. If you are not configured to start the database server automatically, you will need to start it manually: 
 
        pg_ctl start -D location-of-cluster
@@ -117,7 +117,7 @@ There are some commands that you only need to use once during the initial setup 
   - Stopping the database: `pg_ctl stop -D location-of-cluster`
     - _Note that if you have your computer configured to start the database server automatically, you will not need to manually start/stop the database._ 
 
-### 5. Deploying the GRNsight React App
+### 5. Running GRNsight React in Development Mode
 0. In order to deploy the React web app version of GRNsight, you need to have GRNsight Classic running first via the steps above.
 
 1. Once GRNsight Classic is running, in a new terminal window, navigate into the `web-client` folder of GRNsight (_not `web-client-classic`_) and run the command `npm run dev`:
