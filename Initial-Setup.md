@@ -146,6 +146,6 @@ There are some commands that you only need to use once during the initial setup 
      ```
      and those version numbers can be edited to whichever your device says is needed at the time, in the case of future releases/updates.
 
-     Now try running `npm run dev` again and you should see vite activate.
+     Now try running `npm run dev` again and you should see Vite activate.
 
 2. In a web browser, navigate to **http://localhost:5173/GRNsight/react-thesis-4081/** to access the running local GRNsight React application. This will provide you with a view of the current state of the GRNsight React web app as the code on your computer produces it.
