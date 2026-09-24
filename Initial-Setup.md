@@ -101,7 +101,7 @@ In order to run the local GRNsight application, you need to set up a local copy 
 
 2. In a web browser, navigate to **http://localhost:5001** to access the running local GRNsight application. This will provide you with a view of the current state of the GRNsight site as the code on your computer produces it.
 
-* _Compatibility note:_ On recent versions of macOS, a service called “AirPlay Receiver” has been added which happens to use port 5000, the same port used by the GRNsight local dev server. As such, in order to allow the local dev server to run, “AirPlay Receiver” needs to be disabled in System Preferences > Sharing while GRNsight development is taking place
+* _Compatibility note:_ On recent versions of macOS, a service called “AirPlay Receiver” has been added which happens to use port 5000, the same port used by the GRNsight local dev server. As such, in order to allow the local dev server to run, “AirPlay Receiver” needs to be disabled. If you have a macOS Monterey 12 or earlier go into System Preferences > Sharing or if you have a macOS Ventura 13 or later go into System Preferences > AirDrop & Continuity (or AirDrop & Handoff) and disable "AirPlay Receiver" while GRNsight development is taking place
 
 #### Reuse Commands 
 There are some commands that you only need to use once during the initial setup process, but there are also commands that you have to use every time you run GRNsight from code. 
