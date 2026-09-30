@@ -20,6 +20,7 @@ This wiki provides information for developers.  If you want information about _u
 * [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist)
 * [Resolving Conflicts During Merge](https://github.com/dondi/GRNsight/wiki/Resolving-Conflicts-During-Merge)
 * [Updating GRNsight Server](https://github.com/dondi/GRNsight/wiki/Updating-the-GRNsight-Server)
+* [Deploying GRNsight React App](https://github.com/dondi/GRNsight/wiki/Deploying-the-GRNsight-React-App)
 
 ### Design
 * [Library Requirements](https://github.com/dondi/GRNsight/wiki/Library-Requirements)
