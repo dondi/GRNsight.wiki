@@ -32,4 +32,4 @@ This page details the procedure to deploy the most updated version of the React 
 > git push
 > ```
 
-13. Head over to the "Actions" tab on Github, wait for your deployment to (hopefully) go green, and view your newly deployed version of the React Web App at: [[text](https://dondi.github.io/GRNsight/react-thesis-4081/)](https://dondi.github.io/GRNsight/react-thesis-4081/)
+13. Head over to the "Actions" tab on Github, wait for your deployment to (hopefully) go green, and view your newly deployed version of the React Web App at: [https://dondi.github.io/GRNsight/react-thesis-4081/](https://dondi.github.io/GRNsight/react-thesis-4081/)
