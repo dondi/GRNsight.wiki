@@ -8,6 +8,7 @@ This page details the procedure to deploy the most updated version of the React 
 3. Navigate into the `web-client` directory: `cd web-client`
 
 4. Create an npm build: `npm run build`
+* If creating a beta build, specify `npm run build:beta`, likewise if a production build, then `npm run build:production`
 
 5. Optionally, run preview: `npm run preview`
 
