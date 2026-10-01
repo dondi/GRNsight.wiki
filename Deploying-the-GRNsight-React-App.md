@@ -29,7 +29,7 @@ This page details the procedure to deploy the most updated version of the React 
 12. If all is well, stage the whole `react-thesis-4081` folder to be committed and push.
 > ```
 > git add react-thesis-4081
-> git commit -m"INSERT COMMIT MESSAGE HERE"
+> git commit -m "INSERT COMMIT MESSAGE HERE"
 > git push
 > ```
 
