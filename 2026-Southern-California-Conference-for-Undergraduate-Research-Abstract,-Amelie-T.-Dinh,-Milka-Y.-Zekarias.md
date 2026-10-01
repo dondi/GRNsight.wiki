@@ -1,8 +1,8 @@
 ## Original Abstract
 
-Gene Page and React Refactorization for GRNsight 7.4, a Web Application for Visualizing Gene Regulatory and Protein-Protein Interaction Network Models
+Refactoring the Gene Page Feature and React Framework for GRNsight 7.10, a Web Application for Visualizing Gene Regulatory and Protein-Protein Interaction Network Models
 
-Amelie T. Dinh, Milka Y. Zekarias, Jia S. Garcia, Carter Gladden, Alex J. Miller, Erika Siao, Cindy L. Tong
+Amelie T. Dinh, Milka Y. Zekarias
 
 Faculty Advisors: John David N. Dionisio, Kam D. Dahlquist
 
