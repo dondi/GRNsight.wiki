@@ -2,9 +2,14 @@ Updating and Extending GRNsight, a Web Application for Visualizing Gene Regulato
 
 Faculty Advisors: John David N. Dionisio, Kam D. Dahlquist
 
-GRNsight is an open-source web application for visualizing models of gene regulatory (GRN) or protein-protein physical interaction networks (PPIs), either uploaded by the user or retrieved from the backend database. GRNsight interoperates with the sister project GRNmap for modeling GRNs and PPIs. The GRNmap workbooks are input into GRNsight to visualize and model their networks. GRNsight analyzes the workbooks for proper formatting while importing through extensive tests. Warnings and errors are displayed to inform the user of improper structure. Users can customize built-in demos to export user data to Microsoft Excel. The backend database has been expanded so that users can filter networks by yeast strain and annotation type. Users are able to right-click a node representing a gene or protein to access additional information. Maintaining reliable access to this data supports accurate and current biological information within GRNsight, that connection has been expanded to allow more data for different yeast strains. GRNsight provides accurate visualization of molecular interaction models, supporting effective data interpretation and biological discovery. GRNsight Classic v7.10.0 is available at[ https://dondi.github.io/GRNsight/](https://dondi.github.io/GRNsight/).
+GRNsight is an open-source web application for visualizing models of gene regulatory (GRN) or protein-protein physical interaction networks (PPIs), either uploaded by the user or retrieved from the backend database. GRNsight interoperates with the sister project GRNmap for modeling GRNs. The GRNmap Excel output workbooks are imported into GRNsight to visualize modeling results. GRNsight analyzes the workbooks for proper formatting. Warnings and errors are displayed to inform the user of improper structure. Users can create GRNmap input workbooks with data from backend expression and network databases. The backend database has been expanded so that users can filter networks by yeast strain and annotation type. The export interface has also been reorganized, with import and export routines supported by a more extensive test suite for greater robustness and reliability. GRNsight v7.10.0 is available at[ https://dondi.github.io/GRNsight/](https://dondi.github.io/GRNsight/).
 
 1251 / 1500 character
+
+* GRNsight import and export tests: they do not happen _during_ import/export, but we wrote them as a dev test suite to ensure correct functionality
+* Warnings and errors are needed to ensure proper format which in turn ensures correct operation of both GRNsight and GRNmap
+* Customization of demos isn't the whole thing: Users can create networks from scratch
+* ....creating networks can lead into database filtering by strain and annotation type
 
 (working notes)
 
