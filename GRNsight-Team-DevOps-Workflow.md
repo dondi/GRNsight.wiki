@@ -35,6 +35,16 @@ This page details the best practices of the GRNsight Team's DevOps Workflow.
           - `feature request` or `enhancement` to request new features.
           - `documentation` refers to the Documentation on the website or on this wiki
           - `testing` is used when the task is to test something or write tests
+          - `website` is used for changes to the website on the `gh-pages` branch
+
+## Pull Requests
+- Before issuing a pull request, make sure that you have pulled from the `beta` branch, have resolved any conflicts, and tested your code to make sure it is still working.
+- Use the issue # as part of the Pull Request name so that it will get tied to the appropriate issue.
+- Give a short description of the fix.
+- Paste the [Pull Request Checklist](https://github.com/dondi/GRNsight/wiki/Pull-Request-Checklist) into a comment in the Pull Request, and complete.
+- Once that is complete, assign a reviewer (typically @dondi)
+- Mark the issue status as `Code Review` in the Project
+- Label the issue as `Code Review` on the issue
 
 This is a work in progress.  Some useful sources for software carpentry:
 - [Episode 0323: The Non-Accidental Programmer](https://github.com/lmu-cmsi1998-spring2026/assignments/blob/main/the-non-accidental-programmer.md)
